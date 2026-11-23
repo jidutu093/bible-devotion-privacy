@@ -60,7 +60,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
 <p class="langpick"><a href="#" data-setlang="en" onclick="return setlang('en')">English</a> · <a href="#" data-setlang="zh" onclick="return setlang('zh')">简体中文</a> · <a href="#" data-setlang="zh-Hant" onclick="return setlang('zh-Hant')">繁體中文</a></p>
 <section class="langblock" data-lang="en">
     <h1>Bible App: AI Search &amp; Chat — Privacy Policy</h1>
-    <p class="updated">Last updated: October 25, 2026</p>
+    <p class="updated">Last updated: November 23, 2026</p>
 
     <h2>1. Introduction</h2>
     <p>Bible App: AI Search &amp; Chat ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our mobile application.</p>
@@ -70,7 +70,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
     <ul>
         <li><strong>Reading needs no account</strong> — The daily verse and the home-screen widget work without any account. Saving bookmarks and using the AI devotional feature require signing in with Apple; we request <strong>no email or name</strong> (no scopes), so Apple sends our server only a stable, anonymous user identifier.</li>
         <li><strong>No personal data collection</strong> — We do not collect your name, email address, phone number, or any other identifying information.</li>
-        <li><strong>No third-party analytics</strong> — We do not use any analytics SDKs (Google Analytics, Firebase, etc.). The app sends only a small number of <strong>anonymous, first-party feature events</strong> (for example, that a feature was opened) to our own backend: no account identifier, no content, and none of your input text is included. What you read, listen to, or look up is not recorded in your account.</li>
+        <li><strong>No third-party analytics</strong> — We do not use any analytics SDKs (Google Analytics, Firebase, etc.). The app sends only a small number of <strong>anonymous, first-party feature events</strong> (for example, that a feature was opened) to our own backend: no account identifier, no content, and none of your input text is included. What you read, listen to, or look up is not recorded in your account. These events are stored in our EU database and automatically deleted after 90 days (2026-11-23).</li>
         <li><strong>No advertising or hardware identifiers</strong> — We do not collect the IDFA, location data, or device hardware IDs, and no third-party SDK receives any device identifier. Subscription entitlement is verified by Apple's StoreKit 2 directly (the app presents its own Apple-signed transaction to our server). (For the optional AI feature, entitlement and quota are keyed on the stable, anonymous identifier that Sign in with Apple provides — see below.)</li>
         <li><strong>No religious or other special-category profiling.</strong> The App provides Christian devotional content, but we do not ask you to state your religion, and we do not assign, store, or process any religious-belief label, profile, or category about you. The fact that you use this App is not treated by us as information about your religious beliefs. If you voluntarily mention faith-related matters in your text input for the AI devotional, that input is processed solely to generate your devotional (see Section 4) and is never used to profile or categorize you.</li>
     </ul>
@@ -118,6 +118,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
             See Mistral's Commercial Terms (training) and Privacy Policy (retention) for details.</li>
         <li><strong>Purchases &amp; Subscriptions (Apple App Store):</strong> When you purchase or restore Premium, your transaction is processed entirely by Apple's App Store. We verify your Premium entitlement server-side against Apple using the Apple-signed StoreKit 2 transaction your device presents — no third-party entitlement SDK is involved. Apple receives only what it already processes as the purchase facilitator; we receive no name, email, or contact information, and nothing about your purchase is shared with any analytics or tracking service. See <a href="https://www.apple.com/legal/privacy">Apple's Privacy Policy</a>.</li>
         <li><strong>Audio delivery (Cloudflare R2):</strong> The curated read-aloud chapters are stored on and delivered from Cloudflare R2 object storage, via short-lived signed links minted by our EU backend. The audio files are narrations of public-domain Bible text and contain no personal data; Cloudflare does not receive your account identifier from us.</li>
+        <li><strong>Hosting &amp; database (Render, Supabase):</strong> Our backend API runs on <strong>Render</strong> (EU region, Frankfurt) and its managed database is hosted by <strong>Supabase</strong> in the European Union. They process the operational data described in Section 2 (anonymous identifiers, entitlement bindings, device public keys) and the anonymous feature events described above, strictly on our instructions as infrastructure providers — they have no billing relationship with you and no ability to contact you.</li>
     </ul>
     <p>We do not integrate any advertising networks, social media SDKs, or tracking tools.</p>
 
@@ -150,7 +151,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
     </section>
 <section class="langblock" data-lang="zh">
     <h1>中文圣经：AI查经、读经、祷告 隐私政策(简体中文)</h1>
-    <p class="updated">最后更新:2026年10月25日</p>
+    <p class="updated">最后更新:2026年11月23日</p>
 
     <h2>1. 引言</h2>
     <p>中文圣经：AI查经、读经、祷告("我们")致力于保护您的隐私。本隐私政策说明您使用本移动应用时,我们如何处理信息。</p>
@@ -160,7 +161,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
     <ul>
         <li><strong>阅读无需账号</strong>——每日经文与主屏小组件无需任何账号即可使用。收藏经文与 AI 灵修功能需通过 Sign in with Apple 登录;我们<strong>不申请邮箱或姓名</strong>(不请求任何 scope),Apple 仅向我们的服务器返回一个稳定的匿名用户标识。</li>
         <li><strong>不收集个人数据</strong>——我们不收集您的姓名、电子邮件、电话号码或任何其他身份识别信息。</li>
-        <li><strong>无第三方分析</strong>——我们不使用任何分析 SDK(如 Google Analytics、Firebase 等)。应用仅向我们自有后端发送少量<strong>匿名的自有功能事件</strong>(例如某功能被打开):不含账号标识、不含内容、不含您输入的任何文字。您阅读、收听或查阅的内容不会记录到您的账号。</li>
+        <li><strong>无第三方分析</strong>——我们不使用任何分析 SDK(如 Google Analytics、Firebase 等)。应用仅向我们自有后端发送少量<strong>匿名的自有功能事件</strong>(例如某功能被打开):不含账号标识、不含内容、不含您输入的任何文字。您阅读、收听或查阅的内容不会记录到您的账号。这些事件存储在我们的欧盟数据库中,90 天后自动删除。</li>
         <li><strong>无广告或硬件标识符</strong>——我们不收集 IDFA、位置数据或设备硬件 ID,也没有任何第三方 SDK 接收设备标识。订阅权益由 Apple 的 StoreKit 2 直接验证(应用将自身的 Apple 签名交易呈现给我们的服务器)。(可选的 AI 功能,权益与配额以 Sign in with Apple 提供的稳定匿名标识为键——见下文。)</li>
         <li><strong>不进行宗教或其他特殊类别画像。</strong>本应用提供基督教灵修内容,但我们不会要求您声明您的宗教信仰,也不会为您分配、存储或处理任何关于您的宗教信仰标签、画像或分类。您使用本应用这一事实本身,不被我们视为有关您宗教信仰的信息。若您在 AI 灵修功能的文本输入中自愿提及信仰相关内容,该输入仅用于生成您的灵修(详见第 4 节),绝不用于对您画像或分类。</li>
     </ul>
@@ -208,6 +209,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
             详见 Mistral 的《商业服务条款》（训练）与《隐私政策》（留存）。</li>
         <li><strong>购买与订阅(Apple App Store):</strong>当您购买或恢复 Premium 时,交易完全由 Apple App Store 处理。我们在服务器端使用您设备呈现的 Apple 签名 StoreKit 2 交易向 Apple 验证您的 Premium 权益——不涉及任何第三方权益 SDK。Apple 仅接收其作为购买处理方本就处理的内容;我们不接收您的姓名、电子邮件或联系信息,也不将您的任何购买信息共享给任何分析或追踪服务。参见 <a href="https://www.apple.com/legal/privacy">Apple 隐私政策</a>。</li>
         <li><strong>音频分发（Cloudflare R2）：</strong>精选朗读章节存储于 Cloudflare R2 对象存储并经其分发——下载链接为我们的欧盟后端签发的短期签名链接。音频文件本身是公有领域圣经文本的朗读，不含任何个人数据；Cloudflare 不会从我们处收到您的账号标识。</li>
+        <li><strong>托管与数据库(Render、Supabase):</strong>我们的后端 API 运行于 <strong>Render</strong>(欧盟区域,法兰克福),其托管数据库由 <strong>Supabase</strong> 位于欧盟的服务提供。它们仅按我们的指示作为基础设施提供方处理第 2 节所述的运营数据(匿名标识、权益绑定、设备公钥)与前述匿名功能事件——与您不存在任何计费关系,也无法联络您。</li>
     </ul>
     <p>我们不集成任何广告网络、社交媒体 SDK 或追踪工具。</p>
 
@@ -237,7 +239,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
     </section>
 <section class="langblock" data-lang="zh-Hant">
     <h1>中文聖經：AI查經、讀經、禱告 隱私政策(繁體中文)</h1>
-    <p class="updated">最後更新:2026年10月25日</p>
+    <p class="updated">最後更新:2026年11月23日</p>
 
     <h2>1. 引言</h2>
     <p>中文聖經：AI查經、讀經、禱告("我們")致力於保護您的隱私。本隱私政策說明您使用本行動應用時,我們如何處理資訊。</p>
@@ -247,7 +249,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
     <ul>
         <li><strong>閱讀無需帳號</strong>——每日經文與主屏小組件無需任何帳號即可使用。收藏經文與 AI 靈修功能需通過 Sign in with Apple 登入;我們<strong>不申請電子郵件或姓名</strong>(不請求任何 scope),Apple 僅向我們的伺服器返回一個穩定的匿名用戶標識。</li>
         <li><strong>不收集個人資料</strong>——我們不收集您的姓名、電子郵件、電話號碼或任何其他身份識別資訊。</li>
-        <li><strong>無第三方分析</strong>——我們不使用任何分析 SDK(如 Google Analytics、Firebase 等)。應用僅向我們自有後端發送少量<strong>匿名的自有功能事件</strong>(例如某功能被打開):不含帳號標識、不含內容、不含您輸入的任何文字。您閱讀、收聽或查閱的內容不會記錄到您的帳號。</li>
+        <li><strong>無第三方分析</strong>——我們不使用任何分析 SDK(如 Google Analytics、Firebase 等)。應用僅向我們自有後端發送少量<strong>匿名的自有功能事件</strong>(例如某功能被打開):不含帳號標識、不含內容、不含您輸入的任何文字。您閱讀、收聽或查閱的內容不會記錄到您的帳號。這些事件儲存在我們的歐盟資料庫中,90 天後自動刪除。</li>
         <li><strong>無廣告或硬體標識符</strong>——我們不收集 IDFA、位置資料或設備硬體 ID,也沒有任何第三方 SDK 接收設備標識。訂閱權益由 Apple 的 StoreKit 2 直接驗證(應用將自身的 Apple 簽名交易呈現給我們的伺服器)。(可選的 AI 功能,權益與配額以 Sign in with Apple 提供的穩定匿名標識為鍵——見下文。)</li>
         <li><strong>不進行宗教或其他特殊類別畫像。</strong>本應用提供基督教靈修內容,但我們不會要求您聲明您的宗教信仰,也不會為您分配、存儲或處理任何關於您的宗教信仰標籤、畫像或分類。您使用本應用這一事實本身,不被我們視為有關您宗教信仰的資訊。若您在 AI 靈修功能的文本輸入中自願提及信仰相關內容,該輸入僅用於生成您的靈修(詳見第 4 節),絕不用於對您畫像或分類。</li>
     </ul>
@@ -295,6 +297,7 @@ function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} documen
             詳見 Mistral 的《商業服務條款》（訓練）與《隱私政策》（留存）。</li>
         <li><strong>購買與訂閱(Apple App Store):</strong>當您購買或恢復 Premium 時,交易完全由 Apple App Store 處理。我們在伺服器端使用您設備呈現的 Apple 簽名 StoreKit 2 交易向 Apple 驗證您的 Premium 權益——不涉及任何第三方權益 SDK。Apple 僅接收其作為購買處理方本就處理的內容;我們不接收您的姓名、電子郵件或聯絡資訊,也不將您的任何購買資訊共享給任何分析或追蹤服務。參見 <a href="https://www.apple.com/legal/privacy">Apple 隱私政策</a>。</li>
         <li><strong>音頻分發（Cloudflare R2）：</strong>精選朗讀章節存儲於 Cloudflare R2 對象存儲並經其分發——下載連結為我們的歐盟後端簽發的短期簽名連結。音頻文件本身是公有領域聖經文本的朗讀，不含任何個人資料；Cloudflare 不會從我們處收到您的帳號標識。</li>
+        <li><strong>託管與資料庫(Render、Supabase):</strong>我們的後端 API 運行於 <strong>Render</strong>(歐盟區域,法蘭克福),其託管資料庫由 <strong>Supabase</strong> 位於歐盟的服務提供。它們僅按我們的指示作為基礎設施提供方處理第 2 節所述的運營資料(匿名標識、權益綁定、設備公鑰)與前述匿名功能事件——與您不存在任何計費關係,也無法聯絡您。</li>
     </ul>
     <p>我們不集成任何廣告網路、社交媒體 SDK 或追蹤工具。</p>
 

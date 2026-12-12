@@ -1,330 +1,396 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bible App: AI Search &amp; Chat - Privacy Policy</title>
-    <meta name="description" content="Privacy Policy for Bible App: AI Search & Chat. What we collect, why, and what we never do: no ads, no trackers, no third-party analytics; AI input processed in the EU.">
-    <meta property="og:title" content="Bible App: AI Search &amp; Chat - Privacy Policy">
-    <meta property="og:description" content="Privacy Policy for Bible App: AI Search & Chat. What we collect, why, and what we never do: no ads, no trackers, no third-party analytics; AI input processed in the EU.">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Bible App: AI Search &amp; Chat">
-    <meta property="og:url" content="https://jidutu093.github.io/bible-devotion-privacy/">
-    <meta property="og:image" content="https://jidutu093.github.io/bible-devotion-privacy/img/app_icon.png">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:locale:alternate" content="zh_CN">
-    <meta property="og:locale:alternate" content="zh_TW">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="light" />
+  <title>Bifo — Whatever's on your heart, only Scripture answers.</title>
+  <meta name="description" content="Bible reading, audio, and personal devotion on iOS." />
+  <meta name="apple-itunes-app" content="app-id=6781559150" />
+  <meta property="og:title" content="Bifo — Whatever's on your heart, only Scripture answers." />
+  <meta property="og:description" content="Bible reading, audio, and personal devotion on iOS." />
+  <meta property="og:url" content="https://jidutu093.github.io/bible-devotion-privacy/" />
+  <meta property="og:image" content="https://jidutu093.github.io/bible-devotion-privacy/assets/og_cover.jpg" />
+  <link rel="icon" type="image/png" href="./assets/icon.png" />
+  <style>
+:root {
+  --bg: #ffffff;
+  --surface: #f5f5f7;
+  --card: #ffffff;
+  --text: #111111;
+  --muted: #6e6e73;
+  --border: #e5e5ea;
+  --accent: #111111;
+  --accent-inv: #ffffff;
+  --pill-bg: #f2f2f7;
+  --radius-lg: 20px;
+  --radius-md: 14px;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.05);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "PingFang SC", "Noto Sans TC", "Microsoft YaHei", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+a { color: inherit; }
+.container { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+.container-narrow { max-width: 780px; margin: 0 auto; padding: 0 24px; }
 
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color: #111; line-height: 1.7; background: #ffffff; }
-        .container { max-width: 720px; margin: 0 auto; padding: 40px 24px; }
-        h1 { font-size: 28px; color: #000000; margin-bottom: 8px; }
-        .updated { color: #888; font-size: 14px; margin-bottom: 32px; }
-        h2 { font-size: 20px; color: #000000; margin-top: 32px; margin-bottom: 12px; border-bottom: 1px solid #e0e0e0; padding-bottom: 6px; }
-        p, li { margin-bottom: 10px; }
-        ul { padding-left: 24px; }
-        .contact { background: #f5f5f5; padding: 16px 20px; border-radius: 8px; margin-top: 24px; }
-    </style>
-<style>
-/* 三语块(2026-10-25):JS 按系统语言/手动选择只显示一种;无 JS 时全部显示(旧行为)。 */
-html[data-pglang="en"] .langblock:not([data-lang="en"]),
-html[data-pglang="zh"] .langblock:not([data-lang="zh"]),
-html[data-pglang="zh-Hant"] .langblock:not([data-lang="zh-Hant"]) { display: none; }
-.langpick { color:#888; font-size:14px; margin-bottom:24px; }
-.langpick a { color:#000000; text-decoration:none; }
-html[data-pglang="en"] .langpick a[data-setlang="en"],
-html[data-pglang="zh"] .langpick a[data-setlang="zh"],
-html[data-pglang="zh-Hant"] .langpick a[data-setlang="zh-Hant"] { font-weight:700; text-decoration:underline; }
+/* Header */
+header {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.nav {
+  max-width: 1080px; margin: 0 auto; padding: 14px 24px;
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.brand {
+  display: flex; align-items: center; gap: 10px;
+  text-decoration: none; font-weight: 700; font-size: 1.125rem; letter-spacing: -0.02em;
+}
+.brand img { width: 30px; height: 30px; border-radius: 7px; object-fit: cover; }
+.nav-right { display: flex; align-items: center; gap: 18px; }
+.nav-links { display: flex; align-items: center; gap: 18px; }
+.nav-links a, .nav-links button {
+  background: none; border: none; font: inherit; cursor: pointer;
+  font-size: 0.9rem; color: var(--muted); text-decoration: none; transition: color 0.15s;
+}
+.nav-links a:hover, .nav-links button:hover, .nav-links a.active, .nav-links button.active {
+  color: var(--text); font-weight: 600;
+}
+.lang-switch {
+  display: inline-flex; background: var(--pill-bg); padding: 3px; border-radius: 999px; border: 1px solid var(--border);
+}
+.lang-switch button {
+  border: none; background: transparent; color: var(--muted);
+  font-size: 0.78rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; cursor: pointer;
+}
+.lang-switch button.active { background: var(--text); color: var(--accent-inv); }
+
+/* Hero */
+.hero {
+  padding: 56px 0 64px;
+  display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
+}
+.eyebrow {
+  display: inline-block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em;
+  color: var(--muted); background: var(--surface); border: 1px solid var(--border);
+  padding: 5px 12px; border-radius: 999px; margin-bottom: 18px;
+}
+.hero h1 {
+  font-size: 2.75rem; font-weight: 700; letter-spacing: -0.035em; line-height: 1.14; margin-bottom: 18px;
+}
+.hero-sub { font-size: 1.0625rem; color: var(--muted); margin-bottom: 28px; max-width: 520px; }
+.cta-row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 18px; }
+.btn-primary {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent); color: var(--accent-inv);
+  text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  padding: 13px 24px; border-radius: 999px; transition: opacity 0.15s;
+}
+.btn-primary:hover { opacity: 0.86; }
+.btn-secondary {
+  display: inline-flex; align-items: center;
+  background: var(--bg); color: var(--text); border: 1px solid var(--border);
+  text-decoration: none; font-weight: 600; font-size: 0.95rem;
+  padding: 13px 22px; border-radius: 999px; transition: background 0.15s;
+}
+.btn-secondary:hover { background: var(--surface); }
+.hero-note { font-size: 0.84rem; color: var(--muted); }
+
+/* Hero Device Stage */
+.hero-stage {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 28px;
+  padding: 20px 20px 0; display: flex; flex-direction: column; align-items: center;
+}
+.stage-tabs {
+  display: inline-flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+  background: var(--bg); padding: 4px; border-radius: 999px; border: 1px solid var(--border); margin-bottom: 18px;
+}
+.stage-tabs button {
+  border: none; background: transparent; color: var(--muted);
+  font-size: 0.78rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; cursor: pointer;
+}
+.stage-tabs button.active { background: var(--text); color: var(--accent-inv); }
+.stage-frame {
+  width: 100%; max-width: 300px; aspect-ratio: 886 / 1920;
+  border-radius: 34px 34px 0 0; overflow: hidden;
+  background: #000; border: 4px solid #3a3a3c; border-bottom: none;
+  box-shadow: var(--shadow);
+}
+.stage-frame video, .stage-frame img {
+  width: 100%; height: 100%; object-fit: cover; display: block;
+}
+.stage-frame.img-mode { background: var(--surface); border: none; box-shadow: none; aspect-ratio: auto; max-width: 316px; }
+.stage-frame.img-mode img { width: 100%; height: auto; border-radius: 0; }
+
+/* Sections */
+.section { padding: 68px 0; border-top: 1px solid var(--border); }
+.section-head { text-align: center; max-width: 640px; margin: 0 auto 44px; }
+.section-head h2 { font-size: 2rem; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 10px; }
+.section-head p { font-size: 1rem; color: var(--muted); }
+
+/* Diff 3-col */
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.diff-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px;
+}
+.diff-num { font-size: 0.78rem; font-weight: 700; color: var(--muted); margin-bottom: 10px; letter-spacing: 0.04em; }
+.diff-card h3 { font-size: 1.125rem; font-weight: 700; margin-bottom: 8px; }
+.diff-card p { font-size: 0.92rem; color: var(--muted); }
+
+/* Features 2x3 */
+.grid-features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.feat-card {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: 24px 22px 0; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
+}
+.feat-tag { font-size: 0.75rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+.feat-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
+.feat-card p { font-size: 0.88rem; color: var(--muted); margin-bottom: 18px; }
+.feat-img-wrap { width: 100%; max-width: 240px; margin: 0 auto; }
+.feat-img-wrap img { width: 100%; height: auto; display: block; }
+
+/* Guardrails 2x2 */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.guard-card {
+  background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 28px;
+}
+.guard-card h3 { font-size: 1.08rem; font-weight: 700; margin-bottom: 8px; }
+.guard-card p { font-size: 0.92rem; color: var(--muted); }
+
+/* Pricing */
+.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; max-width: 820px; margin: 0 auto; }
+.price-card {
+  border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px 28px;
+  display: flex; flex-direction: column; justify-content: space-between; background: var(--card);
+}
+.price-card.pro { background: #111111; color: #ffffff; border-color: #111111; }
+.price-tier { font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
+.price-card.pro .price-tier { color: #a1a1aa; }
+.price-val { font-size: 2rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 6px; }
+.price-note { font-size: 0.88rem; color: var(--muted); margin-bottom: 20px; }
+.price-card.pro .price-note { color: #d4d4d8; }
+.price-list { list-style: none; margin-bottom: 26px; }
+.price-list li { font-size: 0.92rem; padding: 6px 0; border-bottom: 1px solid rgba(128,128,128,0.16); }
+.price-list li:last-child { border-bottom: none; }
+.price-card.pro .btn-primary { background: #ffffff; color: #111111; width: 100%; justify-content: center; }
+.price-card .btn-secondary { width: 100%; justify-content: center; }
+
+/* FAQ & Subpages */
+.faq-wrap { max-width: 740px; margin: 0 auto; }
+details {
+  border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--card);
+  margin-bottom: 12px; overflow: hidden;
+}
+summary {
+  padding: 16px 20px; font-weight: 600; font-size: 0.96rem; cursor: pointer; list-style: none;
+  display: flex; justify-content: space-between; align-items: center;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after { content: "+"; font-size: 1.2rem; color: var(--muted); margin-left: 12px; }
+details[open] summary::after { content: "−"; }
+.faq-body { padding: 14px 20px 18px; border-top: 1px solid var(--border); font-size: 0.92rem; color: var(--muted); }
+
+/* Bottom CTA */
+.bottom-cta {
+  background: var(--surface); border: 1px solid var(--border); border-radius: 24px;
+  padding: 48px 28px; text-align: center; margin: 24px 0 64px;
+}
+.bottom-cta h2 { font-size: 1.875rem; font-weight: 700; letter-spacing: -0.025em; margin-bottom: 10px; }
+.bottom-cta p { color: var(--muted); max-width: 540px; margin: 0 auto 24px; }
+
+/* Legal / Support Subpages */
+.doc-page { padding-top: 48px; padding-bottom: 72px; }
+section[id], .doc-sec, .contact-box { scroll-margin-top: 72px; }
+.doc-page h1 { font-size: 2.125rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 8px; }
+.doc-meta { font-size: 0.88rem; color: var(--muted); margin-bottom: 28px; }
+.summary-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+  padding: 22px 24px; margin-bottom: 36px;
+}
+.summary-box h2 { font-size: 1rem; font-weight: 700; margin-bottom: 10px; }
+.summary-box ul { list-style: none; }
+.summary-box li { font-size: 0.93rem; margin-bottom: 8px; padding-left: 16px; position: relative; }
+.summary-box li::before { content: "•"; position: absolute; left: 0; color: var(--muted); }
+.summary-box li:last-child { margin-bottom: 0; }
+.doc-sec { margin-bottom: 32px; }
+.doc-sec h2 { font-size: 1.25rem; font-weight: 700; margin-bottom: 10px; }
+.doc-sec p, .doc-sec li { font-size: 0.95rem; color: #27272a; margin-bottom: 10px; }
+.doc-sec ul { padding-left: 20px; }
+.quick-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+.quick-pills a {
+  text-decoration: none; font-size: 0.85rem; font-weight: 600;
+  background: var(--surface); border: 1px solid var(--border); padding: 6px 14px; border-radius: 999px;
+}
+.contact-box {
+  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
+  padding: 28px; margin-top: 36px;
+}
+.contact-box h2 { font-size: 1.25rem; margin-bottom: 8px; }
+.contact-box p { color: var(--muted); font-size: 0.94rem; margin-bottom: 18px; }
+
+/* Footer */
+footer { border-top: 1px solid var(--border); padding: 32px 24px; text-align: center; font-size: 0.84rem; color: var(--muted); }
+.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-bottom: 10px; }
+.footer-links a, .footer-links button {
+  background: none; border: none; font: inherit; color: var(--muted); text-decoration: none; cursor: pointer;
+}
+.footer-links a:hover, .footer-links button:hover { color: var(--text); }
+
+@media (max-width: 860px) {
+  .hero { grid-template-columns: 1fr; text-align: center; padding: 36px 0 48px; gap: 32px; }
+  .hero-sub { margin-left: auto; margin-right: auto; }
+  .cta-row { justify-content: center; }
+  .hero h1 { font-size: 2.15rem; }
+  .grid-3, .grid-features { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .nav-links { display: none; }
+  .grid-3, .grid-features, .grid-2, .pricing-grid { grid-template-columns: 1fr; }
+  .hero h1 { font-size: 1.9rem; }
+  .section { padding: 48px 0; }
+}
 </style>
+</head><body>
+<noscript><div style="background:#111;color:#fff;padding:12px 24px;font-size:0.9rem;text-align:center;">需要启用 JavaScript 才能查看本页完整内容（含三语切换）。JavaScript is required to view the full content of this page. · 联系我们 / Contact: <a href="mailto:jidutu093@gmail.com" style="color:#fff;text-decoration:underline;">jidutu093@gmail.com</a></div></noscript>
+<header>
+  <div class="nav">
+    <a href="./" class="brand">
+      <img src="./assets/icon.png" alt="Bifo" />
+      <span>Bifo</span>
+    </a>
+    <div class="nav-right">
+      <nav class="nav-links">
+        <a href="./#features" class="active" data-i18n="nav.features">Features</a>
+        <a href="./#trust" data-i18n="nav.trust">Trust</a>
+        <a href="./#pricing" data-i18n="nav.pricing">Pricing</a>
+        <a href="./support.html" class="" data-i18n="nav.support">Support</a>
+        <a href="./privacy.html" class="" data-i18n="nav.privacy">Privacy</a>
+        <a href="./terms.html" class="" data-i18n="nav.terms">Terms</a>
+      </nav>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button data-set-lang="en" class="active">EN</button>
+        <button data-set-lang="zh-Hans">简</button>
+        <button data-set-lang="zh-Hant">繁</button>
+      </div>
+    </div>
+  </div>
+</header>
+<main class="container">
+  <section class="hero">
+    <div>
+      <span class="eyebrow" id="h-eyebrow"></span>
+      <h1 id="h-title"></h1>
+      <p class="hero-sub" id="h-sub"></p>
+      <div class="cta-row">
+        <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener" id="h-cta1"></a>
+        <a class="btn-secondary" href="#features" id="h-cta2"></a>
+      </div>
+      <p class="hero-note" id="h-note"></p>
+    </div>
+    <div class="hero-stage">
+      <div class="stage-tabs" id="stage-tabs"></div>
+      <div class="stage-frame" id="stage-frame"></div>
+    </div>
+  </section>
+  <section class="section" id="diff"><div class="section-head"><h2 id="d-title"></h2><p id="d-sub"></p></div><div class="grid-3" id="d-grid"></div></section>
+  <section class="section" id="features"><div class="section-head"><h2 id="f-title"></h2><p id="f-sub"></p></div><div class="grid-features" id="f-grid"></div></section>
+  <section class="section" id="trust"><div class="section-head"><h2 id="t-title"></h2><p id="t-sub"></p></div><div class="grid-2" id="t-grid"></div></section>
+  <section class="section" id="pricing"><div class="section-head"><h2 id="p-title"></h2><p id="p-sub"></p></div><div class="pricing-grid" id="p-grid"></div></section>
+  <section class="section" id="faq"><div class="section-head"><h2 id="q-title"></h2></div><div class="faq-wrap" id="q-list"></div></section>
+  <section class="bottom-cta"><h2 id="b-title"></h2><p id="b-sub"></p><a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener" id="b-cta"></a></section>
+</main>
+
+<footer>
+  <div class="footer-links">
+    <a href="./" data-i18n="nav.app">Bifo App</a>
+    <a href="./support.html" data-i18n="nav.support">Support</a>
+    <a href="./privacy.html" data-i18n="nav.privacy">Privacy Policy</a>
+    <a href="./terms.html" data-i18n="nav.terms">Terms of Use</a>
+    <a href="mailto:jidutu093@gmail.com">jidutu093@gmail.com</a>
+  </div>
+  <p data-i18n="footer">© 2026 Bifo</p>
+</footer>
 <script>
-(function(){
-  var pick = null;
-  try { pick = localStorage.getItem('bdlang'); } catch (e) {}
-  if (pick !== 'en' && pick !== 'zh' && pick !== 'zh-Hant') {
-    pick = 'en';
-    var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || 'en'];
-    for (var i = 0; i < langs.length; i++) {
-      var l = String(langs[i] || '');
-      if (/^(zh-Hant|zh-TW|zh-HK|zh-MO)/i.test(l)) { pick = 'zh-Hant'; break; }
-      if (/^zh/i.test(l)) { pick = 'zh'; break; }
-    }
+let stageIdx = 0;
+function renderStage() {
+  const frame = document.getElementById("stage-frame");
+  const tabs = COPY[curLang].hero.tabs;
+  document.querySelectorAll("#stage-tabs button").forEach((b, i) => b.classList.toggle("active", i === stageIdx));
+  if (stageIdx === 0) {
+    frame.className = "stage-frame";
+    frame.innerHTML = `<video autoplay muted loop playsinline src="./assets/videos/bifo_preview_${curLang}_18s.mp4"></video>`;
+  } else {
+    const map = { 1: "05", 2: "02", 3: "04" };
+    frame.className = "stage-frame img-mode";
+    frame.innerHTML = `<img src="./assets/screenshots/${curLang}/${map[stageIdx]}.jpg" alt="${tabs[stageIdx]}" />`;
   }
-  document.documentElement.setAttribute('data-pglang', pick);
-})();
-function setlang(l){ try{ localStorage.setItem('bdlang', l); }catch(e){} document.documentElement.setAttribute('data-pglang', l); return false; }
+}
+function renderPage() {
+  const c = COPY[curLang];
+  document.querySelectorAll("[data-i18n]").forEach(el => { const [g, k] = el.dataset.i18n.split("."); el.textContent = k ? c[g][k] : c[g]; });
+  document.getElementById("h-eyebrow").textContent = c.hero.eyebrow;
+  document.getElementById("h-title").textContent = c.hero.title;
+  document.getElementById("h-sub").textContent = c.hero.sub;
+  document.getElementById("h-cta1").textContent = c.hero.cta_primary;
+  document.getElementById("h-cta2").textContent = c.hero.cta_secondary;
+  document.getElementById("h-note").textContent = c.hero.note;
+  document.getElementById("stage-tabs").innerHTML = c.hero.tabs.map((t, i) => `<button class="${i===stageIdx?'active':''}" onclick="stageIdx=${i};renderStage()">${t}</button>`).join("");
+  renderStage();
+  document.getElementById("d-title").textContent = c.diff.title; document.getElementById("d-sub").textContent = c.diff.sub;
+  document.getElementById("d-grid").innerHTML = c.diff.items.map(([n,h,p])=>`<div class="diff-card"><div class="diff-num">${n}</div><h3>${h}</h3><p>${p}</p></div>`).join("");
+  document.getElementById("f-title").textContent = c.features.title; document.getElementById("f-sub").textContent = c.features.sub;
+  document.getElementById("f-grid").innerHTML = c.features.cards.map(([tag,h,p,num])=>`<div class="feat-card"><div><div class="feat-tag">${tag}</div><h3>${h}</h3><p>${p}</p></div><div class="feat-img-wrap"><img src="./assets/screenshots/${curLang}/${num}.jpg" alt="${h}" loading="lazy" /></div></div>`).join("");
+  document.getElementById("t-title").textContent = c.trust.title; document.getElementById("t-sub").textContent = c.trust.sub;
+  document.getElementById("t-grid").innerHTML = c.trust.cards.map(([h,p])=>`<div class="guard-card"><h3>${h}</h3><p>${p}</p></div>`).join("");
+  document.getElementById("p-title").textContent = c.pricing.title; document.getElementById("p-sub").textContent = c.pricing.sub;
+  const f = c.pricing.free, pr = c.pricing.pro;
+  document.getElementById("p-grid").innerHTML = `
+    <div class="price-card"><div><div class="price-tier">${f.tier}</div><div class="price-val">${f.val}</div><p class="price-note">${f.note}</p><ul class="price-list">${f.items.map(x=>`<li>${x}</li>`).join("")}</ul></div><a class="btn-secondary" href="${APP_URL}" target="_blank" rel="noopener">${f.cta}</a></div>
+    <div class="price-card pro"><div><div class="price-tier">${pr.tier}</div><div class="price-val">${pr.val}</div><p class="price-note">${pr.note}</p><ul class="price-list">${pr.items.map(x=>`<li>${x}</li>`).join("")}</ul></div><a class="btn-primary" href="${APP_URL}" target="_blank" rel="noopener">${pr.cta}</a></div>`;
+  document.getElementById("q-title").textContent = c.faq.title;
+  document.getElementById("q-list").innerHTML = c.faq.items.map(([q,a])=>`<details><summary>${q}</summary><div class="faq-body">${a}</div></details>`).join("");
+  document.getElementById("b-title").textContent = c.bottom.title; document.getElementById("b-sub").textContent = c.bottom.sub; document.getElementById("b-cta").textContent = c.bottom.cta;
+}
 </script>
-</head>
-<body>
-<div class="container">
-<p class="langpick"><a href="#" data-setlang="en" onclick="return setlang('en')">English</a> · <a href="#" data-setlang="zh" onclick="return setlang('zh')">简体中文</a> · <a href="#" data-setlang="zh-Hant" onclick="return setlang('zh-Hant')">繁體中文</a></p>
-<section class="langblock" data-lang="en">
-    <h1>Bible App: AI Search &amp; Chat — Privacy Policy</h1>
-    <p class="updated">Last updated: November 23, 2026</p>
 
-    <h2>1. Introduction</h2>
-    <p>Bible App: AI Search &amp; Chat ("we", "our", "us") is committed to protecting your privacy. This Privacy Policy explains how we handle information when you use our mobile application.</p>
-
-    <h2>2. Information We Collect and Process</h2>
-    <p>We design the app to handle as little data as possible. The daily verse and the home-screen widget work <strong>without any account</strong>; saving bookmarks and using the AI devotional feature use <strong>Sign in with Apple</strong> to keep your content under a private account (see below). We do <strong>not</strong> collect your name, email, phone number, or contact details. Specifically:</p>
-    <ul>
-        <li><strong>Reading needs no account</strong> — The daily verse and the home-screen widget work without any account. Saving bookmarks and using the AI devotional feature require signing in with Apple; we request <strong>no email or name</strong> (no scopes), so Apple sends our server only a stable, anonymous user identifier.</li>
-        <li><strong>No personal data collection</strong> — We do not collect your name, email address, phone number, or any other identifying information.</li>
-        <li><strong>No third-party analytics</strong> — We do not use any analytics SDKs (Google Analytics, Firebase, etc.). The app sends only a small number of <strong>anonymous, first-party feature events</strong> (for example, that a feature was opened) to our own backend: no account identifier, no content, and none of your input text is included. What you read, listen to, or look up is not recorded in your account. These events are stored in our EU database and automatically deleted after 90 days (2026-11-23).</li>
-        <li><strong>No advertising or hardware identifiers</strong> — We do not collect the IDFA, location data, or device hardware IDs, and no third-party SDK receives any device identifier. Subscription entitlement is verified by Apple's StoreKit 2 directly (the app presents its own Apple-signed transaction to our server). (For the optional AI feature, entitlement and quota are keyed on the stable, anonymous identifier that Sign in with Apple provides — see below.)</li>
-        <li><strong>No religious or other special-category profiling.</strong> The App provides Christian devotional content, but we do not ask you to state your religion, and we do not assign, store, or process any religious-belief label, profile, or category about you. The fact that you use this App is not treated by us as information about your religious beliefs. If you voluntarily mention faith-related matters in your text input for the AI devotional, that input is processed solely to generate your devotional (see Section 4) and is never used to profile or categorize you.</li>
-    </ul>
-    <p><strong>Exception — AI Devotional Feature:</strong> When you use the AI devotional feature, your text input is transmitted to our server and processed by a third-party AI provider to generate your devotional. The input is never written to any server log; it is stored only as part of your devotional history under your account (up to 50 entries — see Section 3), where you can revisit or delete it. See Section 4 for details.</p>
-    <p><strong>Operational &amp; Security Data:</strong> To verify subscriptions and entitlements and to prevent abuse, our server records a stable, anonymous, app-scoped identifier issued by Sign in with Apple (of the form apple_&lt;sub&gt;, derived from Apple's user identifier for this app; it contains no name or email), your subscription-entitlement binding (an Apple transaction identifier), a per-device public key issued by Apple's App Attest service, and the requesting IP address. These are used solely for entitlement verification, rate limiting, and abuse prevention — they are not linked to your name, email, or any other identity, and are not used for any other purpose. The app identifier, entitlement binding, and device public key are stored in a managed database hosted in the European Union, so these checks survive server restarts; they are removed when you delete your account in the app. The requesting IP address is held only in the server's volatile memory for as long as needed for these checks, is never written to the database, and is cleared whenever the server process restarts; it may also appear in standard operational and security logs retained by our hosting provider (Render) for its standard log retention period — currently about 7 days on our (free) plan, and up to about 30 days if the plan is upgraded.</p>
-    <p><strong>Error reports:</strong> If the app crashes or hits an unexpected error, it may send a technical report to our own server (app platform, app version, error type, error message, and stack trace). These reports contain no account identifier and no devotional content — long passages of your own text that could appear inside an error message are automatically redacted before anything leaves your device. Reports go only into our hosting provider's standard logs (retention as above) and are never stored in a database.</p>
-    <p><strong>Account identifier stored on your device:</strong> For the optional AI devotional feature, Sign in with Apple gives our server a stable, anonymous identifier (never your email or name). A copy of this anonymous identifier is kept in your device's secure keychain so that your session is preserved when you reinstall the app on the same device. Our server also retains this anonymous identifier (together with the entitlement binding and device public key described above) in its EU-hosted database, solely for entitlement verification and abuse prevention. It is not used for tracking and is not shared with advertisers. Signing out clears the local copy; deleting your account from within the app removes both the local copy and the server-side records. The Apple ID credential itself is managed by you under your device's Apple ID settings.</p>
-    <p><strong>Sign in with Apple (AI feature, optional):</strong> To use the AI devotional feature, the app offers Sign in with Apple. We request <strong>no scopes</strong>, so Apple provides our server only a stable, anonymous user identifier (never your email or name). Our server verifies Apple's cryptographic signature on this identifier and issues its own short-lived session. Your subscription entitlement is verified directly from the Apple-signed StoreKit 2 transaction your device presents — never via a third party — so it is bound to your verified identity and cannot be impersonated. You can use the app fully without signing in except for the AI feature, and you can delete your account at any time in Settings (this clears our cached session and entitlement data; the Apple ID credential itself, and any active subscription, are managed by you under your device's Apple ID settings).</p>
-    <p><strong>Curated audio &amp; verse notes (what we do NOT store):</strong> Streaming the curated read-aloud voices and opening a plain-language verse note both require signing in (for stream/entitlement authorization). These requests carry only your anonymous session identifier, the passage or verse you opened, and — for notes — your Premium status; we do not create or keep any list of the passages you have played or the verses you have looked up. The narration files and note texts are content prepared on our side, not your personal content.</p>
-
-    <h2>3. Where Your Content Is Stored</h2>
-    <p>The following data is stored <strong>only on your device</strong> and is never sent to our servers:</p>
-    <ul>
-        <li>Your language preference (English/Chinese)</li>
-        <li>Your dark mode preference</li>
-        <li>Your daily-reminder settings and open-streak counter</li>
-        <li>Your AI data-use consent setting</li>
-    </ul>
-    <p>You can clear this local data at any time via the app's "Reset App Settings" action or by deleting the app.</p>
-    <p><strong>Your bookmarks and devotional history (account data, sign-in required):</strong> When you are signed in, your bookmarked verses and your recent AI devotionals — <strong>including the situation text you entered</strong> — are stored on our servers in a managed database hosted in the European Union, so they follow you when you reinstall the app or move to a new device. Each list holds at most 50 entries (nothing is auto-deleted; you manage the list yourself). You can remove individual history entries in the app (long-press a recent entry), and deleting your account in Settings removes all of them. Crisis-help responses are never saved to your history.</p>
-
-    <h2>4. AI-Generated Devotional Content</h2>
-    <p><strong>Sensitive information, never sold:</strong> The questions you share and the prayers and devotional content you write are among the most personal things anyone can entrust to an app. We treat them as <strong>sensitive information</strong>: encrypted in transit, never written to logs or usage statistics, and deletable by you at any time. <strong>We do not sell any user data — to anyone, for any purpose.</strong> The app contains no advertising and no third-party trackers, and we have no data-broker relationships of any kind.</p>
-    <p>When you use the AI devotional feature, the following occurs:</p>
-    <ul>
-        <li>Your text input (describing your situation) is sent to our server to generate a personalized devotional.</li>
-        <li>We process this input solely for generating the devotional response.</li>
-        <li><strong>Your input is never written to server logs.</strong> It is stored only as part of your devotional history under your account (see Section 3): the generated devotional is saved together with the text you entered, so you can revisit past devotionals on any device — up to 50 entries, each deletable in the app, and all removed when you delete your account. Crisis-help responses are never stored.</li>
-        <li>AI-generated content is for encouragement only, <strong>may be inaccurate or reflect biases</strong>, and does not constitute professional counseling, medical or mental-health advice, or religious authority. Verify important matters against Scripture and consult qualified professionals as needed.</li>
-    </ul>
-    <p><strong>Legal basis for processing (European users):</strong> Under the EU General Data Protection Regulation (GDPR), we process your text input for AI devotionals based on Article 9(2)(a) — your <strong>explicit consent</strong>, given when you read the consent disclosure and start using the app (or, if you skip past it, the first time you tap "Generate"). You may withdraw this consent at any time — see "Withdrawing AI consent" in Section 9. Withdrawal does not affect the lawfulness of processing before withdrawal.</p>
-    <p><strong>Automated decision-making:</strong> The AI devotional is generated entirely by automated means without human review. Under GDPR Article 22, you have the right not to be subject to a decision based solely on automated processing where it produces legal effects or similarly significantly affects you. The devotional content is presented as encouragement only — it does not constitute professional advice (medical, mental-health, legal, or financial) and is not used to make any decision about you as an individual. If you object to receiving AI-generated content without human oversight, please do not use this feature.</p>
-    <p><strong>Data controller and processor:</strong> For purposes of applicable data-protection law, <strong>we (the app developer) are the data controller</strong> — we decide what data is processed and why. <strong>Mistral AI (a French/European company) is the data processor</strong>, acting on our instructions to generate the devotional content. Your relationship with Mistral is governed by Mistral's own privacy policy and terms.</p>
-    <p><strong>Where your input is processed:</strong> Our backend servers are located in the <strong>European Union</strong> (Frankfurt, Germany). When you use the AI devotional feature, your text input is transmitted to these EU-based servers, and our AI provider (Mistral) also processes it in the European Union (EU data residency is Mistral's default). After your devotional is generated, the input lives only in your account's devotional history (see Section 3) — never in any server log.</p> <p><strong>Data residency and transfers:</strong> Your input is processed and stored within the European Union — both our backend (Frankfurt, Germany) and our AI provider (Mistral) operate in the EU. Should any processing ever need to occur outside the EU in the future, we would rely on the Standard Contractual Clauses approved by the European Commission (or an equivalent lawful safeguard). <strong>We do not transfer your data to China, or to any jurisdiction lacking an adequate level of data protection.</strong></p>
-    <p><strong>Plain-language verse notes:</strong> The notes shown when you long-press a verse in the Bible reader are pre-generated by AI on our side (from the public-domain Bible text, with no input from you) and served read-only from our server; they are labeled as AI-generated in the app. Opening a note sends only the verse reference and your session (for Premium entitlement checking) — see Section 2 for what is and is not stored.</p>
-
-    <h2>5. Third-Party Services</h2>
-    <p>Our app uses the following third-party services:</p>
-    <ul>
-        <li><strong>AI Provider:</strong> To generate devotional content, your text input is sent to <strong>Mistral AI</strong> (a French/European company), which processes it in the European Union with EU data residency by default. We rely on Mistral's EU data-residency commitments and data-processing terms to protect your input during processing.
-            <ul>
-                <li><strong>No training on your input:</strong> We use Mistral AI's <em>paid</em> API. Under Mistral's <a href="https://legal.mistral.ai/terms/commercial-terms-of-service">Commercial Terms</a> (Section 4.2), Mistral does not use Customer Data (your input) or Outputs to train its models.</li>
-                <li><strong>Retention for abuse monitoring:</strong> Per Mistral's <a href="https://legal.mistral.ai/terms/privacy-policy">Privacy Policy</a> (Section 5), Mistral retains API inputs and outputs for up to 30 rolling days by default to monitor abuse (Zero Data Retention is available on certain enterprise plans).</li>
-            </ul>
-            See Mistral's Commercial Terms (training) and Privacy Policy (retention) for details.</li>
-        <li><strong>Purchases &amp; Subscriptions (Apple App Store):</strong> When you purchase or restore Premium, your transaction is processed entirely by Apple's App Store. We verify your Premium entitlement server-side against Apple using the Apple-signed StoreKit 2 transaction your device presents — no third-party entitlement SDK is involved. Apple receives only what it already processes as the purchase facilitator; we receive no name, email, or contact information, and nothing about your purchase is shared with any analytics or tracking service. See <a href="https://www.apple.com/legal/privacy">Apple's Privacy Policy</a>.</li>
-        <li><strong>Audio delivery (Cloudflare R2):</strong> The curated read-aloud chapters are stored on and delivered from Cloudflare R2 object storage, via short-lived signed links minted by our EU backend. The audio files are narrations of public-domain Bible text and contain no personal data; Cloudflare does not receive your account identifier from us.</li>
-        <li><strong>Hosting &amp; database (Render, Supabase):</strong> Our backend API runs on <strong>Render</strong> (EU region, Frankfurt) and its managed database is hosted by <strong>Supabase</strong> in the European Union. They process the operational data described in Section 2 (anonymous identifiers, entitlement bindings, device public keys) and the anonymous feature events described above, strictly on our instructions as infrastructure providers — they have no billing relationship with you and no ability to contact you.</li>
-    </ul>
-    <p>We do not integrate any advertising networks, social media SDKs, or tracking tools.</p>
-
-    <h2>6. Children's Privacy</h2>
-    <p>The App is not directed to anyone under 18, and we do not knowingly collect personal data from anyone under 18. If we learn we have collected personal data from anyone under 18, we will delete it. If you believe someone under 18 has provided us personal data, contact us at jidutu093@gmail.com.</p>
-
-    <h2>7. Data Security</h2>
-    <p>We implement appropriate technical measures to protect any data transmitted between your device and our servers, including HTTPS encryption.</p>
-
-    <h2>8. Changes to This Policy</h2>
-    <p>We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated "Last updated" date.</p>
-
-    <h2>9. Your Regional Privacy Rights</h2>
-    <p>If you are in a region with data-protection laws — such as the CCPA/CPRA (California, United States), the UK-GDPR and EU-GDPR (United Kingdom / European Union), PIPEDA (Canada), the Privacy Act (Australia), or the PDPA (Singapore / Malaysia) — you may have rights over your personal data, including the right to access, correct, or delete it, and to object to or opt out of certain processing. Under these laws, the data described in this policy (such as the anonymous app identifier and IP address in Section 2, and the text you submit to the AI devotional feature in Section 4) may qualify as personal data, so these rights can apply. To exercise any right, or to ask what data we hold about you, contact us at jidutu093@gmail.com and we will respond promptly. Your language and display preferences are stored <strong>only on your device</strong>, under your sole control; your bookmarks and devotional history are stored under your account on our EU-hosted servers (see Section 3) and are removed when you delete your account.</p>
-    <p><strong>Response timeline.</strong> We respond to verified requests within 30 days; where a request is complex, we may extend this period and will inform you of the extension and the reason.</p>
-    <p><strong>Right to lodge a complaint (EEA and UK users):</strong> If you believe our processing of your personal data infringes data-protection law, you have the right to lodge a complaint with your local data-protection supervisory authority (in particular, in the EU/EEA member state of your habitual residence, place of work, or the place of the alleged infringement). For users in the Netherlands, the supervisory authority is the Autoriteit Persoonsgegevens (<a href="https://autoriteitpersoonsgegevens.nl">autoriteitpersoonsgegevens.nl</a>). We encourage you to contact us first so we can resolve your concern directly.</p>
-    <p><strong>Limits on deletion:</strong> Once your text input has been transmitted to the AI provider to generate a devotional, we cannot access or delete it after the fact — its retention and deletion are governed by the provider's privacy policy. Our server's operational records (Section 2: the anonymous app identifier, the subscription-entitlement binding, and the device public key) are stored in our EU-hosted database; deleting your account from within the app removes them, along with your bookmarks and devotional history (Section 3). One anonymous item is retained after account deletion: a per-day count of AI generations — a number keyed only to the anonymous app identifier, containing no content — kept solely to prevent quota abuse through repeated account deletion. The requesting IP address is held only in volatile memory — never in the database — and may also appear in standard hosting-provider logs retained for a limited operational period. To request deletion of any such log data, contact us.</p>
-    <p><strong>Withdrawing AI consent:</strong> Because your text input is shared with a third-party AI provider (Section 5) to generate devotionals, we obtain your explicit consent first (Section 4). You can withdraw that consent at any time from within the app: open <strong>Settings ▸ AI Data Use ▸ Revoke Consent</strong>. Once revoked, your input is no longer sent to the AI provider, and you cannot generate AI devotionals until you consent again (the next attempt re-prompts you). The daily verse and bookmarks remain fully available. Note that the separate "Clear All Local Data" action also resets this consent. Withdrawal does not affect the lawfulness of any processing carried out before you withdrew.</p>
-
-    <h2>10. Contact Us</h2>
-    <div class="contact">
-        <p>If you have questions about this Privacy Policy, please contact us at:</p>
-        <p><strong>Email:</strong> jidutu093@gmail.com</p>
-    </div>
-
-    <hr style="margin:48px 0;border:none;border-top:1px solid #e0e0e0;">
-
-
-      <p><a href="./app.html">App</a> · <a href="./terms.html">Terms of Use</a> · <a href="./support.html">Support</a> · <a href="mailto:jidutu093@gmail.com">jidutu093@gmail.com</a></p>
-    </section>
-<section class="langblock" data-lang="zh">
-    <h1>中文圣经：AI查经、读经、祷告 隐私政策(简体中文)</h1>
-    <p class="updated">最后更新:2026年11月23日</p>
-
-    <h2>1. 引言</h2>
-    <p>中文圣经：AI查经、读经、祷告("我们")致力于保护您的隐私。本隐私政策说明您使用本移动应用时,我们如何处理信息。</p>
-
-    <h2>2. 我们收集和处理的信息</h2>
-    <p>本应用在设计上尽可能少地处理数据。每日经文与主屏小组件<strong>无需任何账号</strong>即可使用;收藏经文与 AI 灵修功能使用 <strong>Sign in with Apple(通过 Apple 登录)</strong>,将您的内容保存在专属账号下(见下文)。我们<strong>不</strong>收集您的姓名、电子邮件、电话号码或联系方式。具体而言:</p>
-    <ul>
-        <li><strong>阅读无需账号</strong>——每日经文与主屏小组件无需任何账号即可使用。收藏经文与 AI 灵修功能需通过 Sign in with Apple 登录;我们<strong>不申请邮箱或姓名</strong>(不请求任何 scope),Apple 仅向我们的服务器返回一个稳定的匿名用户标识。</li>
-        <li><strong>不收集个人数据</strong>——我们不收集您的姓名、电子邮件、电话号码或任何其他身份识别信息。</li>
-        <li><strong>无第三方分析</strong>——我们不使用任何分析 SDK(如 Google Analytics、Firebase 等)。应用仅向我们自有后端发送少量<strong>匿名的自有功能事件</strong>(例如某功能被打开):不含账号标识、不含内容、不含您输入的任何文字。您阅读、收听或查阅的内容不会记录到您的账号。这些事件存储在我们的欧盟数据库中,90 天后自动删除。</li>
-        <li><strong>无广告或硬件标识符</strong>——我们不收集 IDFA、位置数据或设备硬件 ID,也没有任何第三方 SDK 接收设备标识。订阅权益由 Apple 的 StoreKit 2 直接验证(应用将自身的 Apple 签名交易呈现给我们的服务器)。(可选的 AI 功能,权益与配额以 Sign in with Apple 提供的稳定匿名标识为键——见下文。)</li>
-        <li><strong>不进行宗教或其他特殊类别画像。</strong>本应用提供基督教灵修内容,但我们不会要求您声明您的宗教信仰,也不会为您分配、存储或处理任何关于您的宗教信仰标签、画像或分类。您使用本应用这一事实本身,不被我们视为有关您宗教信仰的信息。若您在 AI 灵修功能的文本输入中自愿提及信仰相关内容,该输入仅用于生成您的灵修(详见第 4 节),绝不用于对您画像或分类。</li>
-    </ul>
-    <p><strong>例外——AI 灵修功能:</strong>当您使用 AI 灵修功能时,您的文本输入会传输到我们的服务器,并由第三方 AI 提供商处理以生成灵修内容。输入文本绝不会写入任何服务器日志;它仅作为您账号下的灵修历史的一部分存储(上限 50 条——详见第 3 节),您可随时回看或删除。详见第 4 节。</p>
-    <p><strong>运营与安全数据:</strong>为验证订阅与权益并防止滥用,我们的服务器会记录一个由 Sign in with Apple 签发的稳定的匿名应用级标识符(apple_&lt;sub&gt; 形态,由 Apple 为本应用分配的用户标识派生,不含姓名/邮箱)、您的订阅权益绑定(Apple 交易标识符)、由 Apple App Attest 服务签发的每设备公钥,以及请求 IP 地址。这些信息仅用于权益验证、限流与防滥用——不与您的姓名、邮箱或任何其他身份信息关联,不以其他用途使用。其中,应用标识符、权益绑定与设备公钥保存在一个位于欧盟的托管数据库中,以便这些检查在服务器重启后仍然有效;在应用内删除账号时会一并删除。请求 IP 地址仅保存在服务器的易失性内存中,仅在这些检查所需期间保留,绝不会写入数据库,服务器进程重启时即清除;它也可能出现在托管服务商(Render)按其标准日志保留期——我们当前(免费)套餐约 7 天,升级套餐至多约 30 天——保留的标准运营/安全日志中。</p>
-    <p><strong>错误上报:</strong>当应用崩溃或遇到意外错误时,可能向我们的自有服务器发送一份技术报告(应用平台、应用版本、错误类型、错误消息与堆栈)。这些报告不含账号标识、不含灵修内容——错误消息中若出现您本人输入的大段文字,会在离开设备前被自动打码。报告仅写入托管服务商的标准日志(保留期同上),绝不存入数据库。</p>
-    <p><strong>存储在您设备上的账号标识：</strong>使用可选的 AI 灵修功能时,Sign in with Apple 会向我们的服务器提供一个稳定的匿名标识(绝非您的邮箱或姓名)。该匿名标识的一份副本保存在您设备的安全钥匙串中,以便在同一设备上重装应用后,您的登录会话仍能保留。我们的服务器也会把这个匿名标识(连同上述权益绑定与设备公钥)保存在其位于欧盟的托管数据库中,仅用于权益验证与防滥用。该标识不用于追踪,也不与广告商共享。退出登录会清除本地副本;在应用内删除账号会同时删除本地副本与服务端记录。Apple ID 凭据本身由您在设备的 Apple ID 设置中管理。</p>
-    <p><strong>Sign in with Apple（AI 功能，可选）：</strong>使用 AI 灵修功能时，应用提供 Sign in with Apple。我们<strong>不申请任何 scope</strong>，因此 Apple 仅向我们的服务器提供一个稳定的匿名用户标识（绝非您的邮箱或姓名）。我们的服务器校验 Apple 对该标识的密码学签名后签发自有的短期会话。您的订阅权益直接由您设备呈现的 Apple 签名 StoreKit 2 交易验证——不经任何第三方——因此绑定到经核验的身份、无法被冒充。除 AI 功能外，您无需登录即可使用本应用；您可随时在"设置"中删除账号（将清除我们缓存的会话与权益数据；Apple ID 凭据本身及任何有效订阅由您在设备的 Apple ID 设置中管理）。</p>
-    <p><strong>精选音色与经文解读（我们不存储什么）：</strong>在线播放精选朗读音色、打开大白话解读均需登录（用于流媒体/权益鉴权）。这类请求仅携带您的匿名会话标识、您打开的章卷或经文，以及（解读）您的 Premium 状态；我们不会生成或保留任何"您播放过哪些章、查阅过哪些经文"的清单。朗读音频与解读文案是我们在服务端预备好的内容，不是您的个人内容。</p>
-
-    <h2>3. 您的内容存储在哪里</h2>
-    <p>以下数据<strong>仅存储在您的设备上</strong>,绝不会发送到我们的服务器:</p>
-    <ul>
-        <li>您的语言偏好(英文/中文)</li>
-        <li>您的深色模式偏好</li>
-        <li>您的每日提醒设置与连续打卡计数</li>
-        <li>您的 AI 数据使用同意状态</li>
-    </ul>
-    <p>您可随时通过应用内的「重置应用设置」或卸载应用来清除这些本地数据。</p>
-    <p><strong>您的收藏与灵修历史(账号数据,需登录):</strong>登录后,您收藏的经文与最近生成的 AI 灵修——<strong>包括您输入的处境文本</strong>——存储在我们位于欧盟的托管数据库中,重装应用或更换设备后登录即可恢复。每个列表最多保存 50 条(不会自动删除,由您自行管理);您可在应用内删除单条历史记录(长按),在「设置」中删除账号则会全部移除。危机求助回应绝不会保存进历史。</p>
-
-    <h2>4. AI 生成的灵修内容</h2>
-    <p><strong>敏感信息，永不售卖：</strong>您写下的问题、祷告与灵修内容，是一个人能托付给应用的最私密的东西。我们将它们作为<strong>敏感信息</strong>对待：传输加密、绝不写入日志或使用统计、您可随时删除。<strong>我们不出售任何用户数据——不向任何人、为任何目的。</strong>应用内没有广告、没有第三方追踪器，我们与任何数据经纪商不存在任何关系。</p>
-    <p>使用 AI 灵修功能时:</p>
-    <ul>
-        <li>您的文本输入(描述您的处境)会发送到我们的服务器,用于生成个性化灵修。</li>
-        <li>我们仅将此输入用于生成灵修回复。</li>
-        <li><strong>您的输入绝不会写入服务器日志。</strong>它仅作为您账号下灵修历史的一部分存储(详见第 3 节):生成的灵修与您输入的文本一并保存,方便您在任何设备上回顾——上限 50 条,可逐条删除,删除账号即全部移除。危机求助回应绝不存储。</li>
-        <li>AI 生成内容仅供鼓励参考,<strong>可能不准确或带有偏见</strong>,不构成专业心理咨询、医疗或心理健康建议,也不构成宗教权威指导。重要事项请对照《圣经》核实,并按需咨询合格的专业人士。</li>
-    </ul>
-    <p><strong>您的输入在何处处理:</strong>我们的后端服务器位于<strong>欧盟</strong>(德国法兰克福)。使用 AI 灵修功能时,您的文本输入会传输到这些位于欧盟的服务器,我们的 AI 提供商(Mistral)也在欧盟(EU 数据驻留为 Mistral 默认设置)处理您的输入。灵修生成后,该输入仅存于您账号的灵修历史中(详见第 3 节)——绝不会出现在任何服务器日志里。</p> <p><strong>数据驻留与传输:</strong>您的输入在欧盟境内处理与存储——我们的后端(德国法兰克福)与 AI 提供商(Mistral)均在欧盟运营。若将来确有必要在欧盟境外处理,我们将依据欧盟委员会批准的标准合同条款(SCC)(或同等有效的合法保障机制)。<strong>我们不会将您的数据传输至中国,或任何不具备充分数据保护水平的司法管辖区。</strong></p>
-    <p><strong>大白话解读：</strong>在圣经阅读器中长按经文时显示的解读，由我们在服务端基于公有领域圣经文本预先用 AI 生成（不涉及您的任何输入），以只读方式下发；应用内明确标注其为 AI 生成。打开解读仅发送该节经文的引用与您的会话（用于 Premium 权益校验）——存储与否详见第 2 节。</p>
-    <p><strong>法律依据（欧盟用户）：</strong>根据 GDPR，我们处理您的文本输入以生成 AI 灵修的合法性基础为 <strong>第 9(2)(a) 条——您的明确同意</strong>，您在阅读同意说明并开始使用本应用时即视为同意（若您跳过，则在首次点击"生成"时征求）。您可以随时撤回该同意——详见第 9 节"撤回同意"。撤回不影响撤回前基于同意进行的处理的合法性。</p>
-    <p><strong>自动化决策：</strong>AI 灵修完全通过自动化方式生成，未经人工审核。根据 GDPR 第 22 条，您有权不受仅基于自动处理作出的决策的约束，当该决策对您产生法律效力或类似重大影响时。灵修内容仅供鼓励参考，不构成专业建议（医疗、心理健康、法律或财务），也不用于对您个人作出任何决定。若您不希望接收未经人工审核的 AI 生成内容，请勿使用此功能。</p>
-    <p><strong>数据控制者与处理者：</strong>根据适用数据保护法，<strong>我们（应用开发者）是数据控制者</strong>——决定处理哪些数据及为何处理。<strong>Mistral AI（法国/欧洲公司）是数据处理者</strong>，按照我们的指示生成灵修内容。您与 Mistral 的关系受 Mistral 自身隐私政策与条款的约束。</p>
-
-    <h2>5. 第三方服务</h2>
-    <p>本应用使用以下第三方服务:</p>
-    <ul>
-        <li><strong>AI 提供商：</strong>为生成灵修内容，您的文本输入会发送给 <strong>Mistral AI</strong>（法国/欧洲公司），在欧盟处理，数据默认驻留于欧盟。我们依托 Mistral 的欧盟数据驻留承诺及数据处理条款，在处理过程中保护您的输入。
-            <ul>
-                <li><strong>不会用您的输入训练:</strong>我们使用 Mistral AI 的<em>付费</em> API。根据 Mistral 的<a href="https://legal.mistral.ai/terms/commercial-terms-of-service">《商业服务条款》</a>(第 4.2 条),Mistral 不会将客户数据(您的输入)或输出用于训练其模型。</li>
-                <li><strong>为滥用监测保留：</strong>根据 Mistral 的<a href="https://legal.mistral.ai/terms/privacy-policy">《隐私政策》</a>(第 5 节),Mistral 默认将 API 输入与输出保留最长 30 个滚动日，用于反滥用监测（特定企业方案可启用零数据保留）。</li>
-            </ul>
-            详见 Mistral 的《商业服务条款》（训练）与《隐私政策》（留存）。</li>
-        <li><strong>购买与订阅(Apple App Store):</strong>当您购买或恢复 Premium 时,交易完全由 Apple App Store 处理。我们在服务器端使用您设备呈现的 Apple 签名 StoreKit 2 交易向 Apple 验证您的 Premium 权益——不涉及任何第三方权益 SDK。Apple 仅接收其作为购买处理方本就处理的内容;我们不接收您的姓名、电子邮件或联系信息,也不将您的任何购买信息共享给任何分析或追踪服务。参见 <a href="https://www.apple.com/legal/privacy">Apple 隐私政策</a>。</li>
-        <li><strong>音频分发（Cloudflare R2）：</strong>精选朗读章节存储于 Cloudflare R2 对象存储并经其分发——下载链接为我们的欧盟后端签发的短期签名链接。音频文件本身是公有领域圣经文本的朗读，不含任何个人数据；Cloudflare 不会从我们处收到您的账号标识。</li>
-        <li><strong>托管与数据库(Render、Supabase):</strong>我们的后端 API 运行于 <strong>Render</strong>(欧盟区域,法兰克福),其托管数据库由 <strong>Supabase</strong> 位于欧盟的服务提供。它们仅按我们的指示作为基础设施提供方处理第 2 节所述的运营数据(匿名标识、权益绑定、设备公钥)与前述匿名功能事件——与您不存在任何计费关系,也无法联络您。</li>
-    </ul>
-    <p>我们不集成任何广告网络、社交媒体 SDK 或追踪工具。</p>
-
-    <h2>6. 儿童隐私</h2>
-    <p>本应用不面向 18 岁以下人员,我们不会有意收集 18 岁以下人员的个人数据。若我们得知收集了 18 岁以下人员的个人数据,将予以删除。若您认为有未满 18 岁者向我们提供了个人数据,请联系 jidutu093@gmail.com。</p>
-
-    <h2>7. 数据安全</h2>
-    <p>我们采取适当的技术措施保护您设备与服务器之间传输的任何数据,包括 HTTPS 加密。</p>
-
-    <h2>8. 政策变更</h2>
-    <p>我们可能不时更新本隐私政策。任何变更将反映在本页面,并更新"最后更新"日期。</p>
-
-    <h2>9. 您的地区隐私权利</h2>
-    <p>如果您所在地区有数据保护法律——如美国加州 CCPA/CPRA、英国 UK-GDPR、欧盟 GDPR、加拿大 PIPEDA、澳大利亚隐私法、新加坡/马来西亚 PDPA——您可能对您的个人数据享有权利,包括访问、更正、删除,以及反对或退出某些处理。根据这些法律,本政策所述数据(如第 2 节的匿名应用标识符与 IP 地址,以及第 4 节您提交给 AI 灵修功能的文本)可能构成个人数据,因此这些权利可能适用。如需行使任何权利,或想了解我们持有您的哪些数据,请联系 jidutu093@gmail.com,我们将及时回复。您的语言和显示偏好<strong>仅存储在您的设备上</strong>,完全由您控制;您的收藏与灵修历史存储在您账号下的欧盟服务器上(详见第 3 节),删除账号时一并移除。</p>
-    <p><strong>响应时限。</strong>我们将在 30 天内回复经验证的请求;若请求复杂,我们可能延长该期限并告知您延期及原因。</p>
-    <p><strong>向监管机构投诉的权利（EEA 及英国用户）：</strong>如果您认为我们对您个人数据的处理违反了数据保护法律，您有权向当地数据保护监管机构提出投诉（特别是在您习惯居住地、工作地或涉嫌侵权地的 EU/EEA 成员国）。荷兰用户可联系 Autoriteit Persoonsgegevens（<a href="https://autoriteitpersoonsgegevens.nl">autoriteitpersoonsgegevens.nl</a>）。我们建议您先联系我们，以便我们直接解决您的关切。</p>
-    <p><strong>删除的局限：</strong>您的文本输入一旦传输给 AI 提供商用于生成灵修，我们事后便无法访问或删除，其留存与删除受提供商隐私政策约束。我们服务器的运营记录（第 2 节所述的匿名应用标识符、订阅权益绑定与设备公钥）保存在我们位于欧盟的托管数据库中；在应用内删除账号即可删除这些记录,连同您的收藏与灵修历史(第 3 节)。注销后仍保留一项匿名数据:每日 AI 生成次数计数——一个仅以匿名应用标识为键、不含任何内容的数字——留存的唯一目的是防止通过反复注销刷新用量上限。请求 IP 地址仅保存在易失性内存中——绝不写入数据库——也可能出现在托管服务商为运营期保留的标准日志中。如需删除任何此类日志数据，请联系我们。</p>
-    <p><strong>撤回同意：</strong>由于您的文本输入会共享给第三方 AI 提供商（第 5 节）以生成灵修，我们会事先取得您的明确同意（第 4 节）。您可随时在应用内撤回该同意：进入「设置 ▸ AI 数据使用 ▸ 撤回同意」。撤回后，您的输入不再发送给 AI 提供商，在您重新同意之前将无法生成 AI 灵修（下次尝试时会再次征求同意）。每日经文与收藏不受影响。另请注意，「清除所有本地数据」操作也会重置该同意。撤回不影响撤回前基于同意进行的处理的合法性。</p>
-
-    <h2>10. 联系我们</h2>
-    <div class="contact">
-        <p>如对本隐私政策有任何问题,请联系:</p>
-        <p><strong>邮箱:</strong> jidutu093@gmail.com</p>
-    </div>
-
-      <p><a href="./app.html">应用主页</a> · <a href="./terms.html">服务条款</a> · <a href="./support.html">支持中心</a> · <a href="mailto:jidutu093@gmail.com">jidutu093@gmail.com</a></p>
-    </section>
-<section class="langblock" data-lang="zh-Hant">
-    <h1>中文聖經：AI查經、讀經、禱告 隱私政策(繁體中文)</h1>
-    <p class="updated">最後更新:2026年11月23日</p>
-
-    <h2>1. 引言</h2>
-    <p>中文聖經：AI查經、讀經、禱告("我們")致力於保護您的隱私。本隱私政策說明您使用本行動應用時,我們如何處理資訊。</p>
-
-    <h2>2. 我們收集和處理的資訊</h2>
-    <p>本應用在設計上儘可能少地處理資料。每日經文與主屏小組件<strong>無需任何帳號</strong>即可使用;收藏經文與 AI 靈修功能使用 <strong>Sign in with Apple(通過 Apple 登入)</strong>,將您的內容保存在專屬帳號下(見下文)。我們<strong>不</strong>收集您的姓名、電子郵件、電話號碼或聯絡方式。具體而言:</p>
-    <ul>
-        <li><strong>閱讀無需帳號</strong>——每日經文與主屏小組件無需任何帳號即可使用。收藏經文與 AI 靈修功能需通過 Sign in with Apple 登入;我們<strong>不申請電子郵件或姓名</strong>(不請求任何 scope),Apple 僅向我們的伺服器返回一個穩定的匿名用戶標識。</li>
-        <li><strong>不收集個人資料</strong>——我們不收集您的姓名、電子郵件、電話號碼或任何其他身份識別資訊。</li>
-        <li><strong>無第三方分析</strong>——我們不使用任何分析 SDK(如 Google Analytics、Firebase 等)。應用僅向我們自有後端發送少量<strong>匿名的自有功能事件</strong>(例如某功能被打開):不含帳號標識、不含內容、不含您輸入的任何文字。您閱讀、收聽或查閱的內容不會記錄到您的帳號。這些事件儲存在我們的歐盟資料庫中,90 天後自動刪除。</li>
-        <li><strong>無廣告或硬體標識符</strong>——我們不收集 IDFA、位置資料或設備硬體 ID,也沒有任何第三方 SDK 接收設備標識。訂閱權益由 Apple 的 StoreKit 2 直接驗證(應用將自身的 Apple 簽名交易呈現給我們的伺服器)。(可選的 AI 功能,權益與配額以 Sign in with Apple 提供的穩定匿名標識為鍵——見下文。)</li>
-        <li><strong>不進行宗教或其他特殊類別畫像。</strong>本應用提供基督教靈修內容,但我們不會要求您聲明您的宗教信仰,也不會為您分配、存儲或處理任何關於您的宗教信仰標籤、畫像或分類。您使用本應用這一事實本身,不被我們視為有關您宗教信仰的資訊。若您在 AI 靈修功能的文本輸入中自願提及信仰相關內容,該輸入僅用於生成您的靈修(詳見第 4 節),絕不用於對您畫像或分類。</li>
-    </ul>
-    <p><strong>例外——AI 靈修功能:</strong>當您使用 AI 靈修功能時,您的文本輸入會傳輸到我們的伺服器,並由第三方 AI 提供商處理以生成靈修內容。輸入文本絕不會寫入任何伺服器日誌;它僅作為您帳號下的靈修歷史的一部分存儲(上限 50 條——詳見第 3 節),您可隨時回看或刪除。詳見第 4 節。</p>
-    <p><strong>運營與安全資料:</strong>為驗證訂閱與權益並防止濫用,我們的伺服器會記錄一個由 Sign in with Apple 簽發的穩定的匿名應用級標識符(apple_&lt;sub&gt; 形態,由 Apple 為本應用分配的用戶標識派生,不含姓名/電子郵件)、您的訂閱權益綁定(Apple 交易標識符)、由 Apple App Attest 服務簽發的每設備公鑰,以及請求 IP 地址。這些資訊僅用於權益驗證、限流與防濫用——不與您的姓名、電子郵件或任何其他身份資訊關聯,不以其他用途使用。其中,應用標識符、權益綁定與設備公鑰保存在一個位於歐盟的託管資料庫中,以便這些檢查在伺服器重啓後仍然有效;在應用內刪除帳號時會一併刪除。請求 IP 地址僅保存在伺服器的易失性內存中,僅在這些檢查所需期間保留,絕不會寫入資料庫,伺服器進程重啓時即清除;它也可能出現在託管服務商(Render)按其標準日誌保留期——我們當前(免費)套餐約 7 天,升級套餐至多約 30 天——保留的標準運營/安全日誌中。</p>
-    <p><strong>錯誤上報:</strong>當應用崩潰或遇到意外錯誤時,可能向我們的自有伺服器發送一份技術報告(應用平臺、應用版本、錯誤類型、錯誤消息與堆棧)。這些報告不含帳號標識、不含靈修內容——錯誤消息中若出現您本人輸入的大段文字,會在離開設備前被自動打碼。報告僅寫入托管服務商的標準日誌(保留期同上),絕不存入資料庫。</p>
-    <p><strong>存儲在您設備上的帳號標識：</strong>使用可選的 AI 靈修功能時,Sign in with Apple 會向我們的伺服器提供一個穩定的匿名標識(絕非您的電子郵件或姓名)。該匿名標識的一份副本保存在您設備的安全鑰匙串中,以便在同一設備上重裝應用後,您的登入會話仍能保留。我們的伺服器也會把這個匿名標識(連同上述權益綁定與設備公鑰)保存在其位於歐盟的託管資料庫中,僅用於權益驗證與防濫用。該標識不用於追蹤,也不與廣告商共享。登出會清除本地副本;在應用內刪除帳號會同時刪除本地副本與服務端記錄。Apple ID 憑據本身由您在設備的 Apple ID 設定中管理。</p>
-    <p><strong>Sign in with Apple（AI 功能，可選）：</strong>使用 AI 靈修功能時，應用提供 Sign in with Apple。我們<strong>不申請任何 scope</strong>，因此 Apple 僅向我們的伺服器提供一個穩定的匿名用戶標識（絕非您的電子郵件或姓名）。我們的伺服器校驗 Apple 對該標識的密碼學簽名後簽發自有的短期會話。您的訂閱權益直接由您設備呈現的 Apple 簽名 StoreKit 2 交易驗證——不經任何第三方——因此綁定到經核驗的身份、無法被冒充。除 AI 功能外，您無需登入即可使用本應用；您可隨時在"設定"中刪除帳號（將清除我們快取的會話與權益資料；Apple ID 憑據本身及任何有效訂閱由您在設備的 Apple ID 設定中管理）。</p>
-    <p><strong>精選音色與經文解讀（我們不存儲什麼）：</strong>在線播放精選朗讀音色、打開大白話解讀均需登入（用於流媒體/權益鑑權）。這類請求僅攜帶您的匿名會話標識、您打開的章卷或經文，以及（解讀）您的 Premium 狀態；我們不會生成或保留任何"您播放過哪些章、查閱過哪些經文"的清單。朗讀音頻與解讀文案是我們在服務端預備好的內容，不是您的個人內容。</p>
-
-    <h2>3. 您的內容存儲在哪裡</h2>
-    <p>以下資料<strong>僅存儲在您的設備上</strong>,絕不會發送到我們的伺服器:</p>
-    <ul>
-        <li>您的語言偏好(英文/中文)</li>
-        <li>您的深色模式偏好</li>
-        <li>您的每日提醒設定與連續打卡計數</li>
-        <li>您的 AI 資料使用同意狀態</li>
-    </ul>
-    <p>您可隨時通過應用內的「重置應用設定」或解除安裝應用來清除這些本地資料。</p>
-    <p><strong>您的收藏與靈修歷史(帳號資料,需登入):</strong>登入後,您收藏的經文與最近生成的 AI 靈修——<strong>包括您輸入的處境文本</strong>——存儲在我們位於歐盟的託管資料庫中,重裝應用或更換設備後登入即可恢復。每個列表最多保存 50 條(不會自動刪除,由您自行管理);您可在應用內刪除單條歷史記錄(長按),在「設定」中刪除帳號則會全部移除。危機求助回應絕不會保存進歷史。</p>
-
-    <h2>4. AI 生成的靈修內容</h2>
-    <p><strong>敏感資訊，永不售賣：</strong>您寫下的問題、禱告與靈修內容，是一個人能託付給應用的最私密的東西。我們將它們作為<strong>敏感資訊</strong>對待：傳輸加密、絕不寫入日誌或使用統計、您可隨時刪除。<strong>我們不出售任何用戶資料——不向任何人、為任何目的。</strong>應用內沒有廣告、沒有第三方追蹤器，我們與任何資料經紀商不存在任何關係。</p>
-    <p>使用 AI 靈修功能時:</p>
-    <ul>
-        <li>您的文本輸入(描述您的處境)會發送到我們的伺服器,用於生成個性化靈修。</li>
-        <li>我們僅將此輸入用於生成靈修回覆。</li>
-        <li><strong>您的輸入絕不會寫入伺服器日誌。</strong>它僅作為您帳號下靈修歷史的一部分存儲(詳見第 3 節):生成的靈修與您輸入的文本一併保存,方便您在任何設備上回顧——上限 50 條,可逐條刪除,刪除帳號即全部移除。危機求助回應絕不存儲。</li>
-        <li>AI 生成內容僅供鼓勵參考,<strong>可能不準確或帶有偏見</strong>,不構成專業心理諮詢、醫療或心理健康建議,也不構成宗教權威指導。重要事項請對照《聖經》核實,並按需諮詢合格的專業人士。</li>
-    </ul>
-    <p><strong>您的輸入在何處處理:</strong>我們的後端伺服器位於<strong>歐盟</strong>(德國法蘭克福)。使用 AI 靈修功能時,您的文本輸入會傳輸到這些位於歐盟的伺服器,我們的 AI 提供商(Mistral)也在歐盟(EU 資料駐留為 Mistral 預設設定)處理您的輸入。靈修生成後,該輸入僅存於您帳號的靈修歷史中(詳見第 3 節)——絕不會出現在任何伺服器日誌裡。</p> <p><strong>資料駐留與傳輸:</strong>您的輸入在歐盟境內處理與存儲——我們的後端(德國法蘭克福)與 AI 提供商(Mistral)均在歐盟運營。若將來確有必要在歐盟境外處理,我們將依據歐盟委員會批准的標準合同條款(SCC)(或同等有效的合法保障機制)。<strong>我們不會將您的資料傳輸至中國,或任何不具備充分資料保護水平的司法管轄區。</strong></p>
-    <p><strong>大白話解讀：</strong>在聖經閱讀器中長按經文時顯示的解讀，由我們在服務端基於公有領域聖經文本預先用 AI 生成（不涉及您的任何輸入），以只讀方式下發；應用內明確標註其為 AI 生成。打開解讀僅發送該節經文的引用與您的會話（用於 Premium 權益校驗）——存儲與否詳見第 2 節。</p>
-    <p><strong>法律依據（歐盟用戶）：</strong>根據 GDPR，我們處理您的文本輸入以生成 AI 靈修的合法性基礎為 <strong>第 9(2)(a) 條——您的明確同意</strong>，您在閱讀同意說明並開始使用本應用時即視為同意（若您跳過，則在首次點按"生成"時徵求）。您可以隨時撤回該同意——詳見第 9 節"撤回同意"。撤回不影響撤回前基於同意進行的處理的合法性。</p>
-    <p><strong>自動化決策：</strong>AI 靈修完全通過自動化方式生成，未經人工審核。根據 GDPR 第 22 條，您有權不受僅基於自動處理作出的決策的約束，當該決策對您產生法律效力或類似重大影響時。靈修內容僅供鼓勵參考，不構成專業建議（醫療、心理健康、法律或財務），也不用於對您個人作出任何決定。若您不希望接收未經人工審核的 AI 生成內容，請勿使用此功能。</p>
-    <p><strong>資料控制者與處理者：</strong>根據適用資料保護法，<strong>我們（應用開發者）是資料控制者</strong>——決定處理哪些資料及為何處理。<strong>Mistral AI（法國/歐洲公司）是資料處理者</strong>，按照我們的指示生成靈修內容。您與 Mistral 的關係受 Mistral 自身隱私政策與條款的約束。</p>
-
-    <h2>5. 第三方服務</h2>
-    <p>本應用使用以下第三方服務:</p>
-    <ul>
-        <li><strong>AI 提供商：</strong>為生成靈修內容，您的文本輸入會發送給 <strong>Mistral AI</strong>（法國/歐洲公司），在歐盟處理，資料預設駐留於歐盟。我們依託 Mistral 的歐盟資料駐留承諾及資料處理條款，在處理過程中保護您的輸入。
-            <ul>
-                <li><strong>不會用您的輸入訓練:</strong>我們使用 Mistral AI 的<em>付費</em> API。根據 Mistral 的<a href="https://legal.mistral.ai/terms/commercial-terms-of-service">《商業服務條款》</a>(第 4.2 條),Mistral 不會將客戶資料(您的輸入)或輸出用於訓練其模型。</li>
-                <li><strong>為濫用監測保留：</strong>根據 Mistral 的<a href="https://legal.mistral.ai/terms/privacy-policy">《隱私政策》</a>(第 5 節),Mistral 預設將 API 輸入與輸出保留最長 30 個滾動日，用於反濫用監測（特定企業方案可啓用零資料保留）。</li>
-            </ul>
-            詳見 Mistral 的《商業服務條款》（訓練）與《隱私政策》（留存）。</li>
-        <li><strong>購買與訂閱(Apple App Store):</strong>當您購買或恢復 Premium 時,交易完全由 Apple App Store 處理。我們在伺服器端使用您設備呈現的 Apple 簽名 StoreKit 2 交易向 Apple 驗證您的 Premium 權益——不涉及任何第三方權益 SDK。Apple 僅接收其作為購買處理方本就處理的內容;我們不接收您的姓名、電子郵件或聯絡資訊,也不將您的任何購買資訊共享給任何分析或追蹤服務。參見 <a href="https://www.apple.com/legal/privacy">Apple 隱私政策</a>。</li>
-        <li><strong>音頻分發（Cloudflare R2）：</strong>精選朗讀章節存儲於 Cloudflare R2 對象存儲並經其分發——下載連結為我們的歐盟後端簽發的短期簽名連結。音頻文件本身是公有領域聖經文本的朗讀，不含任何個人資料；Cloudflare 不會從我們處收到您的帳號標識。</li>
-        <li><strong>託管與資料庫(Render、Supabase):</strong>我們的後端 API 運行於 <strong>Render</strong>(歐盟區域,法蘭克福),其託管資料庫由 <strong>Supabase</strong> 位於歐盟的服務提供。它們僅按我們的指示作為基礎設施提供方處理第 2 節所述的運營資料(匿名標識、權益綁定、設備公鑰)與前述匿名功能事件——與您不存在任何計費關係,也無法聯絡您。</li>
-    </ul>
-    <p>我們不集成任何廣告網路、社交媒體 SDK 或追蹤工具。</p>
-
-    <h2>6. 兒童隱私</h2>
-    <p>本應用不面向 18 歲以下人員,我們不會有意收集 18 歲以下人員的個人資料。若我們得知收集了 18 歲以下人員的個人資料,將予以刪除。若您認為有未滿 18 歲者向我們提供了個人資料,請聯絡 jidutu093@gmail.com。</p>
-
-    <h2>7. 資料安全</h2>
-    <p>我們採取適當的技術措施保護您設備與伺服器之間傳輸的任何資料,包括 HTTPS 加密。</p>
-
-    <h2>8. 政策變更</h2>
-    <p>我們可能不時更新本隱私政策。任何變更將反映在本頁面,並更新"最後更新"日期。</p>
-
-    <h2>9. 您的地區隱私權利</h2>
-    <p>如果您所在地區有資料保護法律——如美國加州 CCPA/CPRA、英國 UK-GDPR、歐盟 GDPR、加拿大 PIPEDA、澳大利亞隱私法、新加坡/馬來西亞 PDPA——您可能對您的個人資料享有權利,包括訪問、更正、刪除,以及反對或退出某些處理。根據這些法律,本政策所述資料(如第 2 節的匿名應用標識符與 IP 地址,以及第 4 節您提交給 AI 靈修功能的文本)可能構成個人資料,因此這些權利可能適用。如需行使任何權利,或想了解我們持有您的哪些資料,請聯絡 jidutu093@gmail.com,我們將及時回覆。您的語言和顯示偏好<strong>僅存儲在您的設備上</strong>,完全由您控制;您的收藏與靈修歷史存儲在您帳號下的歐盟伺服器上(詳見第 3 節),刪除帳號時一併移除。</p>
-    <p><strong>響應時限。</strong>我們將在 30 天內回覆經驗證的請求;若請求複雜,我們可能延長該期限並告知您延期及原因。</p>
-    <p><strong>向監管機構投訴的權利（EEA 及英國用戶）：</strong>如果您認為我們對您個人資料的處理違反了資料保護法律，您有權向當地資料保護監管機構提出投訴（特別是在您習慣居住地、工作地或涉嫌侵權地的 EU/EEA 成員國）。荷蘭用戶可聯絡 Autoriteit Persoonsgegevens（<a href="https://autoriteitpersoonsgegevens.nl">autoriteitpersoonsgegevens.nl</a>）。我們建議您先聯絡我們，以便我們直接解決您的關切。</p>
-    <p><strong>刪除的侷限：</strong>您的文本輸入一旦傳輸給 AI 提供商用於生成靈修，我們事後便無法訪問或刪除，其留存與刪除受提供商隱私政策約束。我們伺服器的運營記錄（第 2 節所述的匿名應用標識符、訂閱權益綁定與設備公鑰）保存在我們位於歐盟的託管資料庫中；在應用內刪除帳號即可刪除這些記錄,連同您的收藏與靈修歷史(第 3 節)。註銷後仍保留一項匿名資料:每日 AI 生成次數計數——一個僅以匿名應用標識為鍵、不含任何內容的數字——留存的唯一目的是防止通過反覆註銷刷新用量上限。請求 IP 地址僅保存在易失性內存中——絕不寫入資料庫——也可能出現在託管服務商為運營期保留的標準日誌中。如需刪除任何此類日誌資料，請聯絡我們。</p>
-    <p><strong>撤回同意：</strong>由於您的文本輸入會共享給第三方 AI 提供商（第 5 節）以生成靈修，我們會事先取得您的明確同意（第 4 節）。您可隨時在應用內撤回該同意：進入「設定 ▸ AI 資料使用 ▸ 撤回同意」。撤回後，您的輸入不再發送給 AI 提供商，在您重新同意之前將無法生成 AI 靈修（下次嘗試時會再次徵求同意）。每日經文與收藏不受影響。另請注意，「清除所有本地資料」操作也會重置該同意。撤回不影響撤回前基於同意進行的處理的合法性。</p>
-
-    <h2>10. 聯絡我們</h2>
-    <div class="contact">
-        <p>如對本隱私政策有任何問題,請聯絡:</p>
-        <p><strong>電子郵件:</strong> jidutu093@gmail.com</p>
-    </div>
-
-      <p><a href="./app.html">應用主頁</a> · <a href="./terms.html">服務條款</a> · <a href="./support.html">支援中心</a> · <a href="mailto:jidutu093@gmail.com">jidutu093@gmail.com</a></p>
-    </section>
-</div>
-</body>
-</html>
+<script>
+const COPY = {"en":{"lang_name":"English","nav":{"app":"Bifo App","features":"Features","trust":"Trust","pricing":"Pricing","support":"Support","privacy":"Privacy","terms":"Terms"},"hero":{"eyebrow":"Bifo · iOS Bible Reading · Audio · Personal Devotion","title":"Whatever's on your heart, only Scripture answers.","sub":"Faith isn't just for Sundays. Bifo is a quiet companion in your pocket—helping you read 66 books offline, listen hands-free, and connect daily questions with Scripture, without replacing your church or personal quiet time.","cta_primary":"Download Free on App Store","cta_secondary":"Explore Features","note":"Free Bible reading, audio & Daily Verse · 7-day free trial for Personal Devotion (Bifo AI)","tabs":["18s Preview","Bifo AI","Plain-English","Daily Verse"]},"diff":{"title":"Why Christians trust Bifo","sub":"Built around verbatim public-domain Scripture (KJV · WEB · CUV 1919)—never fabricated AI verses.","items":[["01 · VERBATIM SCRIPTURE","Only Searches Scripture, Never Fabricates","Bifo matches your question to 31,091 verbatim verses from KJV, WEB, and Chinese Union Version (1919). AI assists with reflection and prayer—never altering Scripture."],["02 · PRIVACY-FIRST IN EU","Zero Ads. No Model Training.","Hosted in Frankfurt (EU) with Mistral AI paid API. Your entries are never sold, never used for ads, and never used to train AI models."],["03 · CRISIS-SAFE & QUIET","Calm UI with Built-In Crisis Guardrails","No noisy feeds or tracking SDKs. If distress or self-harm appears, Bifo surfaces vetted crisis support resources and never saves crisis responses."]]},"features":{"title":"Designed for your daily walk with God","sub":"Captured directly from Bifo on iOS.","cards":[["01 · BIFO AI MEMBERSHIP","Personal Devotion (Up to 10/day)","Share what's on your heart. Receive matched verbatim Scripture, reflection, suggested action steps, and guided prayer.","05"],["02 · FREE","Plain-English Reading","Read all 66 books offline (KJV) and tap any verse for plain-English explanations without leaving your chapter.","02"],["03 · FREE","Audio Bible & Sleep Timer","Switch to Listen—pick any book and chapter for continuous playback with curated voices, speed, pitch, and sleep timer.","03"],["04 · FREE","Daily Verse & Daily Devotion","New Daily Verse with related passages, daily devotion reflection, guided prayer, and one-tap Amen check-in.","04"],["05 · FREE","HD Share Cards","Turn meaningful verses into clean, customizable cards with curated backgrounds and typography in one tap.","06"],["06 · FREE","Lock & Home Screen Widgets","Keep Scripture in sight all day with minimalist light and dark iOS widgets—no sign-in required.","07"]]},"trust":{"title":"What Bifo AI does—and doesn't do","sub":"Clear technical, theological, and privacy boundaries.","cards":[["Only Searches Scripture, Never Fabricates","Every verse comes verbatim from built-in public-domain translations (KJV, WEB, CUV 1919). Bifo never invents or alters Scripture."],["AI Is Support, Scripture Is the Answer","Reflections, action steps, and prayers are assistive support only. Wherever anything differs, the Bible text always prevails."],["EU-Hosted Privacy & Zero Training","Processed via Render & Supabase (Frankfurt) and Mistral AI paid API (no model training). Bookmarks and devotions cap at 50 items; crisis responses are never stored."],["Devotional Companion, Not Pastoral or Medical Care","Does not replace your pastor, church, or medical/crisis professionals. Includes in-app reporting and vetted crisis helplines (findahelpline.com)."]]},"pricing":{"title":"Simple, transparent pricing","sub":"Core Bible reading, audio, and daily tools are free forever. Upgrade only for Personal Devotion.","free":{"tier":"FREE FOREVER","val":"US$0","note":"No subscription required.","items":["Daily Verse + Related Verses + HD Share Cards","Full 66-book Bible (offline text + chapter-by-chapter audio)","Verse-by-verse plain-English explanations","Lock & Home Screen Widgets (no sign-in required)","Verse bookmarks & recent devotion history"],"cta":"Download Free on App Store"},"pro":{"tier":"BIFO AI MEMBERSHIP","val":"7-Day Free Trial","note":"Then US$9.99/month or US$59.99/year. Cancel anytime 24h+ before renewal.","items":["Everything in Free Forever","Personal Devotion (Bifo AI): up to 10 generations/day","Verbatim Scripture + reflection + action steps + prayer","Sync bookmarks & membership via Sign in with Apple","Billed via Apple StoreKit 2 · Manage in Apple ID Settings"],"cta":"Start 7-Day Free Trial"}},"faq":{"title":"Frequently asked questions","items":[["Does Bifo fabricate Scripture?","No. Bifo searches 31,091 verbatim verses from built-in public-domain translations (KJV, WEB, CUV 1919). AI only generates the supporting reflection, action steps, and prayer."],["What is free vs. paid in Bifo?","Full Bible reading (66 books offline), plain-English notes, Audio Bible, Daily Verse, Daily Devotion, Share Cards, and Widgets are free. Personal Devotion (Bifo AI, up to 10 generations/day) is included with Bifo AI Membership (7-day free trial, then US$9.99/month or US$59.99/year)."],["Do I need an account?","Daily Verse and Widgets require no sign-in. Sign in with Apple provides a stable anonymous ID (no name, email, phone, or IDFA) to sync bookmarks and membership."],["How is my privacy protected?","Servers run in Frankfurt (EU) with Mistral AI's paid API (zero model training). There are no ad SDKs or third-party analytics. You can withdraw AI consent or delete your account anytime in Settings."]]},"bottom":{"title":"Bring your questions back to Scripture.","sub":"Download Bifo free on iOS, with a 7-day free trial for Personal Devotion.","cta":"Download on the App Store"},"support":{"title":"Bifo Support","sub":"We read every email and typically reply within 2 business days (jidutu093@gmail.com).","pills":[["Billing & Subscriptions","#s-billing"],["App, AI & Privacy","#s-privacy"],["Crisis Resources","#s-crisis"],["Contact Us","#s-contact"]],"sections":[["s-billing","Billing & Subscriptions",[["Will I be charged during the 7-day free trial?","No. You won't be charged during the 7-day trial. Unless canceled at least 24 hours before the trial ends, your Apple ID will be charged US$9.99/month or US$59.99/year (or local equivalent)."],["How do I cancel my subscription?","Open iPhone Settings > [Your Name] > Subscriptions > Bifo > Cancel Subscription at least 24 hours before the current period ends."],["How do I restore purchases on a new device?","Sign in with the same Apple ID, open Bifo Settings or the Membership screen, and tap Restore Purchases."],["What stays free if I don't subscribe?","Daily Verse, Daily Devotion (today's reflection & prayer) with devotion history, Share Cards, full 66-book Bible text & audio, plain-English notes, and Home/Lock Screen Widgets remain free forever."]]],["s-privacy","App, AI & Privacy",[["How does the daily AI limit work?","Bifo AI Membership includes up to 10 Personal Devotion generations per day, resetting automatically the next day."],["How do I withdraw AI consent or delete my account?","Withdraw AI consent anytime via Settings > Data & Privacy > AI Data Use > Withdraw Consent. Permanently delete your account and EU-stored bookmarks/devotions via Settings > Account > Delete Account."],["Where is my data stored?","Preferences stay on your device. Signed-in bookmarks and devotion history (capped at 50 items each) are stored in Frankfurt (EU). Crisis responses are never saved."]]],["s-crisis","Emergency & Crisis Support",[["What if I am in an immediate crisis?","Bifo is a devotional companion, not medical or crisis care. If you are in immediate danger or experiencing thoughts of self-harm, please contact local emergency services or visit findahelpline.com for free, confidential support."]]]],"contact_title":"Contact Us","contact_sub":"Email jidutu093@gmail.com anytime—we read every message and reply within 2 business days.","contact_btn":"Email jidutu093@gmail.com"},"privacy":{"title":"Privacy Policy","meta":"Effective & Last Updated: December 12, 2026 (Updated for Bifo)","summary_title":"Plain-Language Summary","summary":["No account needed for Daily Verse or Widgets; Sign in with Apple provides a stable anonymous ID (no name, email, phone, or IDFA) for bookmarks and Personal Devotion.","EU infrastructure (Frankfurt): Hosted on Render & Supabase (EU), audio on Cloudflare R2, and Mistral AI paid API (zero model training; max 30-day rolling abuse log).","Storage caps: Up to 50 bookmarks and 50 devotions; anonymous feature events retained 90 days; IP logs 7–30 days; crisis responses are NEVER saved.","Full control: Withdraw AI consent or delete your account anytime in Settings, or email jidutu093@gmail.com (30-day response under GDPR/CCPA)."],"sections":[["1. Introduction & Account Scope",["Bifo is committed to protecting your privacy. Reading Daily Verse and using Home/Lock Screen Widgets require no account. Bookmarks and Personal Devotion use Sign in with Apple to obtain a stable anonymous identifier—we do not collect your name, phone number, email, IDFA, location, or hardware IDs.",{"t":"Religious & special-category data — no profiling","b":"<strong>No religious or other special-category profiling.</strong> The App provides Christian devotional content, but we do not ask you to state your religion, and we do not assign, store, or process any religious-belief label, profile, or category about you. The fact that you use this App is not treated by us as information about your religious beliefs. If you voluntarily mention faith-related matters in your text input for the AI devotional, that input is processed solely to generate your devotional (see Section 4) and is never used to profile or categorize you."},{"t":"Sign in with Apple — no scopes, verified signature, short-lived sessions","b":"<strong>Sign in with Apple (AI feature, optional):</strong> To use the AI devotional feature, the app offers Sign in with Apple. We request <strong>no scopes</strong>, so Apple provides our server only a stable, anonymous user identifier (never your email or name). Our server verifies Apple's cryptographic signature on this identifier and issues its own short-lived session. Your subscription entitlement is verified directly from the Apple-signed StoreKit 2 transaction your device presents — never via a third party — so it is bound to your verified identity and cannot be impersonated. You can use the app fully without signing in except for the AI feature, and you can delete your account at any time in Settings (this clears our cached session and entitlement data; the Apple ID credential itself, and any active subscription, are managed by you under your device's Apple ID settings)."},{"t":"Your anonymous identifier, kept in the device keychain","b":"<strong>Account identifier stored on your device:</strong> For the optional AI devotional feature, Sign in with Apple gives our server a stable, anonymous identifier (never your email or name). A copy of this anonymous identifier is kept in your device's secure keychain so that your session is preserved when you reinstall the app on the same device. Our server also retains this anonymous identifier (together with the entitlement binding and device public key described above) in its EU-hosted database, solely for entitlement verification and abuse prevention. It is not used for tracking and is not shared with advertisers. Signing out clears the local copy; deleting your account from within the app removes both the local copy and the server-side records. The Apple ID credential itself is managed by you under your device's Apple ID settings."},{"t":"What we do NOT store — audio playback & verse lookups","b":"<strong>Curated audio &amp; verse notes (what we do NOT store):</strong> Streaming the curated read-aloud voices and opening a plain-language verse note both require signing in (for stream/entitlement authorization). These requests carry only your anonymous session identifier, the passage or verse you opened, and — for notes — your Premium status; we do not create or keep any list of the passages you have played or the verses you have looked up. The narration files and note texts are content prepared on our side, not your personal content."}]],["2. Information We Process & Storage",["Device Preferences: Language, dark mode, reminders, and reading streaks stay locally on your device.","Synced Content (EU): Bookmarks and Personal Devotion history are stored in Supabase (Frankfurt, EU), capped at 50 items each. Crisis/self-harm responses are never saved.","Operational & Diagnostics: Anonymous feature events (90-day retention), transient IP logs (7–30 days on Render), and redacted error reports—with zero third-party ad or analytics SDKs.",{"t":"Operational & security data in detail (apple_ identifier, entitlement binding, App Attest key, IP)","b":"<strong>Operational &amp; Security Data:</strong> To verify subscriptions and entitlements and to prevent abuse, our server records a stable, anonymous, app-scoped identifier issued by Sign in with Apple (of the form apple_&lt;sub&gt;, derived from Apple's user identifier for this app; it contains no name or email), your subscription-entitlement binding (an Apple transaction identifier), a per-device public key issued by Apple's App Attest service, and the requesting IP address. These are used solely for entitlement verification, rate limiting, and abuse prevention — they are not linked to your name, email, or any other identity, and are not used for any other purpose. The app identifier, entitlement binding, and device public key are stored in a managed database hosted in the European Union, so these checks survive server restarts; they are removed when you delete your account in the app. The requesting IP address is held only in the server's volatile memory for as long as needed for these checks, is never written to the database, and is cleared whenever the server process restarts; it may also appear in standard operational and security logs retained by our hosting provider (Render) for its standard log retention period — currently about 7 days on our (free) plan, and up to about 30 days if the plan is upgraded."},{"t":"Your AI input is never written to server logs","b":"<p><strong>Exception — AI Devotional Feature:</strong> When you use the AI devotional feature, your text input is transmitted to our server and processed by a third-party AI provider to generate your devotional. The input is never written to any server log; it is stored only as part of your devotional history under your account (up to 50 entries — see Section 3), where you can revisit or delete it. See Section 4 for details.</p><p><strong>Your input is never written to server logs.</strong> It is stored only as part of your devotional history under your account (see Section 3): the generated devotional is saved together with the text you entered, so you can revisit past devotionals on any device — up to 50 entries, each deletable in the app, and all removed when you delete your account. Crisis-help responses are never stored.</p>"},{"t":"Local-only data & how to clear it (Reset App Settings)","b":"<p>The following data is stored <strong>only on your device</strong> and is never sent to our servers:</p><ul><li>Your language preference (English/Chinese)</li><li>Your dark mode preference</li><li>Your daily-reminder settings and open-streak counter</li><li>Your AI data-use consent setting</li></ul><p>You can clear this local data at any time via the app's \"Reset App Settings\" action or by deleting the app.</p>"},{"t":"Plain-language verse notes are pre-generated","b":"<strong>Plain-language verse notes:</strong> The notes shown when you long-press a verse in the Bible reader are pre-generated by AI on our side (from the public-domain Bible text, with no input from you) and served read-only from our server; they are labeled as AI-generated in the app. Opening a note sends only the verse reference and your session (for Premium entitlement checking) — see Section 2 for what is and is not stored."}]],["3. AI Processing & Third-Party Processors",["Backend servers (Frankfurt) and AI inference (Mistral AI paid API, zero model training, max 30 rolling days abuse monitoring) operate in the EU and never transfer your data to China. Other processors: Apple App Store (StoreKit 2 subscription verification), Cloudflare R2 (audio delivery), Render, and Supabase.",{"t":"Sensitive information — never sold, no data brokers","b":"<strong>Sensitive information, never sold:</strong> The questions you share and the prayers and devotional content you write are among the most personal things anyone can entrust to an app. We treat them as <strong>sensitive information</strong>: encrypted in transit, never written to logs or usage statistics, and deletable by you at any time. <strong>We do not sell any user data — to anyone, for any purpose.</strong> The app contains no advertising and no third-party trackers, and we have no data-broker relationships of any kind."},{"t":"GDPR legal basis — Article 9(2)(a) explicit consent","b":"<strong>Legal basis for processing (European users):</strong> Under the EU General Data Protection Regulation (GDPR), we process your text input for AI devotionals based on Article 9(2)(a) — your <strong>explicit consent</strong>, given when you read the consent disclosure and start using the app (or, if you skip past it, the first time you tap \"Generate\"). You may withdraw this consent at any time — see \"Withdrawing AI consent\" below. Withdrawal does not affect the lawfulness of processing before withdrawal."},{"t":"Automated decision-making — GDPR Article 22","b":"<strong>Automated decision-making:</strong> The AI devotional is generated entirely by automated means without human review. Under GDPR Article 22, you have the right not to be subject to a decision based solely on automated processing where it produces legal effects or similarly significantly affects you. The devotional content is presented as encouragement only — it does not constitute professional advice (medical, mental-health, legal, or financial) and is not used to make any decision about you as an individual. If you object to receiving AI-generated content without human oversight, please do not use this feature."},{"t":"Data controller & processor — we and Mistral AI","b":"<strong>Data controller and processor:</strong> For purposes of applicable data-protection law, <strong>we (the app developer) are the data controller</strong> — we decide what data is processed and why. <strong>Mistral AI (a French/European company) is the data processor</strong>, acting on our instructions to generate the devotional content. Your relationship with Mistral is governed by Mistral's own privacy policy and terms."},{"t":"Where your input is processed — EU only, with SCC safeguard","b":"<p><strong>Where your input is processed:</strong> Our backend servers are located in the <strong>European Union</strong> (Frankfurt, Germany). When you use the AI devotional feature, your text input is transmitted to these EU-based servers, and our AI provider (Mistral) also processes it in the European Union (EU data residency is Mistral's default). After your devotional is generated, the input lives only in your account's devotional history (see Section 3) — never in any server log.</p><p><strong>Data residency and transfers:</strong> Your input is processed and stored within the European Union — both our backend (Frankfurt, Germany) and our AI provider (Mistral) operate in the EU. Should any processing ever need to occur outside the EU in the future, we would rely on the Standard Contractual Clauses approved by the European Commission (or an equivalent lawful safeguard). <strong>We do not transfer your data to China, or to any jurisdiction lacking an adequate level of data protection.</strong></p>"},{"t":"Mistral AI — no training on your input, 30-day abuse monitoring","b":"<p><strong>AI Provider:</strong> To generate devotional content, your text input is sent to <strong>Mistral AI</strong> (a French/European company), which processes it in the European Union with EU data residency by default. We rely on Mistral's EU data-residency commitments and data-processing terms to protect your input during processing.</p><ul><li><strong>No training on your input:</strong> We use Mistral AI's <em>paid</em> API. Under Mistral's <a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service\">Commercial Terms</a> (Section 4.2), Mistral does not use Customer Data (your input) or Outputs to train its models.</li><li><strong>Retention for abuse monitoring:</strong> Per Mistral's <a href=\"https://legal.mistral.ai/terms/privacy-policy\">Privacy Policy</a> (Section 5), Mistral retains API inputs and outputs for up to 30 rolling days by default to monitor abuse (Zero Data Retention is available on certain enterprise plans).</li></ul><p>See Mistral's Commercial Terms (training) and Privacy Policy (retention) for details.</p>"}]],["4. Children, Regional Rights & Deletion",["Bifo is not directed to children under 13; minors should use the app only with a parent or guardian's consent. We do not knowingly collect personal data from children under 13, and if we learn we have done so we will delete it. You may withdraw AI consent (Settings > Data & Privacy > AI Data Use) or delete your account (Settings > Account > Delete Account) anytime. Under GDPR, UK-GDPR, and CCPA/CPRA, contact jidutu093@gmail.com (replied within 30 days).",{"t":"Your regional rights in detail (CCPA/CPRA, UK-GDPR, EU GDPR, PIPEDA, Australian Privacy Act, PDPA)","b":"If you are in a region with data-protection laws — such as the CCPA/CPRA (California, United States), the UK-GDPR and EU-GDPR (United Kingdom / European Union), PIPEDA (Canada), the Privacy Act (Australia), or the PDPA (Singapore / Malaysia) — you may have rights over your personal data, including the right to access, correct, or delete it, and to object to or opt out of certain processing. Under these laws, the data described in this policy (such as the anonymous app identifier and IP address in Section 2, and the text you submit to the AI devotional feature in Section 4) may qualify as personal data, so these rights can apply. To exercise any right, or to ask what data we hold about you, contact us at jidutu093@gmail.com and we will respond promptly. Your language and display preferences are stored <strong>only on your device</strong>, under your sole control; your bookmarks and devotional history are stored under your account on our EU-hosted servers (see Section 3) and are removed when you delete your account. <strong>Response timeline:</strong> we respond to verified requests within 30 days; where a request is complex, we may extend this period and will inform you of the extension and the reason."},{"t":"Right to lodge a complaint (EEA & UK users)","b":"<strong>Right to lodge a complaint (EEA and UK users):</strong> If you believe our processing of your personal data infringes data-protection law, you have the right to lodge a complaint with your local data-protection supervisory authority (in particular, in the EU/EEA member state of your habitual residence, place of work, or the place of the alleged infringement). For users in the Netherlands, the supervisory authority is the Autoriteit Persoonsgegevens (<a href=\"https://autoriteitpersoonsgegevens.nl\">autoriteitpersoonsgegevens.nl</a>). We encourage you to contact us first so we can resolve your concern directly."},{"t":"Limits on deletion","b":"<strong>Limits on deletion:</strong> Once your text input has been transmitted to the AI provider to generate a devotional, we cannot access or delete it after the fact — its retention and deletion are governed by the provider's privacy policy. Our server's operational records (Section 2: the anonymous app identifier, the subscription-entitlement binding, and the device public key) are stored in our EU-hosted database; deleting your account from within the app removes them, along with your bookmarks and devotional history (Section 3). One anonymous item is retained after account deletion: a per-day count of AI generations — a number keyed only to the anonymous app identifier, containing no content — kept solely to prevent quota abuse through repeated account deletion. The requesting IP address is held only in volatile memory — never in the database — and may also appear in standard hosting-provider logs retained for a limited operational period. To request deletion of any such log data, contact us."},{"t":"Withdrawing AI consent","b":"<strong>Withdrawing AI consent:</strong> Because your text input is shared with a third-party AI provider (Section 5) to generate devotionals, we obtain your explicit consent first (Section 4). You can withdraw that consent at any time from within the app: open <strong>Settings ▸ AI Data Use ▸ Revoke Consent</strong>. Once revoked, your input is no longer sent to the AI provider, and you cannot generate AI devotionals until you consent again (the next attempt re-prompts you). The daily verse and bookmarks remain fully available. Note that the separate \"Clear All Local Data\" action also resets this consent. Withdrawal does not affect the lawfulness of any processing carried out before you withdrew."},{"t":"Data security — HTTPS","b":"We implement appropriate technical measures to protect any data transmitted between your device and our servers, including HTTPS encryption."},{"t":"Changes to this policy","b":"We may update this Privacy Policy from time to time. Any changes will be reflected on this page with an updated \"Last updated\" date."}]]]},"terms":{"title":"Terms of Use","meta":"Last Updated: December 12, 2026 (Updated for Bifo)","summary_title":"Plain-Language Summary","summary":["Eligibility & EULA: Not directed to children under 13; minors should use the app only with a parent or guardian's consent. Supplements Apple's Standard EULA.","Subscriptions: Premium Monthly (US$9.99/mo) & Premium Annual (US$59.99/yr) with 7-day free trial; auto-renews unless canceled 24h+ before renewal. Daily Verse is free forever.","Public-Domain Scripture: Built-in WEB, Chinese Union Version (1919), and KJV; AI content is assistive only and never trains AI models.","Governing Law: California law (preserving mandatory local consumer rights); liability capped at past 12 months' fees or US$100."],"sections":[["1. Acceptance & Service Scope",["By using Bifo, you agree to these Terms (supplementing Apple's Standard EULA). Bifo is not directed to children under 13; minors should use the app only with a parent or guardian's consent. Bifo provides multilingual Bible reading, audio, Daily Verse, and AI-assisted devotional reflections."]],["2. Auto-Renewable Subscriptions (Apple 3.1.2(c))",["Premium Monthly (US$9.99/month) and Premium Annual (US$59.99/year) include a 7-day free trial (exact local pricing shown in-app). Payment charges to your Apple ID upon confirmation or trial end. Subscriptions auto-renew unless canceled at least 24 hours before period end in iPhone Settings > Subscriptions. Refunds are handled by Apple at reportaproblem.apple.com.",{"t":"Renewal charge timing","b":"<strong>Renewal charge.</strong> Your account is charged for renewal within 24 hours prior to the end of the current period, at the same subscription price."},{"t":"EU 14-day withdrawal right & Apple EULA","b":"<p><strong>Right of withdrawal (European Union consumers).</strong> If you are a consumer in the European Union, you generally have the right to withdraw from a purchase within 14 days without giving a reason. Because the Premium subscription delivers digital content that is supplied immediately and you consent to begin delivery during the withdrawal period, this right may be waived upon your confirmation. Where Apple's App Store terms provide a withdrawal or refund mechanism, that mechanism applies. Otherwise, fees are non-refundable.</p><p><strong>Apple EULA.</strong> Your use of the in-app purchase and subscription is also governed by Apple's Standard End User License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</p>"}]],["3. Intellectual Property, Audio & User Content",["Scripture texts come from public-domain translations (WEB, Chinese Union Version 1919, KJV). App audio and design may not be scraped, redistributed, or reverse-engineered. Your personal questions are never sold, published, or used to train AI models. You may share devotional content for personal, non-commercial purposes.",{"t":"User conduct","b":"<p>You agree not to:</p><ul><li>Use the App for any unlawful purpose.</li><li>Submit content that is offensive, harmful, defamatory, or violates the rights of others.</li><li>Attempt to reverse engineer, decompile, disassemble, or modify the App.</li><li>Use the App in any way that could damage, disable, overburden, or impair our servers or networks.</li><li>Access, scrape, crawl, mine, or extract data from the App by any automated means (bots, scripts, spiders, or similar), or compile its content for use by a competing product or service.</li><li>Use the App, or any content obtained from it, to develop, train, or improve any other artificial-intelligence model or product.</li></ul>"}]],["4. Disclaimers, Liability, Law & Contact",["AI outputs are for reflection only and do not constitute pastoral, theological, medical, or crisis advice. Provided 'as-is'; aggregate liability is capped at the greater of fees paid in the past 12 months or US$100. Governed by California law (subject to mandatory local consumer protections). DMCA/content reports and inquiries: jidutu093@gmail.com.",{"t":"Crisis help & emergency guidance","b":"If you are in emotional distress or crisis, or have thoughts of harming yourself or others, this App is <strong>not</strong> a substitute for professional help — please contact a qualified professional or your local emergency services immediately."},{"t":"Indemnity","b":"To the extent permitted by law, you agree to defend, indemnify, and hold Bifo harmless from and against any claims, damages, losses, liabilities, and expenses (including reasonable legal fees) arising out of or relating to your User Content, your violation of these Terms, or your misuse of the App."},{"t":"Termination","b":"You may stop using the App at any time by deleting it from your device. We may suspend or terminate your access to the App if you violate these Terms or use the App in a way that harms the service or other users. The App can be used without an account; if you signed in, you can delete your account at any time in Settings, which also removes your server-side bookmarks and devotional history (see our Privacy Policy). Provisions that by their nature should survive termination (such as the disclaimers, limitation of liability, indemnity, and governing law) remain in effect."},{"t":"Changes to these Terms","b":"We may update these Terms from time to time. If we make material changes, we will update the \"Last updated\" date above and, where practicable, provide notice in the App. Your continued use of the App after changes take effect constitutes acceptance of the updated Terms."},{"t":"Governing law & venue (California)","b":"These Terms shall be governed by and construed in accordance with the laws of the State of California, United States of America, without regard to its conflict-of-law provisions. Any dispute arising out of or relating to these Terms or the App shall be resolved in the state or federal courts located in the State of California, United States, unless you are a consumer entitled under the mandatory consumer-protection laws of your country of residence to bring proceedings in the courts of that country."},{"t":"Severability, force majeure & entire agreement","b":"<p><strong>Severability.</strong> If any provision of these Terms is held invalid or unenforceable, the remaining provisions remain in full effect.</p><p><strong>Force majeure.</strong> We are not liable for any delay or failure to provide the service caused by circumstances beyond our reasonable control (e.g., hosting outages, network failures, natural disasters).</p><p><strong>Entire agreement.</strong> These Terms, together with our Privacy Policy, constitute the entire agreement between you and us regarding the App, superseding any prior agreements.</p>"}]]]},"footer":"© 2026 Bifo · jidutu093@gmail.com"},"zh-Hans":{"lang_name":"简体中文","nav":{"app":"应用主页","features":"核心功能","trust":"值得托付","pricing":"会员方案","support":"支持中心","privacy":"隐私政策","terms":"服务条款"},"hero":{"eyebrow":"Bifo · 读经 · 听经 · 专属灵修","title":"每份心事，答案只出自圣经。","sub":"把圣经放进你的每一天。在安静的 iOS 体验里离线阅读 66 卷圣经、连播整章有声朗读，并在困惑时连接圣经原文与白话释义——不替代教会牧养与个人灵修。","cta_primary":"免费下载 · 7 天试用 AI 灵修","cta_secondary":"浏览核心功能","note":"每日经文、全本读经与听经永久免费 · Bifo AI 专属灵修提供 7 天免费试用","tabs":["18秒预览","Bifo AI","白话释义","每日经文"]},"diff":{"title":"值得托付的设计原则","sub":"基于内置公有领域译本（和合本 1919 · WEB · KJV，共 31,091 节），不编造经文、不贩卖隐私。","items":[["01 · 原文逐字引用","AI 不伪造经文","经文严格取自内置和合本 1919、WEB 与 KJV 原文，AI 仅生成辅助默想、行动与祷告参考。"],["02 · 欧盟隐私优先","零广告、零追踪、不用于模型训练","后端部署于德国法兰克福（Render / Supabase），使用 Mistral AI 付费接口且不用于训练模型；无任何第三方广告或分析 SDK。"],["03 · 危机安全机制","识别危机并永不保存敏感回应","检测到自伤或危机倾诉时优先弹出经审核的求助资源（findahelpline.com），且绝不保存任何危机求助回应。"]]},"features":{"title":"专为你的日常读经与灵修设计","sub":"以下界面均直接取自新版 Bifo iOS 实机画面。","cards":[["01 · PREMIUM 会员","AI 专属灵修（每日上限 10 次）","写下心事，引用《圣经》和合本未改动原文，并生成默想、行动参考与祷告参考。","05"],["02 · 免费功能","逐节白话释义","离线阅读 66 卷圣经，轻触任意经节即可查看大白话解读，且以圣经原文为准。","02"],["03 · 免费功能","全本圣经音频与睡眠定时","切到「听」选书选章即播，一章接一章连播，支持精选音色、语速语调与睡眠定时。","03"],["04 · 免费功能","每日新经文与今日灵修","每日更新经文与相关经文，配合今日灵修默想、祷告与阿们打卡。","04"],["05 · 免费功能","经文收藏与高清分享","一键生成排版克制的经文分享卡，支持多配色与字体自由切换。","06"],["06 · 免费功能","每日提醒与桌面小组件","极简深浅色锁屏/主屏小组件，无需登录即可使用。","07"]]},"trust":{"title":"Bifo AI 做什么、不做什么","sub":"公开透明的架构与信仰边界。","cards":[["只检索圣经，不编造或篡改经文","所有引用经文均取自内置公有领域译本（和合本 1919 / WEB / KJV，31,091 节），绝不伪造经文。"],["只做 AI 辅助，圣经才是答案","默想、行动参考与祷告参考仅作鼓励与辅助；若有差异，始终以圣经原文为准。"],["欧盟托管、零广告、不训练模型","数据托管于德国法兰克福，Mistral AI 付费 API 不用于模型训练；收藏与灵修上限各 50 条，危机回应绝不留存。"],["只作灵修陪伴，不替代牧养与医疗","不构成专业心理咨询、神学教导或牧养建议；内置举报入口及 findahelpline.com 危机求助指引。"]]},"pricing":{"title":"免费与 Premium 对比","sub":"核心读经、听经与每日灵修永久免费；仅 AI 专属灵修需会员订阅。","free":{"tier":"免费版（永久可用）","val":"US$0","note":"无需订阅即可永久使用。","items":["每日经文 + 相关经文 + 高清分享卡","整本 66 卷圣经（离线文本 + 分章连播音频）","逐节大白话解读","锁屏与桌面小组件（免登录）","经文收藏与近期灵修记录"],"cta":"前往 App Store 免费下载"},"pro":{"tier":"PREMIUM 会员","val":"7 天免费试用","note":"试用期后 US$9.99/月 或 US$59.99/年，到期前至少 24 小时可随时取消。","items":["包含免费版全部功能","AI 专属灵修（每日最多生成 10 次）","和合本原文逐字引用 + 默想 + 行动 + 祷告","Sign in with Apple 匿名绑定跨设备同步","Apple StoreKit 2 安全验证与 Apple ID 管理"],"cta":"开启 7 天免费试用 AI 灵修"}},"faq":{"title":"常见问题","items":[["AI 会编造圣经经文吗？","不会。所有经文均逐字引用自内置公有领域译本（和合本 1919、WEB、KJV 共 31,091 节），AI 仅生成辅助性的默想、行动与祷告参考。"],["每日 10 次生成上限怎么算？","Premium 会员每天最多可生成 10 次 AI 专属灵修，次日自动重置；免费版不包含 AI 专属灵修额度，但可永久免费使用读经、听经、每日经文与小组件。"],["需要登录账号吗？会收集个人信息吗？","每日经文与小组件无需登录。收藏与 AI 灵修使用 Sign in with Apple 获取稳定匿名标识，不收集姓名、邮箱、手机号、IDFA 或位置。"],["如何撤回 AI 同意或注销账号？","可随时在 App 内「设置 → 数据与隐私 → AI 数据使用 → 撤回同意」，或通过「设置 → 账号 → 注销账号」永久删除账号与云端记录。"]]},"bottom":{"title":"把圣经，放进你的每一天。","sub":"立即免费下载 Bifo，新用户享 7 天 AI 灵修免费试用。","cta":"免费下载 · 7 天试用 AI 灵修"},"support":{"title":"支持中心","sub":"每一封邮件我们都会认真阅读，通常在 2 个工作日内回复（jidutu093@gmail.com）。","pills":[["订阅与扣费","#s-billing"],["App 与隐私","#s-privacy"],["紧急求助资源","#s-crisis"],["联系我们","#s-contact"]],"sections":[["s-billing","订阅与扣费",[["7 天免费试用会提前扣费吗？","不会。试用期内不扣费；除非在试用结束前至少 24 小时取消，否则将通过 Apple ID 按 US$9.99/月或 US$59.99/年自动续费。"],["如何在设备设置或 App Store 取消订阅？","前往 iPhone「设置」>「[你的姓名]」>「订阅」>「Bifo」>「取消订阅」（需在当前周期结束前至少 24 小时操作）。"],["换新手机后如何通过“恢复购买”同步权益？","请使用原购买时的 Apple ID 登录，在 Bifo 设置或订阅页点击「恢复购买（Restore Purchases）」。"],["不订阅时可永久使用的免费功能有哪些？","每日经文与分享、今日灵修（每日默想与祷告）及灵修历史、整本 66 卷圣经文本与音频、逐节白话释义、桌面小组件与经文收藏均可永久免费使用。"]]],["s-privacy","App 与隐私",[["每日 10 次生成上限是如何重置的？","Premium 会员每日最多生成 10 次 AI 灵修，次日会自动重置计数。"],["如何撤回 AI 数据使用同意或注销账号？","撤回同意：App 内「设置 → 数据与隐私 → AI 数据使用 → 撤回同意」；永久注销账号：App 内「设置 → 账号 → 注销账号」。"],["我的数据存储在哪里？","语言、深色模式、提醒与打卡偏好仅存设备本地；登录后的收藏与灵修记录（上限各 50 条）托管于欧盟（德国法兰克福），危机求助回应绝不保存。"]]],["s-crisis","紧急情况",[["如果我正处于紧迫的心理危机中怎么办？","Bifo 不是医疗或危机干预服务。若你面临紧迫危险或有自伤念头，请立即联系当地紧急救援服务，或访问 findahelpline.com 查找免费保密心理援助热线。"]]]],"contact_title":"联系我们","contact_sub":"每封邮件都会阅读，一般 2 个工作日内回复。","contact_btn":"发送邮件至 jidutu093@gmail.com"},"privacy":{"title":"隐私政策","meta":"最后更新：2026 年 12 月 12 日（Bifo 新版同步）","summary_title":"30 秒核心摘要","summary":["每日经文与小组件无需账号；收藏与 AI 灵修通过 Sign in with Apple 获取稳定匿名标识，不收集姓名、邮箱、电话或 IDFA/位置。","全链路欧盟托管（德国法兰克福）：Render 与 Supabase 托管、Cloudflare R2 音频分发、Mistral AI 付费接口（不用于训练模型，滥用监测最长保留 30 个滚动日）。","最小留存：收藏与灵修历史上限各 50 条，匿名功能事件保留 90 天，IP 日志 7–30 天，危机求助回应绝不保存。","完全可控：App 内随时撤回 AI 同意或注销账号；GDPR / UK-GDPR / CCPA 请求联系 jidutu093@gmail.com（30 天内回复）。"],"sections":[["1. 我们收集与处理的信息",["匿名标识与免登录边界：每日经文与主屏小组件无需账号；收藏与 AI 灵修通过 Sign in with Apple 获取匿名标识，不收集姓名、邮箱、电话、IDFA、位置或硬件 ID。","本地与欧盟云端存储：语言、深色模式、提醒与连续打卡仅存设备本地；云端收藏与灵修记录托管于欧盟（法兰克福）Supabase，各上限 50 条，危机求助回应绝不保存。","运营与安全：无第三方分析或广告 SDK；仅向自有后端发送匿名功能事件（保留 90 天），IP 位于易失性内存或 Render 日志（7–30 天），错误上报均经打码处理。",{"t":"宗教与特殊类别数据——不做任何画像","b":"<strong>不进行宗教或其他特殊类别画像。</strong>本应用提供基督教灵修内容，但我们不会要求您声明您的宗教信仰，也不会为您分配、存储或处理任何关于您的宗教信仰标签、画像或分类。您使用本应用这一事实本身，不被我们视为有关您宗教信仰的信息。若您在 AI 灵修功能的文本输入中自愿提及信仰相关内容，该输入仅用于生成您的灵修（详见第 4 节），绝不用于对您画像或分类。"},{"t":"Sign in with Apple——不申请 scope、验签、短期会话","b":"<strong>Sign in with Apple（AI 功能，可选）：</strong>使用 AI 灵修功能时，应用提供 Sign in with Apple。我们<strong>不申请任何 scope</strong>，因此 Apple 仅向我们的服务器提供一个稳定的匿名用户标识（绝非您的邮箱或姓名）。我们的服务器校验 Apple 对该标识的密码学签名后签发自有的短期会话。您的订阅权益直接由您设备呈现的 Apple 签名 StoreKit 2 交易验证——不经任何第三方——因此绑定到经核验的身份、无法被冒充。除 AI 功能外，您无需登录即可使用本应用；您可随时在“设置”中删除账号（将清除我们缓存的会话与权益数据；Apple ID 凭据本身及任何有效订阅由您在设备的 Apple ID 设置中管理）。"},{"t":"设备钥匙串中的匿名标识——重装保留会话","b":"<strong>存储在您设备上的账号标识：</strong>使用可选的 AI 灵修功能时，Sign in with Apple 会向我们的服务器提供一个稳定的匿名标识（绝非您的邮箱或姓名）。该匿名标识的一份副本保存在您设备的安全钥匙串中，以便在同一设备上重装应用后，您的登录会话仍能保留。我们的服务器也会把这个匿名标识（连同上述权益绑定与设备公钥）保存在其位于欧盟的托管数据库中，仅用于权益验证与防滥用。该标识不用于追踪，也不与广告商共享。退出登录会清除本地副本；在应用内删除账号会同时删除本地副本与服务端记录。Apple ID 凭据本身由您在设备的 Apple ID 设置中管理。"},{"t":"我们不存储什么——音频播放与经文查阅不留清单","b":"<strong>精选音色与经文解读（我们不存储什么）：</strong>在线播放精选朗读音色、打开大白话解读均需登录（用于流媒体/权益鉴权）。这类请求仅携带您的匿名会话标识、您打开的章卷或经文，以及（解读）您的 Premium 状态；我们不会生成或保留任何“您播放过哪些章、查阅过哪些经文”的清单。朗读音频与解读文案是我们在服务端预备好的内容，不是您的个人内容。"},{"t":"运营与安全数据明细（apple_ 标识、权益绑定、App Attest 公钥、IP）","b":"<strong>运营与安全数据：</strong>为验证订阅与权益并防止滥用，我们的服务器会记录一个由 Sign in with Apple 签发的稳定的匿名应用级标识符（apple_&lt;sub&gt; 形态，由 Apple 为本应用分配的用户标识派生，不含姓名/邮箱）、您的订阅权益绑定（Apple 交易标识符）、由 Apple App Attest 服务签发的每设备公钥，以及请求 IP 地址。这些信息仅用于权益验证、限流与防滥用——不与您的姓名、邮箱或任何其他身份信息关联，不以其他用途使用。其中，应用标识符、权益绑定与设备公钥保存在一个位于欧盟的托管数据库中，以便这些检查在服务器重启后仍然有效；在应用内删除账号时会一并删除。请求 IP 地址仅保存在服务器的易失性内存中，仅在这些检查所需期间保留，绝不会写入数据库，服务器进程重启时即清除；它也可能出现在托管服务商（Render）按其标准日志保留期——我们当前（免费）套餐约 7 天，升级套餐至多约 30 天——保留的标准运营/安全日志中。"},{"t":"您的 AI 输入绝不写入服务器日志","b":"<p><strong>例外——AI 灵修功能：</strong>当您使用 AI 灵修功能时，您的文本输入会传输到我们的服务器，并由第三方 AI 提供商处理以生成灵修内容。输入文本绝不会写入任何服务器日志；它仅作为您账号下的灵修历史的一部分存储（上限 50 条——详见第 3 节），您可随时回看或删除。详见第 4 节。</p><p><strong>您的输入绝不会写入服务器日志。</strong>它仅作为您账号下灵修历史的一部分存储（详见第 3 节）:生成的灵修与您输入的文本一并保存，方便您在任何设备上回顾——上限 50 条，可逐条删除，删除账号即全部移除。危机求助回应绝不存储。</p>"},{"t":"仅存本地的数据与清除方式（重置应用设置）","b":"<p>以下数据<strong>仅存储在您的设备上</strong>,绝不会发送到我们的服务器:</p><ul><li>您的语言偏好(英文/中文)</li><li>您的深色模式偏好</li><li>您的每日提醒设置与连续打卡计数</li><li>您的 AI 数据使用同意状态</li></ul><p>您可随时通过应用内的「重置应用设置」或卸载应用来清除这些本地数据。</p>"}]],["2. AI 数据处理与第三方服务",["后端服务器（法兰克福）与 AI 提供商（Mistral AI 付费 API，不用于训练模型）均位于欧盟，不传输至中国等地区；大白话解读基于公有领域圣经预先生成。其他必要基础设施：Apple App Store（StoreKit 2 订阅验证）、Cloudflare R2（音频分发）、Render、Supabase。",{"t":"敏感信息——永不出售、与数据经纪商无往来","b":"<strong>敏感信息，永不售卖：</strong>您写下的问题、祷告与灵修内容，是一个人能托付给应用的最私密的东西。我们将它们作为<strong>敏感信息</strong>对待：传输加密、绝不写入日志或使用统计、您可随时删除。<strong>我们不出售任何用户数据——不向任何人、为任何目的。</strong>应用内没有广告、没有第三方追踪器，我们与任何数据经纪商不存在任何关系。"},{"t":"GDPR 法律依据——第 9(2)(a) 条明确同意","b":"<strong>法律依据（欧盟用户）：</strong>根据 GDPR，我们处理您的文本输入以生成 AI 灵修的合法性基础为 <strong>第 9(2)(a) 条——您的明确同意</strong>，您在阅读同意说明并开始使用本应用时即视为同意（若您跳过，则在首次点击“生成”时征求）。您可以随时撤回该同意——详见下方“撤回同意”。撤回不影响撤回前基于同意进行的处理的合法性。"},{"t":"自动化决策——GDPR 第 22 条","b":"<strong>自动化决策：</strong>AI 灵修完全通过自动化方式生成，未经人工审核。根据 GDPR 第 22 条，您有权不受仅基于自动处理作出的决策的约束，当该决策对您产生法律效力或类似重大影响时。灵修内容仅供鼓励参考，不构成专业建议（医疗、心理健康、法律或财务），也不用于对您个人作出任何决定。若您不希望接收未经人工审核的 AI 生成内容，请勿使用此功能。"},{"t":"数据控制者与处理者——我们与 Mistral AI","b":"<strong>数据控制者与处理者：</strong>根据适用数据保护法，<strong>我们（应用开发者）是数据控制者</strong>——决定处理哪些数据及为何处理。<strong>Mistral AI（法国/欧洲公司）是数据处理者</strong>，按照我们的指示生成灵修内容。您与 Mistral 的关系受 Mistral 自身隐私政策与条款的约束。"},{"t":"输入在何处处理——仅欧盟，SCC 标准合同条款兜底","b":"<p><strong>您的输入在何处处理：</strong>我们的后端服务器位于<strong>欧盟</strong>（德国法兰克福）。使用 AI 灵修功能时，您的文本输入会传输到这些位于欧盟的服务器，我们的 AI 提供商（Mistral）也在欧盟（EU 数据驻留为 Mistral 默认设置）处理您的输入。灵修生成后，该输入仅存于您账号的灵修历史中（详见第 3 节）——绝不会出现在任何服务器日志里。</p><p><strong>数据驻留与传输：</strong>您的输入在欧盟境内处理与存储——我们的后端（德国法兰克福）与 AI 提供商（Mistral）均在欧盟运营。若将来确有必要在欧盟境外处理，我们将依据欧盟委员会批准的标准合同条款（SCC）（或同等有效的合法保障机制）。<strong>我们不会将您的数据传输至中国，或任何不具备充分数据保护水平的司法管辖区。</strong></p>"},{"t":"Mistral AI——不用您的输入训练、30 个滚动日滥用监测","b":"<p><strong>AI 提供商：</strong>为生成灵修内容，您的文本输入会发送给 <strong>Mistral AI</strong>（法国/欧洲公司），在欧盟处理，数据默认驻留于欧盟。我们依托 Mistral 的欧盟数据驻留承诺及数据处理条款，在处理过程中保护您的输入。</p><ul><li><strong>不会用您的输入训练:</strong>我们使用 Mistral AI 的<em>付费</em> API。根据 Mistral 的<a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service\">《商业服务条款》</a>(第 4.2 条),Mistral 不会将客户数据(您的输入)或输出用于训练其模型。</li><li><strong>为滥用监测保留：</strong>根据 Mistral 的<a href=\"https://legal.mistral.ai/terms/privacy-policy\">《隐私政策》</a>(第 5 节),Mistral 默认将 API 输入与输出保留最长 30 个滚动日，用于反滥用监测（特定企业方案可启用零数据保留）。</li></ul><p>详见 Mistral 的《商业服务条款》（训练）与《隐私政策》（留存）。</p>"}]],["3. 您的权利、儿童隐私与联系我们",["Bifo 不面向 13 岁以下儿童，未成年人使用应获得父母或监护人同意；我们不会有意收集 13 岁以下儿童的个人信息，若得知将立即删除。你可随时在 App 内撤回 AI 同意或注销账号，或通过 jidutu093@gmail.com 行使 CCPA/CPRA、UK-GDPR 与 EU GDPR 权利（30 天内回复）。",{"t":"您的地区权利明细（CCPA/CPRA、UK-GDPR、EU GDPR、加拿大 PIPEDA、澳大利亚隐私法、新马 PDPA）","b":"如果您所在地区有数据保护法律——如美国加州 CCPA/CPRA、英国 UK-GDPR、欧盟 GDPR、加拿大 PIPEDA、澳大利亚隐私法、新加坡/马来西亚 PDPA——您可能对您的个人数据享有权利,包括访问、更正、删除,以及反对或退出某些处理。根据这些法律,本政策所述数据(如第 2 节的匿名应用标识符与 IP 地址,以及第 4 节您提交给 AI 灵修功能的文本)可能构成个人数据,因此这些权利可能适用。如需行使任何权利,或想了解我们持有您的哪些数据,请联系 jidutu093@gmail.com,我们将及时回复。您的语言和显示偏好<strong>仅存储在您的设备上</strong>,完全由您控制;您的收藏与灵修历史存储在您账号下的欧盟服务器上(详见第 3 节),删除账号时一并移除。<strong>响应时限:</strong>我们将在 30 天内回复经验证的请求;若请求复杂,我们可能延长该期限并告知您延期及原因。"},{"t":"向监管机构投诉的权利（EEA 及英国用户）","b":"<strong>向监管机构投诉的权利（EEA 及英国用户）：</strong>如果您认为我们对您个人数据的处理违反了数据保护法律，您有权向当地数据保护监管机构提出投诉（特别是在您习惯居住地、工作地或涉嫌侵权地的 EU/EEA 成员国）。荷兰用户可联系 Autoriteit Persoonsgegevens（<a href=\"https://autoriteitpersoonsgegevens.nl\">autoriteitpersoonsgegevens.nl</a>）。我们建议您先联系我们，以便我们直接解决您的关切。"},{"t":"删除的局限","b":"<strong>删除的局限：</strong>您的文本输入一旦传输给 AI 提供商用于生成灵修，我们事后便无法访问或删除，其留存与删除受提供商隐私政策约束。我们服务器的运营记录（第 2 节所述的匿名应用标识符、订阅权益绑定与设备公钥）保存在我们位于欧盟的托管数据库中；在应用内删除账号即可删除这些记录,连同您的收藏与灵修历史(第 3 节)。注销后仍保留一项匿名数据:每日 AI 生成次数计数——一个仅以匿名应用标识为键、不含任何内容的数字——留存的唯一目的是防止通过反复注销刷新用量上限。请求 IP 地址仅保存在易失性内存中——绝不写入数据库——也可能出现在托管服务商为运营期保留的标准日志中。如需删除任何此类日志数据，请联系我们。"},{"t":"撤回 AI 同意","b":"<strong>撤回同意：</strong>由于您的文本输入会共享给第三方 AI 提供商（第 5 节）以生成灵修，我们会事先取得您的明确同意（第 4 节）。您可随时在应用内撤回该同意：进入「设置 ▸ AI 数据使用 ▸ 撤回同意」。撤回后，您的输入不再发送给 AI 提供商，在您重新同意之前将无法生成 AI 灵修（下次尝试时会再次征求同意）。每日经文与收藏不受影响。另请注意，「清除所有本地数据」操作也会重置该同意。撤回不影响撤回前基于同意进行的处理的合法性。"},{"t":"数据安全——HTTPS","b":"我们采取适当的技术措施保护您设备与服务器之间传输的任何数据,包括 HTTPS 加密。"},{"t":"政策变更","b":"我们可能不时更新本隐私政策。任何变更将反映在本页面,并更新“最后更新”日期。"}]]]},"terms":{"title":"服务条款","meta":"最后更新：2026 年 12 月 12 日（Bifo 新版同步）","summary_title":"30 秒核心摘要","summary":["资格与许可：本应用不面向 13 岁以下儿童，未成年人使用应获得父母或监护人同意；作为苹果标准 EULA 的补充条款。","自动续期订阅：Premium 月度 US$9.99/月、Premium 年度 US$59.99/年（含 7 天免费试用）；每日经文对所有人永久免费。","译本与内容边界：经文取自公有领域（WEB、和合本 1919、KJV）；用户输入绝不用于训练 AI 模型，也不出售或发布。","法律与责任：适用美国加利福尼亚州法律（保留消费者居住国强制权利），累计总责任上限为前 12 个月支付金额或 100 美元两者较高者。"],"sections":[["1. 接受条款与服务说明",["使用 Bifo 即表示同意本服务条款（作为 Apple 标准 EULA 的补充）。Bifo 不面向 13 岁以下儿童，未成年人使用应获得父母或监护人同意。Bifo 提供多语种读经、听经、每日经文与 AI 辅助灵修。"]],["2. 订阅与自动续期（Apple 3.1.2(c)）",["Premium 月度（US$9.99/月）与 Premium 年度（US$59.99/年）均包含 7 天免费试用，通过 Apple ID 扣款，到期前至少 24 小时未关闭自动续费将自动续期。每日经文及基础读经听经永久免费。",{"t":"续期扣费时点","b":"<strong>续期扣费。</strong>您的账户将在当前周期结束前 24 小时内被收取续期费用，金额与原订阅价格相同。"},{"t":"欧盟 14 天撤回权与 Apple EULA","b":"<p><strong>欧盟消费者撤回权。</strong>如果您是欧盟消费者，通常有权在 14 天内无理由撤回购买。由于 Premium 订阅提供即时交付的数字内容，且您在撤回期内同意开始交付，该权利可在您确认时视为放弃。若 Apple App Store 条款提供撤回或退款机制，则适用该机制。否则，费用不予退还。</p><p><strong>Apple EULA。</strong>您对应用内购买与订阅的使用，同时受 Apple 标准最终用户许可协议约束：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</p>"}]],["3. 知识产权、音频限制与用户内容",["圣经原文来自公有领域译本（WEB、中文和合本 1919、KJV）。音频与软件受知识产权保护，禁止抓取或逆向工程。我们绝不将你的输入用于训练 AI 模型，也不会出售或发布。您可为个人非商业目的分享灵修内容。",{"t":"用户行为","b":"<p>您同意不会:</p><ul><li>将本应用用于任何非法目的。</li><li>提交冒犯性、有害、诽谤或侵犯他人权利的内容。</li><li>尝试对本应用进行逆向工程、反编译、反汇编或修改。</li><li>以任何可能损害、禁用、过载或削弱我们服务器或网络的方式使用本应用。</li><li>以任何自动化手段(机器人、脚本、爬虫等)访问、抓取、爬取或挖掘本应用数据,或为竞争产品或服务汇编其内容。</li><li>使用本应用或从中获取的任何内容,来开发、训练或改进任何其他人工智能模型或产品。</li></ul>"}]],["4. 免责声明、责任限制、适用法律与联系",["AI 生成内容仅供参考与鼓励，不构成专业心理咨询、神学教导或牧养建议。服务按“现状”提供，累计责任上限为前 12 个月已付金额或 100 美元之较高者。适用加州法律。举报不良内容、DMCA 版权通知及咨询请联系：jidutu093@gmail.com。",{"t":"危机求助与紧急指引","b":"若您处于情绪困扰或危机中，或有伤害自己或他人的想法，本应用<strong>不能</strong>替代专业帮助——请立即联系合格的专业人士或您当地的紧急服务。"},{"t":"赔偿","b":"在法律允许的范围内，您同意就因您的用户内容、您违反本条款或您滥用本应用而产生或相关的任何索赔、损害、损失、责任和费用（含合理的律师费），为 Bifo 辩护、赔偿并使其免受损害。"},{"t":"终止","b":"您可随时从设备删除本应用以停止使用。若您违反本条款或以损害服务及其他用户的方式使用本应用，我们可暂停或终止您的使用权限。本应用无需账号即可使用;若您曾登录,可随时在「设置」中删除账号,该操作会同时移除您保存在服务器上的收藏与灵修历史(详见隐私政策)。按其性质在终止后仍应有效的条款(如免责声明、责任限制、赔偿与适用法律)继续有效。"},{"t":"条款变更","b":"我们可能不时更新本条款。若作重大变更，我们将更新上方“最后更新”日期，并在可行时于应用内提示。变更生效后您继续使用本应用，即表示接受更新后的条款。"},{"t":"适用法律与管辖地（加州）","b":"本条款受美利坚合众国加利福尼亚州法律管辖并据此解释，不适用其冲突法规则。因本条款或本应用产生的任何争议，应在美利坚合众国加利福尼亚州的州法院或联邦法院解决;但若您是消费者,且依您居住国强制性消费者保护法律有权在其居住国法院提起诉讼,则可按该等法律在该国法院提起。"},{"t":"一般条款：可分割性、不可抗力、完整协议","b":"<p><strong>可分割性。</strong>若本条款任何规定被认定无效或不可执行,其余规定仍然完全有效。</p><p><strong>不可抗力。</strong>对于因我们合理控制之外的情形(如托管服务中断、网络故障、自然灾害)导致的服务延迟或中断,我们不承担责任。</p><p><strong>完整协议。</strong>本条款连同我们的隐私政策,构成您与我们之间关于本应用的完整协议,取代之前的任何协议。</p>"}]]]},"footer":"© 2026 Bifo · jidutu093@gmail.com"},"zh-Hant":{"lang_name":"繁體中文","nav":{"app":"應用主頁","features":"核心功能","trust":"值得託付","pricing":"會員方案","support":"支援中心","privacy":"隱私權政策","terms":"服務條款"},"hero":{"eyebrow":"Bifo · 讀經 · 聽經 · 專屬靈修","title":"每份心事，答案只出自聖經。","sub":"把聖經放進你的每一天。在安靜的 iOS 體驗裡離線閱讀 66 卷聖經、連播整章有聲朗讀，並在困惑時連結聖經原文與白話釋義——不替代教會牧養與個人靈修。","cta_primary":"免費下載 · 7 天試用 AI 靈修","cta_secondary":"瀏覽核心功能","note":"每日經文、全本讀經與聽經永久免費 · Bifo AI 專屬靈修提供 7 天免費試用","tabs":["18秒預覽","Bifo AI","白話釋義","每日經文"]},"diff":{"title":"值得託付的設計原則","sub":"基於內建公有領域譯本（和合本 1919 · WEB · KJV，共 31,091 節），不編造經文、不販賣隱私。","items":[["01 · 原文逐字引用","AI 不偽造經文","經文嚴格取自內建和合本 1919、WEB 與 KJV 原文，AI 僅生成輔助默想、行動與禱告參考。"],["02 · 歐盟隱私優先","零廣告、零追蹤、不用於模型訓練","後端部署於德國法蘭克福（Render / Supabase），使用 Mistral AI 付費介面且不用於訓練模型；無任何第三方廣告或分析 SDK。"],["03 · 危機安全機制","識別危機並永不儲存敏感回應","偵測到自傷或危機傾訴時優先彈出經審核的求助資源（findahelpline.com），且絕不儲存任何危機求助回應。"]]},"features":{"title":"專為你的日常讀經與靈修設計","sub":"以下介面均直接取自新版 Bifo iOS 實機畫面。","cards":[["01 · PREMIUM 會員","AI 專屬靈修（每日上限 10 次）","寫下心事，引用《聖經》和合本未改動原文，並生成默想、行動參考與禱告參考。","05"],["02 · 免費功能","逐節白話釋義","離線閱讀 66 卷聖經，輕觸任意經節即可查看大白話解讀，且以聖經原文為準。","02"],["03 · 免費功能","全本聖經音訊與睡眠定時","切到「聽」選書選章即播，一章接一章連播，支援精選音色、語速語調與睡眠定時。","03"],["04 · 免費功能","每日新經文與今日靈修","每日更新經文與相關經文，配合今日靈修默想、禱告與阿們打卡。","04"],["05 · 免費功能","經文收藏與高畫質分享","一鍵生成排版克制的經文分享卡，支援多配色與字體自由切換。","06"],["06 · 免費功能","每日提醒與桌面小工具","極簡深淺色鎖定/主畫面小工具，無需登入即可使用。","07"]]},"trust":{"title":"Bifo AI 做什麼、不做什麼","sub":"公開透明的架構與信仰邊界。","cards":[["只檢索聖經，不編造或篡改經文","所有引用經文均取自內建公有領域譯本（和合本 1919 / WEB / KJV，31,091 節），絕不偽造經文。"],["只做 AI 輔助，聖經才是答案","默想、行動參考與禱告參考僅作鼓勵與輔助；若有差異，始終以聖經原文為準。"],["歐盟託管、零廣告、不訓練模型","資料託管於德國法蘭克福，Mistral AI 付費 API 不用於模型訓練；收藏與靈修上限各 50 條，危機回應絕不留存。"],["只作靈修陪伴，不替代牧養與醫療","不構成專業心理諮商、神學教導或牧養建議；內建檢舉入口及 findahelpline.com 危機求助指引。"]]},"pricing":{"title":"免費與 Premium 對比","sub":"核心讀經、聽經與每日靈修永久免費；僅 AI 專屬靈修需會員訂閱。","free":{"tier":"免費版（永久可用）","val":"US$0","note":"無需訂閱即可永久使用。","items":["每日經文 + 相關經文 + 高畫質分享卡","整本 66 卷聖經（離線文本 + 分章連播音訊）","逐節大白話解讀","鎖定與桌面小工具（免登入）","經文收藏與近期靈修記錄"],"cta":"前往 App Store 免費下載"},"pro":{"tier":"PREMIUM 會員","val":"7 天免費試用","note":"試用期後 US$9.99/月 或 US$59.99/年，到期前至少 24 小時可隨時取消。","items":["包含免費版全部功能","AI 專屬靈修（每日最多生成 10 次）","和合本原文逐字引用 + 默想 + 行動 + 禱告","Sign in with Apple 匿名綁定跨裝置同步","Apple StoreKit 2 安全驗證與 Apple ID 管理"],"cta":"開啟 7 天免費試用 AI 靈修"}},"faq":{"title":"常見問題","items":[["AI 會編造聖經經文嗎？","不會。所有經文均逐字引用自內建公有領域譯本（和合本 1919、WEB、KJV 共 31,091 節），AI 僅生成輔助性的默想、行動與禱告參考。"],["每日 10 次生成上限怎麼算？","Premium 會員每天最多可生成 10 次 AI 專屬靈修，次日自動重置；免費版不包含 AI 專屬靈修額度，但可永久免費使用讀經、聽經、每日經文與小工具。"],["需要登入帳號嗎？會收集個人資訊嗎？","每日經文與小工具無需登入。收藏與 AI 靈修使用 Sign in with Apple 取得穩定匿名識別碼，不收集姓名、郵箱、手機號、IDFA 或位置。"],["如何撤回 AI 同意或註銷帳號？","可隨時在 App 內「設定 → 資料與隱私 → AI 資料使用 → 撤回同意」，或透過「設定 → 帳號 → 註銷帳號」永久刪除帳號與雲端記錄。"]]},"bottom":{"title":"把聖經，放進你的每一天。","sub":"立即免費下載 Bifo，新使用者享 7 天 AI 靈修免費試用。","cta":"免費下載 · 7 天試用 AI 靈修"},"support":{"title":"支援中心","sub":"每一封郵件我們都會認真閱讀，通常在 2 個工作日內回覆（jidutu093@gmail.com）。","pills":[["訂閱與扣費","#s-billing"],["App 與隱私","#s-privacy"],["緊急求助資源","#s-crisis"],["聯繫我們","#s-contact"]],"sections":[["s-billing","訂閱與扣費",[["7 天免費試用會提前扣費嗎？","不會。試用期內不扣費；除非在試用結束前至少 24 小時取消，否則將透過 Apple ID 按 US$9.99/月或 US$59.99/年自動續費。"],["如何在裝置設定或 App Store 取消訂閱？","前往 iPhone「設定」>「[你的姓名]」>「訂閱項目」>「Bifo」>「取消訂閱」（需在當前週期結束前至少 24 小時操作）。"],["換新手機後如何透過「恢復購買」同步權益？","請使用原購買時的 Apple ID 登入，在 Bifo 設定或訂閱頁點擊「恢復購買（Restore Purchases）」。"],["不訂閱時可永久使用的免費功能有哪些？","每日經文與分享、今日靈修（每日默想與禱告）及靈修歷史、整本 66 卷聖經文本與音訊、逐節白話釋義、桌面小工具與經文收藏均可永久免費使用。"]]],["s-privacy","App 與隱私",[["每日 10 次生成上限是如何重置的？","Premium 會員每日最多生成 10 次 AI 靈修，次日會自動重置計數。"],["如何撤回 AI 資料使用同意或註銷帳號？","撤回同意：App 內「設定 → 資料與隱私 → AI 資料使用 → 撤回同意」；永久註銷帳號：App 內「設定 → 帳號 → 註銷帳號」。"],["我的資料儲存在哪裡？","語言、深色模式、提醒與打卡偏好僅存裝置本機；登入後的收藏與靈修記錄（上限各 50 條）託管於歐盟（德國法蘭克福），危機求助回應絕不儲存。"]]],["s-crisis","緊急情況",[["如果我正處於緊迫的心理危機中怎麼辦？","Bifo 不是醫療或危機干預服務。若你面臨緊迫危險或有自傷念頭，請立即聯繫當地緊急救援服務，或造訪 findahelpline.com 查找免費保密心理援助熱線。"]]]],"contact_title":"聯繫我們","contact_sub":"每封郵件都會閱讀，一般 2 個工作日內回覆。","contact_btn":"發送郵件至 jidutu093@gmail.com"},"privacy":{"title":"隱私權政策","meta":"最後更新：2026 年 12 月 12 日（Bifo 新版同步）","summary_title":"30 秒核心摘要","summary":["每日經文與小工具無需帳號；收藏與 AI 靈修透過 Sign in with Apple 取得穩定匿名識別碼，不收集姓名、郵箱、電話或 IDFA/位置。","全鏈路歐盟託管（德國法蘭克福）：Render 與 Supabase 託管、Cloudflare R2 音訊分發、Mistral AI 付費介面（不用於訓練模型，濫用監測最長保留 30 個滾動日）。","最小留存：收藏與靈修歷史上限各 50 條，匿名功能事件保留 90 天，IP 日誌 7–30 天，危機求助回應絕不儲存。","完全可控：App 內隨時撤回 AI 同意或註銷帳號；GDPR / UK-GDPR / CCPA 請求聯繫 jidutu093@gmail.com（30 天內回覆）。"],"sections":[["1. 我們收集與處理的資訊",["匿名識別碼與免登入邊界：每日經文與主畫面小工具無需帳號；收藏與 AI 靈修透過 Sign in with Apple 取得匿名識別碼，不收集姓名、郵箱、電話、IDFA、位置或硬體 ID。","本機與歐盟雲端儲存：語言、深色模式、提醒與連續打卡僅存裝置本機；雲端收藏與靈修記錄託管於歐盟（法蘭克福）Supabase，各上限 50 條，危機求助回應絕不儲存。","營運與安全：無第三方分析或廣告 SDK；僅向自有後端發送匿名功能事件（保留 90 天），IP 位於易失性記憶體或 Render 日誌（7–30 天），錯誤上報均經打碼處理。",{"t":"宗教與特殊類別資料——不做任何畫像","b":"<strong>不進行宗教或其他特殊類別畫像。</strong>本應用提供基督教靈修內容，但我們不會要求您聲明您的宗教信仰，也不會為您分配、存儲或處理任何關於您的宗教信仰標籤、畫像或分類。您使用本應用這一事實本身，不被我們視為有關您宗教信仰的資訊。若您在 AI 靈修功能的文本輸入中自願提及信仰相關內容，該輸入僅用於生成您的靈修（詳見第 4 節），絕不用於對您畫像或分類。"},{"t":"Sign in with Apple——不申請 scope、驗簽、短期會話","b":"<strong>Sign in with Apple（AI 功能，可選）：</strong>使用 AI 靈修功能時，應用提供 Sign in with Apple。我們<strong>不申請任何 scope</strong>，因此 Apple 僅向我們的伺服器提供一個穩定的匿名用戶標識（絕非您的電子郵件或姓名）。我們的伺服器校驗 Apple 對該標識的密碼學簽名後簽發自有的短期會話。您的訂閱權益直接由您設備呈現的 Apple 簽名 StoreKit 2 交易驗證——不經任何第三方——因此綁定到經核驗的身份、無法被冒充。除 AI 功能外，您無需登入即可使用本應用；您可隨時在「設定」中刪除帳號（將清除我們快取的會話與權益資料；Apple ID 憑據本身及任何有效訂閱由您在設備的 Apple ID 設定中管理）。"},{"t":"設備鑰匙串中的匿名識別碼——重裝保留會話","b":"<strong>存儲在您設備上的帳號標識：</strong>使用可選的 AI 靈修功能時，Sign in with Apple 會向我們的伺服器提供一個穩定的匿名標識（絕非您的電子郵件或姓名）。該匿名標識的一份副本保存在您設備的安全鑰匙串中，以便在同一設備上重裝應用後，您的登入會話仍能保留。我們的伺服器也會把這個匿名標識（連同上述權益綁定與設備公鑰）保存在其位於歐盟的託管資料庫中，僅用於權益驗證與防濫用。該標識不用於追蹤，也不與廣告商共享。登出會清除本地副本；在應用內刪除帳號會同時刪除本地副本與服務端記錄。Apple ID 憑據本身由您在設備的 Apple ID 設定中管理。"},{"t":"我們不存儲什麼——音訊播放與經文查閱不留清單","b":"<strong>精選音色與經文解讀（我們不存儲什麼）：</strong>在線播放精選朗讀音色、打開大白話解讀均需登入（用於串流媒體/權益鑑權）。這類請求僅攜帶您的匿名會話標識、您打開的章卷或經文，以及（解讀）您的 Premium 狀態；我們不會生成或保留任何「您播放過哪些章、查閱過哪些經文」的清單。朗讀音頻與解讀文案是我們在服務端預備好的內容，不是您的個人內容。"},{"t":"營運與安全資料明細（apple_ 標識、權益綁定、App Attest 公鑰、IP）","b":"<strong>營運與安全資料：</strong>為驗證訂閱與權益並防止濫用，我們的伺服器會記錄一個由 Sign in with Apple 簽發的穩定的匿名應用級標識符（apple_&lt;sub&gt; 形態，由 Apple 為本應用分配的用戶標識派生，不含姓名/電子郵件）、您的訂閱權益綁定（Apple 交易標識符）、由 Apple App Attest 服務簽發的每設備公鑰，以及請求 IP 地址。這些資訊僅用於權益驗證、限流與防濫用——不與您的姓名、電子郵件或任何其他身份資訊關聯，不以其他用途使用。其中，應用標識符、權益綁定與設備公鑰保存在一個位於歐盟的託管資料庫中，以便這些檢查在伺服器重啓後仍然有效；在應用內刪除帳號時會一併刪除。請求 IP 地址僅保存在伺服器的易失性記憶體中，僅在這些檢查所需期間保留，絕不會寫入資料庫，伺服器進程重啓時即清除；它也可能出現在託管服務商（Render）按其標準日誌保留期——我們當前（免費）套餐約 7 天，升級套餐至多約 30 天——保留的標準營運/安全日誌中。"},{"t":"您的 AI 輸入絕不寫入伺服器日誌","b":"<p><strong>例外——AI 靈修功能：</strong>當您使用 AI 靈修功能時，您的文本輸入會傳輸到我們的伺服器，並由第三方 AI 提供商處理以生成靈修內容。輸入文本絕不會寫入任何伺服器日誌；它僅作為您帳號下的靈修歷史的一部分存儲（上限 50 條——詳見第 3 節），您可隨時回看或刪除。詳見第 4 節。</p><p><strong>您的輸入絕不會寫入伺服器日誌。</strong>它僅作為您帳號下靈修歷史的一部分存儲（詳見第 3 節）:生成的靈修與您輸入的文本一併保存，方便您在任何設備上回顧——上限 50 條，可逐條刪除，刪除帳號即全部移除。危機求助回應絕不存儲。</p>"},{"t":"僅存本機的資料與清除方式（重置應用設定）","b":"<p>以下資料<strong>僅存儲在您的設備上</strong>,絕不會發送到我們的伺服器:</p><ul><li>您的語言偏好(英文/中文)</li><li>您的深色模式偏好</li><li>您的每日提醒設定與連續打卡計數</li><li>您的 AI 資料使用同意狀態</li></ul><p>您可隨時通過應用內的「重置應用設定」或解除安裝應用來清除這些本地資料。</p>"}]],["2. AI 資料處理與第三方服務",["後端伺服器（法蘭克福）與 AI 提供商（Mistral AI 付費 API，不用於訓練模型）均位於歐盟，不傳輸至中國等地區；大白話解讀基於公有領域聖經預先生成。其他必要基礎設施：Apple App Store（StoreKit 2 訂閱驗證）、Cloudflare R2（音訊分發）、Render、Supabase。",{"t":"敏感資訊——永不售賣、與資料經紀商無往來","b":"<strong>敏感資訊，永不售賣：</strong>您寫下的問題、禱告與靈修內容，是一個人能託付給應用的最私密的東西。我們將它們作為<strong>敏感資訊</strong>對待：傳輸加密、絕不寫入日誌或使用統計、您可隨時刪除。<strong>我們不出售任何用戶資料——不向任何人、為任何目的。</strong>應用內沒有廣告、沒有第三方追蹤器，我們與任何資料經紀商不存在任何關係。"},{"t":"GDPR 法律依據——第 9(2)(a) 條明確同意","b":"<strong>法律依據（歐盟用戶）：</strong>根據 GDPR，我們處理您的文本輸入以生成 AI 靈修的合法性基礎為 <strong>第 9(2)(a) 條——您的明確同意</strong>，您在閱讀同意說明並開始使用本應用時即視為同意（若您跳過，則在首次點按「生成」時徵求）。您可以隨時撤回該同意——詳見下方「撤回同意」。撤回不影響撤回前基於同意進行的處理的合法性。"},{"t":"自動化決策——GDPR 第 22 條","b":"<strong>自動化決策：</strong>AI 靈修完全通過自動化方式生成，未經人工審核。根據 GDPR 第 22 條，您有權不受僅基於自動處理作出的決策的約束，當該決策對您產生法律效力或類似重大影響時。靈修內容僅供鼓勵參考，不構成專業建議（醫療、心理健康、法律或財務），也不用於對您個人作出任何決定。若您不希望接收未經人工審核的 AI 生成內容，請勿使用此功能。"},{"t":"資料控制者與處理者——我們與 Mistral AI","b":"<strong>資料控制者與處理者：</strong>根據適用資料保護法，<strong>我們（應用開發者）是資料控制者</strong>——決定處理哪些資料及為何處理。<strong>Mistral AI（法國/歐洲公司）是資料處理者</strong>，按照我們的指示生成靈修內容。您與 Mistral 的關係受 Mistral 自身隱私政策與條款的約束。"},{"t":"輸入在何處處理——僅歐盟，SCC 標準合同條款兜底","b":"<p><strong>您的輸入在何處處理：</strong>我們的後端伺服器位於<strong>歐盟</strong>（德國法蘭克福）。使用 AI 靈修功能時，您的文本輸入會傳輸到這些位於歐盟的伺服器，我們的 AI 提供商（Mistral）也在歐盟（EU 資料駐留為 Mistral 預設設定）處理您的輸入。靈修生成後，該輸入僅存於您帳號的靈修歷史中（詳見第 3 節）——絕不會出現在任何伺服器日誌裡。</p><p><strong>資料駐留與傳輸：</strong>您的輸入在歐盟境內處理與存儲——我們的後端（德國法蘭克福）與 AI 提供商（Mistral）均在歐盟運營。若將來確有必要在歐盟境外處理，我們將依據歐盟委員會批准的標準合同條款（SCC）（或同等有效的合法保障機制）。<strong>我們不會將您的資料傳輸至中國，或任何不具備充分資料保護水平的司法管轄區。</strong></p>"},{"t":"Mistral AI——不用您的輸入訓練、30 個滾動日濫用監測","b":"<p><strong>AI 提供商：</strong>為生成靈修內容，您的文本輸入會發送給 <strong>Mistral AI</strong>（法國/歐洲公司），在歐盟處理，資料預設駐留於歐盟。我們依託 Mistral 的歐盟資料駐留承諾及資料處理條款，在處理過程中保護您的輸入。</p><ul><li><strong>不會用您的輸入訓練:</strong>我們使用 Mistral AI 的<em>付費</em> API。根據 Mistral 的<a href=\"https://legal.mistral.ai/terms/commercial-terms-of-service\">《商業服務條款》</a>(第 4.2 條),Mistral 不會將客戶資料(您的輸入)或輸出用於訓練其模型。</li><li><strong>為濫用監測保留：</strong>根據 Mistral 的<a href=\"https://legal.mistral.ai/terms/privacy-policy\">《隱私政策》</a>(第 5 節),Mistral 預設將 API 輸入與輸出保留最長 30 個滾動日，用於反濫用監測（特定企業方案可啓用零資料保留）。</li></ul><p>詳見 Mistral 的《商業服務條款》（訓練）與《隱私政策》（留存）。</p>"}]],["3. 您的權利、兒童隱私與聯繫我們",["Bifo 不面向 13 歲以下兒童，未成年人使用應獲得父母或監護人同意；我們不會有意收集 13 歲以下兒童的個人資料，若得知將立即刪除。你可隨時在 App 內撤回 AI 同意或註銷帳號，或透過 jidutu093@gmail.com 行使 CCPA/CPRA、UK-GDPR 與 EU GDPR 權利（30 天內回覆）。",{"t":"您的地區權利明細（CCPA/CPRA、UK-GDPR、EU GDPR、加拿大 PIPEDA、澳洲隱私法、星馬 PDPA）","b":"如果您所在地區有資料保護法律——如美國加州 CCPA/CPRA、英國 UK-GDPR、歐盟 GDPR、加拿大 PIPEDA、澳洲隱私法、新加坡/馬來西亞 PDPA——您可能對您的個人資料享有權利,包括訪問、更正、刪除,以及反對或退出某些處理。根據這些法律,本政策所述資料(如第 2 節的匿名應用標識符與 IP 地址,以及第 4 節您提交給 AI 靈修功能的文本)可能構成個人資料,因此這些權利可能適用。如需行使任何權利,或想了解我們持有您的哪些資料,請聯絡 jidutu093@gmail.com,我們將及時回覆。您的語言和顯示偏好<strong>僅存儲在您的設備上</strong>,完全由您控制;您的收藏與靈修歷史存儲在您帳號下的歐盟伺服器上(詳見第 3 節),刪除帳號時一併移除。<strong>響應時限:</strong>我們將在 30 天內回覆經驗證的請求;若請求複雜,我們可能延長該期限並告知您延期及原因。"},{"t":"向監管機構投訴的權利（EEA 及英國用戶）","b":"<strong>向監管機構投訴的權利（EEA 及英國用戶）：</strong>如果您認為我們對您個人資料的處理違反了資料保護法律，您有權向當地資料保護監管機構提出投訴（特別是在您習慣居住地、工作地或涉嫌侵權地的 EU/EEA 成員國）。荷蘭用戶可聯絡 Autoriteit Persoonsgegevens（<a href=\"https://autoriteitpersoonsgegevens.nl\">autoriteitpersoonsgegevens.nl</a>）。我們建議您先聯絡我們，以便我們直接解決您的關切。"},{"t":"刪除的侷限","b":"<strong>刪除的侷限：</strong>您的文本輸入一旦傳輸給 AI 提供商用於生成靈修，我們事後便無法訪問或刪除，其留存與刪除受提供商隱私政策約束。我們伺服器的運營記錄（第 2 節所述的匿名應用標識符、訂閱權益綁定與設備公鑰）保存在我們位於歐盟的託管資料庫中；在應用內刪除帳號即可刪除這些記錄,連同您的收藏與靈修歷史(第 3 節)。註銷後仍保留一項匿名資料:每日 AI 生成次數計數——一個僅以匿名應用標識為鍵、不含任何內容的數字——留存的唯一目的是防止通過反覆註銷刷新用量上限。請求 IP 地址僅保存在易失性內存中——絕不寫入資料庫——也可能出現在託管服務商為運營期保留的標準日誌中。如需刪除任何此類日誌資料，請聯絡我們。"},{"t":"撤回 AI 同意","b":"<strong>撤回同意：</strong>由於您的文本輸入會共享給第三方 AI 提供商（第 5 節）以生成靈修，我們會事先取得您的明確同意（第 4 節）。您可隨時在應用內撤回該同意：進入「設定 ▸ AI 資料使用 ▸ 撤回同意」。撤回後，您的輸入不再發送給 AI 提供商，在您重新同意之前將無法生成 AI 靈修（下次嘗試時會再次徵求同意）。每日經文與收藏不受影響。另請注意，「清除所有本地資料」操作也會重置該同意。撤回不影響撤回前基於同意進行的處理的合法性。"},{"t":"資料安全——HTTPS","b":"我們採取適當的技術措施保護您設備與伺服器之間傳輸的任何資料,包括 HTTPS 加密。"},{"t":"政策變更","b":"我們可能不時更新本隱私政策。任何變更將反映在本頁面,並更新「最後更新」日期。"}]]]},"terms":{"title":"服務條款","meta":"最後更新：2026 年 12 月 12 日（Bifo 新版同步）","summary_title":"30 秒核心摘要","summary":["資格與許可：本應用不面向 13 歲以下兒童，未成年人使用應獲得父母或監護人同意；作為蘋果標準 EULA 的補充條款。","自動續期訂閱：Premium 月度 US$9.99/月、Premium 年度 US$59.99/年（含 7 天免費試用）；每日經文對所有人永久免費。","譯本與內容邊界：經文取自公有領域（WEB、和合本 1919、KJV）；使用者輸入絕不用於訓練 AI 模型，也不出售或發布。","法律與責任：適用美國加利福尼亞州法律（保留消費者居住國強制權利），累計總責任上限為前 12 個月支付金額或 100 美元兩者較高者。"],"sections":[["1. 接受條款與服務說明",["使用 Bifo 即表示同意本服務條款（作為 Apple 標準 EULA 的補充）。Bifo 不面向 13 歲以下兒童，未成年人使用應獲得父母或監護人同意。Bifo 提供多語種讀經、聽經、每日經文與 AI 輔助靈修。"]],["2. 訂閱與自動續期（Apple 3.1.2(c)）",["Premium 月度（US$9.99/月）與 Premium 年度（US$59.99/年）均包含 7 天免費試用，透過 Apple ID 扣款，到期前至少 24 小時未關閉自動續費將自動續期。每日經文及基礎讀經聽經永久免費。",{"t":"續期扣費時點","b":"<strong>續期扣費。</strong>您的賬戶將在當前週期結束前 24 小時內被收取續期費用，金額與原訂閱價格相同。"},{"t":"歐盟 14 天撤回權與 Apple EULA","b":"<p><strong>歐盟消費者撤回權。</strong>如果您是歐盟消費者，通常有權在 14 天內無理由撤回購買。由於 Premium 訂閱提供即時交付的數字內容，且您在撤回期內同意開始交付，該權利可在您確認時視為放棄。若 Apple App Store 條款提供撤回或退款機制，則適用該機制。否則，費用不予退還。</p><p><strong>Apple EULA。</strong>您對應用內購買與訂閱的使用，同時受 Apple 標準最終用戶許可協議約束：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/</p>"}]],["3. 智慧財產權、音訊限制與使用者內容",["聖經原文來自公有領域譯本（WEB、中文和合本 1919、KJV）。音訊與軟體受智慧財產權保護，禁止抓取或逆向工程。我們絕不將你的輸入用於訓練 AI 模型，也不會出售或發布。您可為個人非商業目的分享靈修內容。",{"t":"用戶行為","b":"<p>您同意不會:</p><ul><li>將本應用用於任何非法目的。</li><li>提交冒犯性、有害、誹謗或侵犯他人權利的內容。</li><li>嘗試對本應用進行逆向工程、反編譯、反彙編或修改。</li><li>以任何可能損害、禁用、過載或削弱我們伺服器或網路的方式使用本應用。</li><li>以任何自動化手段(機器人、腳本、爬蟲等)訪問、抓取、爬取或挖掘本應用資料,或為競爭產品或服務彙編其內容。</li><li>使用本應用或從中獲取的任何內容,來開發、訓練或改進任何其他人工智慧模型或產品。</li></ul>"}]],["4. 免責聲明、責任限制、適用法律與聯繫",["AI 生成內容僅供參考與鼓勵，不構成專業心理諮商、神學教導或牧養建議。服務按「現狀」提供，累計責任上限為前 12 個月已付金額或 100 美元之較高者。適用加州法律。檢舉不良內容、DMCA 版權通知及諮詢請聯繫：jidutu093@gmail.com。",{"t":"危機求助與緊急指引","b":"若您處於情緒困擾或危機中，或有傷害自己或他人的想法，本應用<strong>不能</strong>替代專業幫助——請立即聯絡合格的專業人士或您當地的緊急服務。"},{"t":"賠償","b":"在法律允許的範圍內，您同意就因您的用戶內容、您違反本條款或您濫用本應用而產生或相關的任何索賠、損害、損失、責任和費用（含合理的律師費），為 Bifo 辯護、賠償並使其免受損害。"},{"t":"終止","b":"您可隨時從設備刪除本應用以停止使用。若您違反本條款或以損害服務及其他用戶的方式使用本應用，我們可暫停或終止您的使用權限。本應用無需帳號即可使用;若您曾登入,可隨時在「設定」中刪除帳號,該操作會同時移除您保存在伺服器上的收藏與靈修歷史(詳見隱私政策)。按其性質在終止後仍應有效的條款(如免責聲明、責任限制、賠償與適用法律)繼續有效。"},{"t":"條款變更","b":"我們可能不時更新本條款。若作重大變更，我們將更新上方「最後更新」日期，並在可行時於應用內提示。變更生效後您繼續使用本應用，即表示接受更新後的條款。"},{"t":"適用法律與管轄地（加州）","b":"本條款受美利堅合衆國加利福尼亞州法律管轄並據此解釋，不適用其衝突法規則。因本條款或本應用產生的任何爭議，應在美利堅合衆國加利福尼亞州的州法院或聯邦法院解決;但若您是消費者,且依您居住國強制性消費者保護法律有權在其居住國法院提起訴訟,則可按該等法律在該國法院提起。"},{"t":"一般條款：可分割性、不可抗力、完整協議","b":"<p><strong>可分割性。</strong>若本條款任何規定被認定無效或不可執行,其餘規定仍然完全有效。</p><p><strong>不可抗力。</strong>對於因我們合理控制之外的情形(如託管服務中斷、網路故障、自然災害)導致的服務延遲或中斷,我們不承擔責任。</p><p><strong>完整協議。</strong>本條款連同我們的隱私政策,構成您與我們之間關於本應用的完整協議,取代之前的任何協議。</p>"}]]]},"footer":"© 2026 Bifo · jidutu093@gmail.com"}};
+const APP_URL = "https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150";
+const EMAIL = "jidutu093@gmail.com";
+let curLang = "en";
+try {
+  const saved = localStorage.getItem("bifo_lang");
+  if (saved && COPY[saved]) curLang = saved;
+} catch (e) {}
+if (curLang === "en") {
+  // 无手动选择记忆时，按浏览器语言自动选语（zh-Hant/TW/HK/MO→繁；zh*→简；否则 en）
+  try {
+    const langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
+    for (let i = 0; i < langs.length; i++) {
+      const l = String(langs[i] || "");
+      if (/^(zh-Hant|zh-TW|zh-HK|zh-MO)/i.test(l)) { curLang = "zh-Hant"; break; }
+      if (/^zh/i.test(l)) { curLang = "zh-Hans"; break; }
+    }
+  } catch (e) {}
+}
+function setLang(lang) {
+  curLang = lang;
+  try { localStorage.setItem("bifo_lang", lang); } catch (e) {}
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-set-lang]").forEach(b => b.classList.toggle("active", b.dataset.setLang === lang));
+  if (typeof renderPage === "function") renderPage();
+}
+document.querySelectorAll("[data-set-lang]").forEach(b => b.addEventListener("click", () => setLang(b.dataset.setLang)));
+setLang(curLang);
+</script>
+</body></html>

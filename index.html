@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="color-scheme" content="light" />
   <title>Bifo — Whatever's on your heart, only Scripture answers.</title>
-  <meta name="description" content="Bible reading, audio, and personal devotion on iOS." />
+  <meta name="description" content="Read the Bible offline free, tap any verse for plain-English notes, listen hands-free, and get AI personal devotion with Sign in with Apple." />
   <meta name="apple-itunes-app" content="app-id=6781559150" />
   <meta property="og:title" content="Bifo — Whatever's on your heart, only Scripture answers." />
   <meta property="og:description" content="Bible reading, audio, and personal devotion on iOS." />
@@ -239,6 +239,20 @@ section[id], .doc-sec, .contact-box { scroll-margin-top: 72px; }
 .contact-box h2 { font-size: 1.25rem; margin-bottom: 8px; }
 .contact-box p { color: var(--muted); font-size: 0.94rem; margin-bottom: 18px; }
 
+/* Brand Story */
+.story-wrap { max-width: 720px; margin: 0 auto; }
+.story-p { font-size: 1rem; color: #27272a; margin-bottom: 18px; }
+.story-quote {
+  margin: 14px 0 22px; padding: 14px 20px;
+  background: var(--surface); border-left: 3px solid var(--text);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  font-size: 0.98rem; color: var(--text);
+}
+
+/* App Store badge (official Apple artwork, min height 40px per guidelines) */
+.store-badge-link { display: inline-flex; }
+.app-badge { height: 48px; width: auto; display: block; }
+
 /* Footer */
 footer { border-top: 1px solid var(--border); padding: 32px 24px; text-align: center; font-size: 0.84rem; color: var(--muted); }
 .footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-bottom: 10px; }
@@ -316,7 +330,7 @@ div[lang][hidden] { display: none !important; }
         <h1>Whatever's on your heart, only Scripture answers.</h1>
         <p class="hero-sub">Faith isn't just for Sundays. Bifo is a quiet companion in your pocket—helping you read 66 books offline, listen hands-free, and connect daily questions with Scripture and plain-English explanations, without replacing your church or personal quiet time.</p>
         <div class="cta-row">
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">Download Free on App Store</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
           <a class="btn-secondary" href="#features">Explore Features</a>
         </div>
         <p class="hero-note">Free Bible reading, audio &amp; Daily Verse · 7-day free trial for Personal Devotion (Bifo AI)</p>
@@ -326,7 +340,7 @@ div[lang][hidden] { display: none !important; }
         <h1>每份心事，答案只出自圣经。</h1>
         <p class="hero-sub">把圣经放进你的每一天。在安静的 iOS 体验里离线阅读 66 卷圣经、连播整章有声朗读，并在困惑时连接圣经原文与白话释义——不替代教会牧养与个人灵修。</p>
         <div class="cta-row">
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">免费下载 · 7 天试用 AI 灵修</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hans.svg" alt="App Store 下载" /></a>
           <a class="btn-secondary" href="#features">浏览核心功能</a>
         </div>
         <p class="hero-note">每日经文、全本读经与听经永久免费 · Bifo AI 专属灵修提供 7 天免费试用</p>
@@ -336,7 +350,7 @@ div[lang][hidden] { display: none !important; }
         <h1>每份心事，答案只出自聖經。</h1>
         <p class="hero-sub">把聖經放進你的每一天。在安靜的 iOS 體驗裡離線閱讀 66 卷聖經、連播整章有聲朗讀，並在困惑時連結聖經原文與白話釋義——不替代教會牧養與個人靈修。</p>
         <div class="cta-row">
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">免費下載 · 7 天試用 AI 靈修</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hant.svg" alt="App Store 下載" /></a>
           <a class="btn-secondary" href="#features">瀏覽核心功能</a>
         </div>
         <p class="hero-note">每日經文、全本讀經與聽經永久免費 · Bifo AI 專屬靈修提供 7 天免費試用</p>
@@ -464,7 +478,7 @@ div[lang][hidden] { display: none !important; }
           <div>
             <div class="feat-tag">03 · FREE</div>
             <h3>Audio Bible &amp; Sleep Timer</h3>
-            <p>Switch to Listen—pick any book and chapter for continuous playback with curated voices, speed, pitch, and sleep timer.</p>
+            <p>Switch to Listen—pick any book and chapter for continuous playback with curated voices (free sign-in required for curated voices), speed, pitch, and sleep timer.</p>
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/en/03.jpg" alt="Audio Bible &amp; Sleep Timer" loading="lazy" /></div>
         </div>
@@ -520,7 +534,7 @@ div[lang][hidden] { display: none !important; }
           <div>
             <div class="feat-tag">03 · 免费功能</div>
             <h3>全本圣经音频与睡眠定时</h3>
-            <p>切到「听」选书选章即播，一章接一章连播，支持精选音色、语速语调与睡眠定时。</p>
+            <p>切到「听」选书选章即播，一章接一章连播，支持精选音色(精选音色需免费登录)、语速语调与睡眠定时。</p>
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hans/03.jpg" alt="全本圣经音频与睡眠定时" loading="lazy" /></div>
         </div>
@@ -576,7 +590,7 @@ div[lang][hidden] { display: none !important; }
           <div>
             <div class="feat-tag">03 · 免費功能</div>
             <h3>全本聖經音訊與睡眠定時</h3>
-            <p>切到「聽」選書選章即播，一章接一章連播，支援精選音色、語速語調與睡眠定時。</p>
+            <p>切到「聽」選書選章即播，一章接一章連播，支援精選音色(精選音色需免費登錄)、語速語調與睡眠定時。</p>
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hant/03.jpg" alt="全本聖經音訊與睡眠定時" loading="lazy" /></div>
         </div>
@@ -604,6 +618,56 @@ div[lang][hidden] { display: none !important; }
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hant/07.jpg" alt="每日提醒與桌面小工具" loading="lazy" /></div>
         </div>
+      </div>
+      </div>
+  </section>
+  <section class="section" id="story">
+      <div lang="en">
+      <div class="section-head">
+        <h2>The Story of Bifo</h2>
+        <p><strong>Timeless Biblical Wisdom for Everyday Questions</strong></p>
+      </div>
+      <div class="story-wrap">
+        <p class="story-p">Faith isn't just for Sundays—it's lived out in the quiet moments and tough decisions from Monday to Saturday: a career crossroads, a strained relationship, a restless night.</p>
+        <p class="story-p">In those moments, we turn to Scripture. Yet across sixty-six books, it isn't always easy to find the passage that speaks to this exact moment.</p>
+        <p class="story-p"><strong>Bifo was born from a simple conviction: every question of daily life deserves a clear, biblical response.</strong> We didn't build it to replace your pastor, your church, or your personal quiet time—it's a small lamp by your hand, bridging the gap between your daily struggles and God's Word.</p>
+        <p class="story-p"><strong>The name.</strong> Bifo comes from bifold—a double door. Whether you step out into the world each morning or come home worn out at night, He keeps every going-out and coming-in:</p>
+        <blockquote class="story-quote">"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore." (Psalm 121:8, KJV)</blockquote>
+        <p class="story-p"><strong>The icon.</strong> A single white line winding inward, encircling a quiet place—a hiding place where the noise stays outside:</p>
+        <blockquote class="story-quote">"Thou art my hiding place; thou shalt preserve me from trouble; thou shalt compass me about with songs of deliverance." (Psalm 32:7, KJV)</blockquote>
+        <p class="story-p">A door, and an encircling line—both say the same thing: <strong>He is always present.</strong> Wherever your path takes you, may Bifo walk with you back to the Word—and in every search, may you find light, peace, and His faithful response.</p>
+      </div>
+      </div>
+      <div lang="zh-Hans" hidden>
+      <div class="section-head">
+        <h2>Bifo 的故事</h2>
+        <p><strong>让圣经的智慧,回应生活的每一个当下</strong></p>
+      </div>
+      <div class="story-wrap">
+        <p class="story-p">信仰从来不只是礼拜天的仪式,它更关乎周一到周六的真实生活——工作中的抉择、家庭里的摩擦、深夜的焦虑,那些无人诉说的迷茫。</p>
+        <p class="story-p">在无数个这样的时刻,我们都曾翻开圣经,渴望从中获得力量与指引。但面对厚重的经卷,常常不知道从何读起,也不确定哪一句正回应着自己此刻的处境。</p>
+        <p class="story-p"><strong>Bifo 诞生于一个简单而笃定的愿望:让每一个日常的困惑,都能在圣经中找到清晰的回响。</strong> 它不是要替代教会的牧养、你个人的读经祷告生活,而是做你手边一盏随时亮起的小灯——帮你越过查阅与理解的门槛,把眼前的困惑与圣经真理连起来。</p>
+        <p class="story-p"><strong>名字的由来。</strong> Bifo 取自 bifold——双扇折门。清晨推门走入世界,夜晚归来卸下疲惫,神看顾着你的每一次出入:</p>
+        <blockquote class="story-quote">「你出你入、耶和華要保護你、從今時直到永遠。」(诗篇 121:8)</blockquote>
+        <p class="story-p"><strong>图标的由来。</strong> 一条向内收拢的白线螺旋,环绕出一个安静的角落——喧嚣隔在外面,里面只有你与神:</p>
+        <blockquote class="story-quote">「你是我藏身之處．你必保佑我脫離苦難、以得救的樂歌、四面環繞我。」(诗篇 32:7)</blockquote>
+        <p class="story-p">一扇门,一条环绕的线,说的是同一件事:<strong>祂一直都在。</strong> 愿 Bifo 陪你走过每一次出入,在每一次寻找里,得着亮光、平安,与祂真实的回应。</p>
+      </div>
+      </div>
+      <div lang="zh-Hant" hidden>
+      <div class="section-head">
+        <h2>Bifo 的故事</h2>
+        <p><strong>讓聖經的智慧,回應生活的每一個當下</strong></p>
+      </div>
+      <div class="story-wrap">
+        <p class="story-p">信仰從來不只是禮拜天的儀式,它更關乎週一到週六的真實生活——工作中的抉擇、家庭裡的摩擦、深夜的焦慮,那些無人訴說的迷茫。</p>
+        <p class="story-p">在無數個這樣的時刻,我們都曾翻開聖經,渴望從中獲得力量與指引。但面對厚重的經卷,常常不知道從何讀起,也不確定哪一句正回應著自己此刻的處境。</p>
+        <p class="story-p"><strong>Bifo 誕生於一個簡單而篤定的願望:讓每一個日常的困惑,都能在聖經中找到清晰的迴響。</strong> 它不是要替代教會的牧養、你個人的讀經禱告生活,而是做你手邊一盞隨時亮起的小燈——幫你越過查閱與理解的門檻,把眼前的困惑與聖經真理連起來。</p>
+        <p class="story-p"><strong>名字的由來。</strong> Bifo 取自 bifold——雙扇摺門。清晨推門走入世界,夜晚歸來卸下疲憊,神看顧著你的每一次出入:</p>
+        <blockquote class="story-quote">「你出你入、耶和華要保護你、從今時直到永遠。」(詩篇 121:8)</blockquote>
+        <p class="story-p"><strong>圖標的由來。</strong> 一條向內收攏的白線螺旋,環繞出一個安靜的角落——喧囂隔在外面,裡面只有你與神:</p>
+        <blockquote class="story-quote">「你是我藏身之處．你必保佑我脫離苦難、以得救的樂歌、四面環繞我。」(詩篇 32:7)</blockquote>
+        <p class="story-p">一扇門,一條環繞的線,說的是同一件事:<strong>祂一直都在。</strong> 願 Bifo 陪你走過每一次出入,在每一次尋找裡,得著亮光、平安,與祂真實的回應。</p>
       </div>
       </div>
   </section>
@@ -700,7 +764,7 @@ div[lang][hidden] { display: none !important; }
               <li>Verse bookmarks &amp; recent devotion history</li>
             </ul>
           </div>
-          <a class="btn-secondary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">Download Free on App Store</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
         </div>
         <div class="price-card pro">
           <div>
@@ -716,7 +780,7 @@ div[lang][hidden] { display: none !important; }
               <li>Billed via Apple StoreKit 2 · Manage in Apple ID Settings</li>
             </ul>
           </div>
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">Start 7-Day Free Trial</a>
+          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">Start 7-Day Free Trial</a>
         </div>
       </div>
       </div>
@@ -738,7 +802,7 @@ div[lang][hidden] { display: none !important; }
               <li>经文收藏与近期灵修记录</li>
             </ul>
           </div>
-          <a class="btn-secondary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">前往 App Store 免费下载</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hans.svg" alt="App Store 下载" /></a>
         </div>
         <div class="price-card pro">
           <div>
@@ -754,7 +818,7 @@ div[lang][hidden] { display: none !important; }
               <li>Apple StoreKit 2 安全验证与 Apple ID 管理</li>
             </ul>
           </div>
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">开启 7 天免费试用 AI 灵修</a>
+          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">开启 7 天免费试用 AI 灵修</a>
         </div>
       </div>
       </div>
@@ -776,7 +840,7 @@ div[lang][hidden] { display: none !important; }
               <li>經文收藏與近期靈修記錄</li>
             </ul>
           </div>
-          <a class="btn-secondary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">前往 App Store 免費下載</a>
+          <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hant.svg" alt="App Store 下載" /></a>
         </div>
         <div class="price-card pro">
           <div>
@@ -792,7 +856,7 @@ div[lang][hidden] { display: none !important; }
               <li>Apple StoreKit 2 安全驗證與 Apple ID 管理</li>
             </ul>
           </div>
-          <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">開啟 7 天免費試用 AI 靈修</a>
+          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">開啟 7 天免費試用 AI 靈修</a>
         </div>
       </div>
       </div>
@@ -842,17 +906,17 @@ div[lang][hidden] { display: none !important; }
       <div lang="en">
       <h2>Bring your questions back to Scripture.</h2>
       <p>Download Bifo free on iOS, with a 7-day free trial for Personal Devotion.</p>
-      <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">Download on the App Store</a>
+      <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
       </div>
       <div lang="zh-Hans" hidden>
       <h2>把圣经，放进你的每一天。</h2>
       <p>立即免费下载 Bifo，新用户享 7 天 AI 灵修免费试用。</p>
-      <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">免费下载 · 7 天试用 AI 灵修</a>
+      <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hans.svg" alt="App Store 下载" /></a>
       </div>
       <div lang="zh-Hant" hidden>
       <h2>把聖經，放進你的每一天。</h2>
       <p>立即免費下載 Bifo，新使用者享 7 天 AI 靈修免費試用。</p>
-      <a class="btn-primary" href="https://apps.apple.com/us/app/bible-app-ai-search-chat/id6781559150" target="_blank" rel="noopener">免費下載 · 7 天試用 AI 靈修</a>
+      <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hant.svg" alt="App Store 下載" /></a>
       </div>
   </section>
 </main>

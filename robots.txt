@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jidutu093.github.io/bible-devotion-privacy/sitemap.xml

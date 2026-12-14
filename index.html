@@ -76,6 +76,13 @@ header {
 }
 .lang-switch button.active { background: var(--text); color: var(--accent-inv); }
 
+/* Mobile nav toggle */
+.nav-toggle-wrap > div[lang] { display: contents; }
+.nav-toggle {
+  display: none; border: 1px solid var(--border); background: var(--bg); color: var(--muted);
+  font: inherit; font-size: 0.85rem; font-weight: 600; padding: 7px 16px; border-radius: 999px; cursor: pointer;
+}
+
 /* Hero */
 .hero {
   padding: 56px 0 64px;
@@ -269,7 +276,16 @@ footer { border-top: 1px solid var(--border); padding: 32px 24px; text-align: ce
   .grid-3, .grid-features { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 600px) {
-  .nav-links { display: none; }
+  .nav-right { position: relative; }
+  .nav-toggle { display: inline-flex; }
+  .nav-links {
+    display: none; position: absolute; top: calc(100% + 12px); right: 0; z-index: 50;
+    flex-direction: column; align-items: flex-start; gap: 2px;
+    background: var(--bg); border: 1px solid var(--border); border-radius: var(--radius-md);
+    box-shadow: var(--shadow); padding: 12px 22px; min-width: 200px;
+  }
+  .nav-links.open { display: flex; }
+  .nav-links a { padding: 6px 0; }
   .grid-3, .grid-features, .grid-2, .pricing-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 1.9rem; }
   .section { padding: 48px 0; }
@@ -313,6 +329,11 @@ div[lang][hidden] { display: none !important; }
         <a href="./terms.html">服務條款</a>
       </div>
       </nav>
+      <div class="nav-toggle-wrap">
+        <div lang="en"><button class="nav-toggle" aria-expanded="false">Menu</button></div>
+        <div lang="zh-Hans" hidden><button class="nav-toggle" aria-expanded="false">菜单</button></div>
+        <div lang="zh-Hant" hidden><button class="nav-toggle" aria-expanded="false">選單</button></div>
+      </div>
       <div class="lang-switch" role="group" aria-label="Language">
         <button data-set-lang="en" class="active">EN</button>
         <button data-set-lang="zh-Hans">简</button>
@@ -359,19 +380,19 @@ div[lang][hidden] { display: none !important; }
     <div class="hero-stage">
       <div class="stage-tabs" id="stage-tabs">
         <div lang="en">
-          <button data-stage-idx="0" class="active">18s Preview</button>
+          <button data-stage-idx="0" class="active">Preview</button>
           <button data-stage-idx="1">Bifo AI</button>
           <button data-stage-idx="2">Plain-English</button>
           <button data-stage-idx="3">Daily Verse</button>
         </div>
         <div lang="zh-Hans" hidden>
-          <button data-stage-idx="0" class="active">18秒预览</button>
+          <button data-stage-idx="0" class="active">预览</button>
           <button data-stage-idx="1">Bifo AI</button>
           <button data-stage-idx="2">白话释义</button>
           <button data-stage-idx="3">每日经文</button>
         </div>
         <div lang="zh-Hant" hidden>
-          <button data-stage-idx="0" class="active">18秒預覽</button>
+          <button data-stage-idx="0" class="active">預覽</button>
           <button data-stage-idx="1">Bifo AI</button>
           <button data-stage-idx="2">白話釋義</button>
           <button data-stage-idx="3">每日經文</button>
@@ -379,77 +400,6 @@ div[lang][hidden] { display: none !important; }
       </div>
       <div class="stage-frame" id="stage-frame"><video autoplay muted loop playsinline src="./assets/videos/bifo_preview_en_18s.mp4"></video></div>
     </div>
-  </section>
-  <section class="section" id="diff">
-      <div lang="en">
-      <div class="section-head">
-        <h2>Why Christians trust Bifo</h2>
-        <p>Built around verbatim public-domain Scripture (KJV · WEB · CUV 1919)—never fabricated AI verses.</p>
-      </div>
-      <div class="grid-3">
-        <div class="diff-card">
-          <div class="diff-num">01 · VERBATIM SCRIPTURE</div>
-          <h3>Only Searches Scripture, Never Fabricates</h3>
-          <p>Bifo matches your question to the complete 66 books of verbatim Scripture from KJV, WEB, and Chinese Union Version (1919). AI assists with reflection and prayer—never altering Scripture.</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">02 · PRIVACY-FIRST IN EU</div>
-          <h3>Zero Ads. No Model Training.</h3>
-          <p>Hosted in Frankfurt (EU) with Mistral AI paid API. Your entries are never sold, never used for ads, and never used to train AI models.</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">03 · CRISIS-SAFE &amp; QUIET</div>
-          <h3>Calm UI with Built-In Crisis Guardrails</h3>
-          <p>No noisy feeds or tracking SDKs. If distress or self-harm appears, Bifo surfaces vetted crisis support resources and never saves crisis responses.</p>
-        </div>
-      </div>
-      </div>
-      <div lang="zh-Hans" hidden>
-      <div class="section-head">
-        <h2>值得托付的设计原则</h2>
-        <p>基于内置公有领域译本（和合本 1919 · WEB · KJV，全本 66 卷），不编造经文、不贩卖隐私。</p>
-      </div>
-      <div class="grid-3">
-        <div class="diff-card">
-          <div class="diff-num">01 · 原文逐字引用</div>
-          <h3>AI 不伪造经文</h3>
-          <p>经文严格取自内置和合本 1919、WEB 与 KJV 原文，AI 仅生成辅助默想、行动与祷告参考。</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">02 · 欧盟隐私优先</div>
-          <h3>零广告、零追踪、不用于模型训练</h3>
-          <p>后端部署于德国法兰克福（Render / Supabase），使用 Mistral AI 付费接口且不用于训练模型；无任何第三方广告或分析 SDK。</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">03 · 危机安全机制</div>
-          <h3>识别危机并永不保存敏感回应</h3>
-          <p>检测到自伤或危机倾诉时优先弹出经审核的求助资源（findahelpline.com），且绝不保存任何危机求助回应。</p>
-        </div>
-      </div>
-      </div>
-      <div lang="zh-Hant" hidden>
-      <div class="section-head">
-        <h2>值得託付的設計原則</h2>
-        <p>基於內建公有領域譯本（和合本 1919 · WEB · KJV，全本 66 卷），不編造經文、不販賣隱私。</p>
-      </div>
-      <div class="grid-3">
-        <div class="diff-card">
-          <div class="diff-num">01 · 原文逐字引用</div>
-          <h3>AI 不偽造經文</h3>
-          <p>經文嚴格取自內建和合本 1919、WEB 與 KJV 原文，AI 僅生成輔助默想、行動與禱告參考。</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">02 · 歐盟隱私優先</div>
-          <h3>零廣告、零追蹤、不用於模型訓練</h3>
-          <p>後端部署於德國法蘭克福（Render / Supabase），使用 Mistral AI 付費介面且不用於訓練模型；無任何第三方廣告或分析 SDK。</p>
-        </div>
-        <div class="diff-card">
-          <div class="diff-num">03 · 危機安全機制</div>
-          <h3>識別危機並永不儲存敏感回應</h3>
-          <p>偵測到自傷或危機傾訴時優先彈出經審核的求助資源（findahelpline.com），且絕不儲存任何危機求助回應。</p>
-        </div>
-      </div>
-      </div>
   </section>
   <section class="section" id="features">
       <div lang="en">
@@ -687,8 +637,16 @@ div[lang][hidden] { display: none !important; }
           <p>Reflections, action steps, and prayers are assistive support only. Wherever anything differs, the Bible text always prevails.</p>
         </div>
         <div class="guard-card">
+          <h3>Zero Ads. No Trackers.</h3>
+          <p>Hosted in Frankfurt (EU) with a paid, EU-hosted AI API. Your entries are never sold, never used for ads, and never used to train AI models.</p>
+        </div>
+        <div class="guard-card">
           <h3>EU-Hosted Privacy &amp; Zero Training</h3>
-          <p>Processed via Render &amp; Supabase (Frankfurt) and Mistral AI paid API (no model training). Bookmarks and devotions cap at 50 items; crisis responses are never stored.</p>
+          <p>Processed via EU-hosted infrastructure (Frankfurt) and a paid, EU-hosted AI API (no model training). Bookmarks and devotions cap at 50 items; crisis responses are never stored.</p>
+        </div>
+        <div class="guard-card">
+          <h3>Calm UI with Built-In Crisis Guardrails</h3>
+          <p>No noisy feeds or tracking SDKs. If distress or self-harm appears, Bifo surfaces vetted crisis support resources and never saves crisis responses.</p>
         </div>
         <div class="guard-card">
           <h3>Devotional Companion, Not Pastoral or Medical Care</h3>
@@ -711,8 +669,16 @@ div[lang][hidden] { display: none !important; }
           <p>默想、行动参考与祷告参考仅作鼓励与辅助；若有差异，始终以圣经原文为准。</p>
         </div>
         <div class="guard-card">
+          <h3>零广告，零追踪</h3>
+          <p>后端部署于德国法兰克福（欧盟托管的基础设施），使用欧盟托管的付费 AI 接口且不用于训练模型；无任何第三方广告或分析 SDK。</p>
+        </div>
+        <div class="guard-card">
           <h3>欧盟托管、零广告、不训练模型</h3>
-          <p>数据托管于德国法兰克福，Mistral AI 付费 API 不用于模型训练；收藏与灵修上限各 50 条，危机回应绝不留存。</p>
+          <p>数据托管于德国法兰克福，欧盟托管的付费 AI 接口不用于模型训练；收藏与灵修上限各 50 条，危机回应绝不留存。</p>
+        </div>
+        <div class="guard-card">
+          <h3>识别危机并永不保存敏感回应</h3>
+          <p>检测到自伤或危机倾诉时优先弹出经审核的求助资源（findahelpline.com），且绝不保存任何危机求助回应。</p>
         </div>
         <div class="guard-card">
           <h3>只作灵修陪伴，不替代牧养与医疗</h3>
@@ -735,8 +701,16 @@ div[lang][hidden] { display: none !important; }
           <p>默想、行動參考與禱告參考僅作鼓勵與輔助；若有差異，始終以聖經原文為準。</p>
         </div>
         <div class="guard-card">
+          <h3>零廣告，零追蹤</h3>
+          <p>後端部署於德國法蘭克福（歐盟託管的基礎設施），使用歐盟託管的付費 AI 介面且不用於訓練模型；無任何第三方廣告或分析 SDK。</p>
+        </div>
+        <div class="guard-card">
           <h3>歐盟託管、零廣告、不訓練模型</h3>
-          <p>資料託管於德國法蘭克福，Mistral AI 付費 API 不用於模型訓練；收藏與靈修上限各 50 條，危機回應絕不留存。</p>
+          <p>資料託管於德國法蘭克福，歐盟託管的付費 AI 介面不用於模型訓練；收藏與靈修上限各 50 條，危機回應絕不留存。</p>
+        </div>
+        <div class="guard-card">
+          <h3>識別危機並永不儲存敏感回應</h3>
+          <p>偵測到自傷或危機傾訴時優先彈出經審核的求助資源（findahelpline.com），且絕不儲存任何危機求助回應。</p>
         </div>
         <div class="guard-card">
           <h3>只作靈修陪伴，不替代牧養與醫療</h3>
@@ -871,7 +845,7 @@ div[lang][hidden] { display: none !important; }
         <details><summary>What is free vs. paid in Bifo?</summary><div class="faq-body">Free forever: full Bible reading, audio, Daily Verse, Daily Devotion, Share Cards, and Widgets. Premium: Personal Devotion (Bifo AI, up to 10 generations/day) plus verse-by-verse plain-English explanations.</div></details>
         <details><summary>How does the daily limit of 10 generations work?</summary><div class="faq-body">Premium members can generate up to 10 Personal Devotion (AI) sessions per day, resetting automatically the next day. The free plan includes no AI devotion quota, but Bible reading, audio, Daily Verse, and Widgets stay free forever.</div></details>
         <details><summary>Do I need an account? Does it collect personal info?</summary><div class="faq-body">Daily Verse and Widgets require no sign-in. Sign in with Apple provides a stable anonymous ID (no name, email, phone, or IDFA) to sync bookmarks and membership.</div></details>
-        <details><summary>How is my privacy protected?</summary><div class="faq-body">Servers run in Frankfurt (EU) with Mistral AI's paid API (zero model training). There are no ad SDKs or third-party analytics. You can withdraw AI consent or delete your account anytime in Settings.</div></details>
+        <details><summary>How is my privacy protected?</summary><div class="faq-body">Servers run in Frankfurt (EU) with a paid, EU-hosted AI API (zero model training). There are no ad SDKs or third-party analytics. You can withdraw AI consent or delete your account anytime in Settings.</div></details>
         <details><summary>How do I withdraw AI consent or delete my account?</summary><div class="faq-body">You can withdraw AI consent anytime in the app via Settings &gt; Data &amp; Privacy &gt; AI Data Use &gt; Withdraw Consent, or permanently delete your account and cloud records via Settings &gt; Account &gt; Delete Account.</div></details>
       </div>
       </div>
@@ -884,7 +858,7 @@ div[lang][hidden] { display: none !important; }
         <details><summary>Bifo 里什么免费、什么付费？</summary><div class="faq-body">免费：全本圣经阅读、圣经音频、每日经文、今日灵修、分享卡与小组件；Premium：AI 专属灵修（每日最多 10 次）与逐节白话释义。</div></details>
         <details><summary>每日 10 次生成上限怎么算？</summary><div class="faq-body">Premium 会员每天最多可生成 10 次 AI 专属灵修，次日自动重置；免费版不包含 AI 专属灵修额度，但可永久免费使用读经、听经、每日经文与小组件。</div></details>
         <details><summary>需要登录账号吗？会收集个人信息吗？</summary><div class="faq-body">每日经文与小组件无需登录。收藏与 AI 灵修使用 Sign in with Apple 获取稳定匿名标识，不收集姓名、邮箱、手机号、IDFA 或位置。</div></details>
-        <details><summary>我的隐私如何保护？</summary><div class="faq-body">服务器位于欧盟法兰克福，使用 Mistral AI 付费 API（不用于模型训练）；无广告 SDK、无第三方分析。你可随时在 App 内「设置」中撤回 AI 同意或注销账号。</div></details>
+        <details><summary>我的隐私如何保护？</summary><div class="faq-body">服务器位于欧盟法兰克福，使用欧盟托管的付费 AI 接口（不用于模型训练）；无广告 SDK、无第三方分析。你可随时在 App 内「设置」中撤回 AI 同意或注销账号。</div></details>
         <details><summary>如何撤回 AI 同意或注销账号？</summary><div class="faq-body">可随时在 App 内「设置 → 数据与隐私 → AI 数据使用 → 撤回同意」，或通过「设置 → 账号 → 注销账号」永久删除账号与云端记录。</div></details>
       </div>
       </div>
@@ -897,7 +871,7 @@ div[lang][hidden] { display: none !important; }
         <details><summary>Bifo 裡什麼免費、什麼付費？</summary><div class="faq-body">免費：全本聖經閱讀、聖經音訊、每日經文、今日靈修、分享卡與小工具；Premium：AI 專屬靈修（每日最多 10 次）與逐節白話釋義。</div></details>
         <details><summary>每日 10 次生成上限怎麼算？</summary><div class="faq-body">Premium 會員每天最多可生成 10 次 AI 專屬靈修，次日自動重置；免費版不包含 AI 專屬靈修額度，但可永久免費使用讀經、聽經、每日經文與小工具。</div></details>
         <details><summary>需要登入帳號嗎？會收集個人資訊嗎？</summary><div class="faq-body">每日經文與小工具無需登入。收藏與 AI 靈修使用 Sign in with Apple 取得穩定匿名識別碼，不收集姓名、郵箱、手機號、IDFA 或位置。</div></details>
-        <details><summary>我的隱私如何保護？</summary><div class="faq-body">伺服器位於歐盟法蘭克福，使用 Mistral AI 付費 API（不用於訓練模型）；無廣告 SDK、無第三方分析。你可隨時在 App 內「設定」中撤回 AI 同意或註銷帳號。</div></details>
+        <details><summary>我的隱私如何保護？</summary><div class="faq-body">伺服器位於歐盟法蘭克福，使用歐盟託管的付費 AI 介面（不用於訓練模型）；無廣告 SDK、無第三方分析。你可隨時在 App 內「設定」中撤回 AI 同意或註銷帳號。</div></details>
         <details><summary>如何撤回 AI 同意或註銷帳號？</summary><div class="faq-body">可隨時在 App 內「設定 → 資料與隱私 → AI 資料使用 → 撤回同意」，或透過「設定 → 帳號 → 註銷帳號」永久刪除帳號與雲端記錄。</div></details>
       </div>
       </div>
@@ -1011,6 +985,22 @@ div[lang][hidden] { display: none !important; }
   document.querySelectorAll("#stage-tabs button").forEach(function (b) {
     b.addEventListener("click", function () { stageIdx = Number(b.getAttribute("data-stage-idx")) || 0; renderStage(); });
   });
+  var navMenu = document.querySelector(".nav-links");
+  document.querySelectorAll(".nav-toggle").forEach(function (b) {
+    b.addEventListener("click", function () {
+      if (!navMenu) return;
+      var open = navMenu.classList.toggle("open");
+      b.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+  });
+  if (navMenu) {
+    navMenu.querySelectorAll("a").forEach(function (a) {
+      a.addEventListener("click", function () {
+        navMenu.classList.remove("open");
+        document.querySelectorAll(".nav-toggle").forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+      });
+    });
+  }
   applyLang(); // 首载不落记忆：探测只作本次展示，手动点选才写 localStorage（旧版首载回写会把 zh 浏览器用户的 EN 手动选择冲掉）
 })();
 </script>

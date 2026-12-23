@@ -874,22 +874,13 @@ div[lang][hidden] { display: none !important; }
   var TITLES = {"en":"Bifo — Every Burden. Back to Scripture.","zh-Hans":"Bifo — 每份心事，回到圣经","zh-Hant":"Bifo — 每份心事，回到聖經"};
   function isLang(l) { return l === "en" || l === "zh-Hans" || l === "zh-Hant"; }
   var curLang = "en";
-  var hasChoice = false;
+  // 2026-12-23：首访一律英文。英文是站点主语言（静态 HTML、<html lang>、X 卡片与搜索引擎抓到的都是英文），
+  // 不再按 navigator.language 自动切中文——否则中文系统的浏览器（含 X 内置浏览器）点开官网满屏中文，主语言反而看不到。
+  // 中文用户仍可点「EN / 简 / 繁」一键切换，手动选择会写进 localStorage，下次自动保持。
   try {
     var saved = localStorage.getItem("bifo_lang");
-    if (saved && isLang(saved)) { curLang = saved; hasChoice = true; }
+    if (saved && isLang(saved)) { curLang = saved; }
   } catch (e) {}
-  if (!hasChoice) {
-    // 从未手动选过语言时，按浏览器语言自动选语（zh-Hant/TW/HK/MO→繁；zh*→简；否则 en）；探测结果不落记忆
-    try {
-      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
-      for (var i = 0; i < langs.length; i++) {
-        var l = String(langs[i] || "");
-        if (/^(zh-Hant|zh-TW|zh-HK|zh-MO)/i.test(l)) { curLang = "zh-Hant"; break; }
-        if (/^zh/i.test(l)) { curLang = "zh-Hans"; break; }
-      }
-    } catch (e) {}
-  }
   var stageIdx = 0;
   var STAGE_IMG = { 1: "05", 2: "02", 3: "04" };
   function renderStage() {
@@ -946,7 +937,7 @@ div[lang][hidden] { display: none !important; }
       });
     });
   }
-  applyLang(); // 首载不落记忆：探测只作本次展示，手动点选才写 localStorage（旧版首载回写会把 zh 浏览器用户的 EN 手动选择冲掉）
+  applyLang(); // 首载不落记忆：只有手动点选语言才写 localStorage，没点选过的地方永远是英文
 })();
 </script>
 </body></html>

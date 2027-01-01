@@ -182,7 +182,7 @@ header {
 .guard-card p { font-size: 0.92rem; color: var(--muted); }
 
 /* Pricing */
-.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px; max-width: 820px; margin: 0 auto; }
+.pricing-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; max-width: 880px; margin: 0 auto; }
 .price-card {
   border: 1px solid var(--border); border-radius: var(--radius-lg); padding: 32px 28px;
   display: flex; flex-direction: column; justify-content: space-between; background: var(--card);
@@ -191,10 +191,10 @@ header {
 .price-tier { font-size: 0.85rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
 .price-card.pro .price-tier { color: #a1a1aa; }
 .price-val { font-size: 2rem; font-weight: 700; letter-spacing: -0.03em; margin-bottom: 6px; }
-.price-note { font-size: 0.88rem; color: var(--muted); margin-bottom: 20px; }
+.price-note { font-size: 0.88rem; color: var(--muted); margin-bottom: 20px; min-height: 2.8em; }
 .price-card.pro .price-note { color: #d4d4d8; }
 .price-list { list-style: none; margin-bottom: 26px; }
-.price-list li { font-size: 0.92rem; padding: 6px 0; border-bottom: 1px solid rgba(128,128,128,0.16); }
+.price-list li { font-size: 0.92rem; padding: 10px 0; border-bottom: 1px solid rgba(128,128,128,0.16); }
 .price-list li:last-child { border-bottom: none; }
 .price-card.pro .btn-primary { background: #ffffff; color: #111111; width: 100%; justify-content: center; }
 .price-card .btn-secondary { width: 100%; justify-content: center; }
@@ -299,6 +299,7 @@ footer { border-top: 1px solid var(--border); padding: 32px 24px; text-align: ce
   .grid-3, .grid-features, .grid-2, .pricing-grid { grid-template-columns: 1fr; }
   .hero h1 { font-size: 1.9rem; }
   .section { padding: 48px 0; }
+  .price-note { min-height: auto; }
 }
 
 /* 渐进增强语言体：内容长在 HTML，JS 只切换可见性；flex 容器内用 contents 保持布局 */
@@ -668,7 +669,7 @@ div[lang][hidden] { display: none !important; }
       <div lang="en">
       <div class="section-head">
         <h2>Simple, transparent pricing</h2>
-        <p>Core Bible reading, audio, and daily tools are free. Upgrade to unlock Bifo devotional and verse-by-verse plain-English explanations.</p>
+        <p>Full Bible reading, audio, and daily tools are free. Upgrade for Personal Devotion and verse-by-verse plain-English explanations.</p>
       </div>
       <div class="pricing-grid">
         <div class="price-card">
@@ -677,10 +678,9 @@ div[lang][hidden] { display: none !important; }
             <div class="price-val">US$0</div>
             <p class="price-note">No subscription required.</p>
             <ul class="price-list">
-              <li>Daily Verse, Daily Devotion + Related Verses + HD Share Cards</li>
-              <li>Full 66-book Bible (offline text + chapter-by-chapter audio)</li>
-              <li>Lock &amp; Home Screen Widgets (no sign-in required)</li>
-              <li>Verse bookmarks</li>
+              <li>Full Bible reading &amp; audio</li>
+              <li>Daily Verse &amp; Daily Devotion</li>
+              <li>Share Cards &amp; Widgets</li>
             </ul>
           </div>
           <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store.svg" alt="Download on the App Store" /></a>
@@ -692,11 +692,8 @@ div[lang][hidden] { display: none !important; }
             <p class="price-note">Then US$9.99/month or US$59.99/year. Cancel anytime 24h+ before renewal.</p>
             <ul class="price-list">
               <li>Everything in Free</li>
-              <li>Personal devotions (10/day)</li>
+              <li>Personal Devotion (up to 10 generations/day)</li>
               <li>Verse-by-verse plain-English explanations</li>
-              <li>AI generates the reference, reflection, action, and prayer; Bifo cross-checks the reference and copies it with its verse text directly from the public domain KJV</li>
-              <li>Sync bookmarks &amp; membership via Sign in with Apple</li>
-              <li>Billed via Apple StoreKit 2 · Manage in Apple ID Settings</li>
             </ul>
           </div>
           <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">Start 7-Day Free Trial</a>
@@ -707,7 +704,7 @@ div[lang][hidden] { display: none !important; }
       <div lang="zh-Hans" hidden>
       <div class="section-head">
         <h2>免费与 Premium 对比</h2>
-        <p>核心读经、听经与每日灵修免费；升级解锁个人灵修与逐节白话释义。</p>
+        <p>完整读经、听经与日常功能全部免费；升级解锁个人灵修与逐节白话释义。</p>
       </div>
       <div class="pricing-grid">
         <div class="price-card">
@@ -716,10 +713,9 @@ div[lang][hidden] { display: none !important; }
             <div class="price-val">US$0</div>
             <p class="price-note">无需订阅即可使用。</p>
             <ul class="price-list">
-              <li>每日经文、今日灵修 + 相关经文 + 高清分享卡</li>
-              <li>整本 66 卷圣经（离线文本 + 分章连播音频）</li>
-              <li>锁屏与桌面小组件（免登录）</li>
-              <li>经文收藏</li>
+              <li>完整 66 卷圣经阅读与音频</li>
+              <li>每日经文与今日灵修</li>
+              <li>经文分享卡与桌面小组件</li>
             </ul>
           </div>
           <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hans.svg" alt="App Store 下载" /></a>
@@ -731,14 +727,11 @@ div[lang][hidden] { display: none !important; }
             <p class="price-note">试用期后 US$9.99/月 或 US$59.99/年，到期前至少 24 小时可随时取消。</p>
             <ul class="price-list">
               <li>包含免费版全部功能</li>
-              <li>个人灵修（每日 10 篇）</li>
+              <li>个人灵修（每日最多生成 10 篇）</li>
               <li>逐节白话释义</li>
-              <li>AI 生成出处、默想、行动参考与祷告参考；Bifo 核对出处后，直接从这份公有领域和合本复制该出处与经文原文</li>
-              <li>Sign in with Apple 匿名绑定跨设备同步</li>
-              <li>Apple StoreKit 2 安全验证与 Apple ID 管理</li>
             </ul>
           </div>
-          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">开启 7 天免费试用 AI 灵修</a>
+          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">开启 7 天免费试用</a>
         </div>
       </div>
       <p class="price-foot">订阅是 Bifo 唯一的收入——没有投资方，只对使用它的人负责。</p>
@@ -746,7 +739,7 @@ div[lang][hidden] { display: none !important; }
       <div lang="zh-Hant" hidden>
       <div class="section-head">
         <h2>免費與 Premium 對比</h2>
-        <p>核心讀經、聽經與每日靈修免費；升級解鎖個人靈修與逐節白話釋義。</p>
+        <p>完整讀經、聽經與日常功能全部免費；升級解鎖個人靈修與逐節白話釋義。</p>
       </div>
       <div class="pricing-grid">
         <div class="price-card">
@@ -755,10 +748,9 @@ div[lang][hidden] { display: none !important; }
             <div class="price-val">US$0</div>
             <p class="price-note">無需訂閱即可使用。</p>
             <ul class="price-list">
-              <li>每日經文、今日靈修 + 相關經文 + 高畫質分享卡</li>
-              <li>整本 66 卷聖經（離線文本 + 分章連播音訊）</li>
-              <li>鎖定與桌面小工具（免登入）</li>
-              <li>經文收藏</li>
+              <li>完整 66 卷聖經閱讀與音訊</li>
+              <li>每日經文與今日靈修</li>
+              <li>經文分享卡與桌面小工具</li>
             </ul>
           </div>
           <a class="store-badge-link" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener"><img class="app-badge" src="./assets/badges/download-on-the-app-store-zh-Hant.svg" alt="App Store 下載" /></a>
@@ -770,14 +762,11 @@ div[lang][hidden] { display: none !important; }
             <p class="price-note">試用期後 US$9.99/月 或 US$59.99/年，到期前至少 24 小時可隨時取消。</p>
             <ul class="price-list">
               <li>包含免費版全部功能</li>
-              <li>個人靈修（每日 10 篇）</li>
+              <li>個人靈修（每日最多生成 10 篇）</li>
               <li>逐節白話釋義</li>
-              <li>AI 生成出處、默想、行動參考與禱告參考；Bifo 核對出處後，直接從這份公有領域和合本複製該出處與經文原文</li>
-              <li>Sign in with Apple 匿名綁定跨裝置同步</li>
-              <li>Apple StoreKit 2 安全驗證與 Apple ID 管理</li>
             </ul>
           </div>
-          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">開啟 7 天免費試用 AI 靈修</a>
+          <a class="btn-primary" href="https://apps.apple.com/app/id6781559150" target="_blank" rel="noopener">開啟 7 天免費試用</a>
         </div>
       </div>
       <p class="price-foot">訂閱是 Bifo 唯一的收入——沒有投資方，只對使用它的人負責。</p>

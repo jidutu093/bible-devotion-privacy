@@ -19,6 +19,23 @@
   <meta name="twitter:image" content="https://jidutu093.github.io/bible-devotion-privacy/assets/og_cover.jpg" />
   <link rel="icon" type="image/png" href="./assets/icon.png" />
   <link rel="canonical" href="https://jidutu093.github.io/bible-devotion-privacy/" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Bifo",
+    "operatingSystem": "iOS",
+    "applicationCategory": "LifestyleApplication",
+    "description": "Whatever's on your heart, back to Scripture. Bible reading, audio, daily verse, daily devotion, and personal devotion on iOS.",
+    "url": "https://jidutu093.github.io/bible-devotion-privacy/",
+    "downloadUrl": "https://apps.apple.com/app/id6781559150",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
   <style>
 :root {
   --bg: #ffffff;
@@ -166,6 +183,24 @@ header {
 .feat-card {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg);
   padding: 24px 22px 0; display: flex; flex-direction: column; justify-content: space-between; overflow: hidden;
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+.diff-card, .price-card {
+  transition: transform 0.24s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.24s ease;
+}
+@media (hover: hover) {
+  .feat-card:hover, .diff-card:hover, .price-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 32px rgba(0, 0, 0, 0.08);
+  }
+  .price-card.pro:hover {
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.22);
+  }
+}
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity 0.5s ease, transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); }
+.reveal.in-view { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .feat-card, .diff-card, .price-card, .reveal { transition: none !important; transform: none !important; opacity: 1 !important; }
 }
 .feat-tag { font-size: 0.75rem; font-weight: 700; color: var(--muted); margin-bottom: 6px; }
 .feat-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
@@ -409,7 +444,7 @@ div[lang][hidden] { display: none !important; }
           <button data-stage-idx="3">每日經文</button>
         </div>
       </div>
-      <div class="stage-frame" id="stage-frame"><video autoplay muted loop playsinline src="./assets/videos/bifo_preview_en_26s.mp4"></video></div>
+      <div class="stage-frame" id="stage-frame"><video autoplay muted loop playsinline poster="./assets/videos/bifo_preview_en_poster.jpg" src="./assets/videos/bifo_preview_en_26s.mp4"></video></div>
     </div>
   </section>
   <section class="section" id="features">
@@ -459,6 +494,14 @@ div[lang][hidden] { display: none !important; }
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/en/07.png" alt="Saved Verses &amp; HD Share Cards" loading="lazy" /></div>
         </div>
+        <div class="feat-card">
+          <div>
+            <div class="feat-tag">06 · FREE</div>
+            <h3>Home &amp; Lock Screen Widgets</h3>
+            <p>Add daily verse widgets to your Home and Lock Screen—no sign-in required, staying rooted in Scripture at a glance.</p>
+          </div>
+          <div class="feat-img-wrap"><img src="./assets/screenshots/en/08.png" alt="Home &amp; Lock Screen Widgets" loading="lazy" /></div>
+        </div>
       </div>
       </div>
       <div lang="zh-Hans" hidden>
@@ -507,6 +550,14 @@ div[lang][hidden] { display: none !important; }
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hans/07.png" alt="经文收藏与高清分享" loading="lazy" /></div>
         </div>
+        <div class="feat-card">
+          <div>
+            <div class="feat-tag">06 · 免费功能</div>
+            <h3>桌面与锁屏小组件</h3>
+            <p>将每日经文放到锁屏与主屏桌面，免登录即可抬眼见经文，随时回到圣经。</p>
+          </div>
+          <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hans/08.png" alt="桌面与锁屏小组件" loading="lazy" /></div>
+        </div>
       </div>
       </div>
       <div lang="zh-Hant" hidden>
@@ -554,6 +605,14 @@ div[lang][hidden] { display: none !important; }
             <p>一鍵生成排版克制的經文分享卡，支援多配色與字體自由切換。</p>
           </div>
           <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hant/07.png" alt="經文收藏與高畫質分享" loading="lazy" /></div>
+        </div>
+        <div class="feat-card">
+          <div>
+            <div class="feat-tag">06 · 免費功能</div>
+            <h3>桌面與鎖屏小組件</h3>
+            <p>將每日經文放到鎖定畫面與主畫面，免登入即可抬眼見經文，隨時回到聖經。</p>
+          </div>
+          <div class="feat-img-wrap"><img src="./assets/screenshots/zh-Hant/08.png" alt="桌面與鎖屏小組件" loading="lazy" /></div>
         </div>
       </div>
       </div>
@@ -885,7 +944,7 @@ div[lang][hidden] { display: none !important; }
     for (var i = 0; i < tabs.length; i++) tabs[i].classList.toggle("active", Number(tabs[i].getAttribute("data-stage-idx")) === stageIdx);
     if (stageIdx === 0) {
       frame.className = "stage-frame";
-      frame.innerHTML = '<video autoplay muted loop playsinline src="./assets/videos/bifo_preview_' + curLang + '_26s.mp4"></video>';
+      frame.innerHTML = '<video autoplay muted loop playsinline poster="./assets/videos/bifo_preview_' + curLang + '_poster.jpg" src="./assets/videos/bifo_preview_' + curLang + '_26s.mp4"></video>';
     } else {
       var btn = document.querySelector('#stage-tabs div[lang="' + curLang + '"] button[data-stage-idx="' + stageIdx + '"]');
       var alt = btn ? btn.textContent : "";
@@ -933,6 +992,20 @@ div[lang][hidden] { display: none !important; }
     });
   }
   applyLang(); // 首载不落记忆：只有手动点选语言才写 localStorage，没点选过的地方永远是英文
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in-view");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08 });
+    document.querySelectorAll(".feat-card, .diff-card, .price-card, .guard-card").forEach(function (el) {
+      el.classList.add("reveal");
+      io.observe(el);
+    });
+  }
 })();
 </script>
 </body></html>

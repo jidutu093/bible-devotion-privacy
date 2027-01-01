@@ -486,6 +486,9 @@ div[lang][hidden] { display: none !important; }
 <a href="mailto:jidutu093@gmail.com">jidutu093@gmail.com</a>
     </div>
   </div>
+  <div lang="en"><p>Devotional content (the reference, reflection, action, and prayer) is AI-generated; the full devotion result is for reference only. AI-generated parts carry no doctrinal authority and are not medical, mental-health, or pastoral counsel. For important decisions, check Scripture directly and seek qualified help. If you are in crisis, contact local emergency services immediately.</p></div>
+  <div lang="zh-Hans" hidden><p>灵修内容（经文出处、默想、行动与祷告）由 AI 生成；整份灵修结果仅供参考。AI 生成的内容不具教义权威，也不构成医疗、心理健康或牧养辅导。重大决定请直接查考圣经并寻求专业帮助。如正处于紧急危机中，请立即联系当地急救服务。</p></div>
+  <div lang="zh-Hant" hidden><p>靈修內容（經文出處、默想、行動與禱告）由 AI 生成；整份靈修結果僅供參考。AI 生成的內容不具教義權威，也不構成醫療、心理健康或牧養輔導。重大決定請直接查考聖經並尋求專業協助。如正處於緊急危機中，請立即聯絡當地急救服務。</p></div>
   <p>© 2026 Bifo · jidutu093@gmail.com</p>
 </footer>
 
@@ -496,22 +499,11 @@ div[lang][hidden] { display: none !important; }
   var TITLES = {"en":"Privacy Policy — Bifo","zh-Hans":"隐私政策 — Bifo","zh-Hant":"隱私權政策 — Bifo"};
   function isLang(l) { return l === "en" || l === "zh-Hans" || l === "zh-Hant"; }
   var curLang = "en";
-  var hasChoice = false;
+  // 首访一律英文（与 index.html 一致），仅在用户手动切换后通过 localStorage 记忆。
   try {
     var saved = localStorage.getItem("bifo_lang");
-    if (saved && isLang(saved)) { curLang = saved; hasChoice = true; }
+    if (saved && isLang(saved)) { curLang = saved; }
   } catch (e) {}
-  if (!hasChoice) {
-    // 从未手动选过语言时，按浏览器语言自动选语（zh-Hant/TW/HK/MO→繁；zh*→简；否则 en）；探测结果不落记忆
-    try {
-      var langs = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || "en"];
-      for (var i = 0; i < langs.length; i++) {
-        var l = String(langs[i] || "");
-        if (/^(zh-Hant|zh-TW|zh-HK|zh-MO)/i.test(l)) { curLang = "zh-Hant"; break; }
-        if (/^zh/i.test(l)) { curLang = "zh-Hans"; break; }
-      }
-    } catch (e) {}
-  }
   function applyLang() {
     document.documentElement.lang = curLang;
     document.title = TITLES[curLang] || TITLES.en;
